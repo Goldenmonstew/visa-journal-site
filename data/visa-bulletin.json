@@ -1,0 +1,163 @@
+{
+  "bulletins": [
+    {
+      "month": "2026-12",
+      "sourceURL": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+      "fetchedOn": "2026-12-02",
+      "finalActionDates": {
+        "eb1": {
+          "all": "C",
+          "chinaMainland": "2023-08-01",
+          "india": "2023-02-01",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb2": {
+          "all": "2025-04-01",
+          "chinaMainland": "2021-10-01",
+          "india": "2013-11-01",
+          "mexico": "2025-04-01",
+          "philippines": "2025-04-01"
+        },
+        "eb3": {
+          "all": "2024-06-15",
+          "chinaMainland": "2022-01-22",
+          "india": "2014-01-22",
+          "mexico": "2024-06-15",
+          "philippines": "2023-08-15"
+        },
+        "eb3OtherWorkers": {
+          "all": "2022-06-01",
+          "chinaMainland": "2019-10-01",
+          "india": "2014-01-22",
+          "mexico": "2022-06-01",
+          "philippines": "2022-01-01"
+        },
+        "eb4": {
+          "all": "2022-12-15",
+          "chinaMainland": "2022-12-15",
+          "india": "2022-12-15",
+          "mexico": "2022-12-15",
+          "philippines": "2022-12-15"
+        },
+        "eb4ReligiousWorkers": {
+          "all": "2022-12-15",
+          "chinaMainland": "2022-12-15",
+          "india": "2022-12-15",
+          "mexico": "2022-12-15",
+          "philippines": "2022-12-15"
+        },
+        "eb5Unreserved": {
+          "all": "C",
+          "chinaMainland": "2017-01-01",
+          "india": "2023-12-01",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5Rural": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5HighUnemployment": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5Infrastructure": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        }
+      },
+      "datesForFiling": {
+        "eb1": {
+          "all": "C",
+          "chinaMainland": "2024-07-01",
+          "india": "2024-07-01",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb2": {
+          "all": "2026-03-15",
+          "chinaMainland": "2023-01-01",
+          "india": "2015-01-15",
+          "mexico": "2026-03-15",
+          "philippines": "2026-03-15"
+        },
+        "eb3": {
+          "all": "2024-08-01",
+          "chinaMainland": "2024-04-01",
+          "india": "2015-01-15",
+          "mexico": "2024-08-01",
+          "philippines": "2024-01-01"
+        },
+        "eb3OtherWorkers": {
+          "all": "2022-07-01",
+          "chinaMainland": "2020-10-01",
+          "india": "2015-01-15",
+          "mexico": "2022-07-01",
+          "philippines": "2022-06-01"
+        },
+        "eb4": {
+          "all": "2025-01-01",
+          "chinaMainland": "2025-01-01",
+          "india": "2025-01-01",
+          "mexico": "2025-01-01",
+          "philippines": "2025-01-01"
+        },
+        "eb4ReligiousWorkers": {
+          "all": "2025-01-01",
+          "chinaMainland": "2025-01-01",
+          "india": "2025-01-01",
+          "mexico": "2025-01-01",
+          "philippines": "2025-01-01"
+        },
+        "eb5Unreserved": {
+          "all": "C",
+          "chinaMainland": "2021-03-01",
+          "india": "2024-05-01",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5Rural": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5HighUnemployment": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "eb5Infrastructure": {
+          "all": "C",
+          "chinaMainland": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        }
+      },
+      "uscis": {
+        "employmentChart": "datesForFiling",
+        "sourceURL": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-131"
+      },
+      "religiousWorkersNote": {
+        "extendedThroughDay": "2026-12-11",
+        "cutoffDay": "2026-12-10",
+        "possibleUnavailableFromDay": "2026-12-11",
+        "excerpt": "No SR visas may be issued overseas, or final action taken on adjustment of status cases, after midnight December 10, 2026."
+      }
+    }
+  ]
+}
