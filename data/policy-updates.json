@@ -1,6 +1,39 @@
 {
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-12",
   "updates": [
+    {
+      "id": "gb-hc-791",
+      "countryCode": "GB",
+      "publishedOn": "2026-12-10",
+      "effectiveOn": "2027-01-27",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "Statement of Changes HC 791（2026-12-10 提交）：Skilled Worker 定居一般改为 10 年，5 年只保留给一次性的特定情形",
+        "zh-Hant": "Statement of Changes HC 791（2026-12-10 提交）：Skilled Worker 定居一般改為 10 年，5 年只保留給一次性的特定情形",
+        "en": "Statement of Changes HC 791 (laid 2026-12-10): Skilled Worker settlement generally moves to 10 years, with 5 years kept as a one-off in specified cases"
+      },
+      "summary": {
+        "zh-Hans": "2027-01-27 起递交的 Skilled Worker 定居申请，合格期一般为 10 年。担保方支付至少 £50,271、合格期全部为 Appendix Skilled Occupations Table 3 职业，或合格期含 2025-05-12 前申请获批许可的 care worker 与 Table 3a 职业，仍可按 5 年申请；除 Table 3 职业外须在满 5 年后 28 天内（或 2027-01-27 当日所持许可到期前）申请，且此前未有该日起的定居申请被拒。同一 Statement 自 2027-01-01 起删除 Immigration Salary List（care worker 岗位由 SW 11.2 保留）、新设 Appendix Temporary Shortage List，并把 SW 4.2(b)(ii) 旧薪资条件的申请期限延至 2035-04-04 前。",
+        "zh-Hant": "2027-01-27 起遞交的 Skilled Worker 定居申請，合格期一般為 10 年。擔保方支付至少 £50,271、合格期全部為 Appendix Skilled Occupations Table 3 職業，或合格期含 2025-05-12 前申請獲批許可的 care worker 與 Table 3a 職業，仍可按 5 年申請；除 Table 3 職業外須在滿 5 年後 28 天內（或 2027-01-27 當日所持許可到期前）申請，且此前未有該日起遞交的定居申請被拒。同一 Statement 自 2027-01-01 起刪除 Immigration Salary List（care worker 職位由 SW 11.2 保留）、新設 Appendix Temporary Shortage List，並把 SW 4.2(b)(ii) 舊薪資條件的申請期限延至 2035-04-04 前。",
+        "en": "For Skilled Worker settlement applications from 2027-01-27, the qualifying period is generally 10 years. A salary of at least £50,271 from the sponsor, a period entirely in Appendix Skilled Occupations Table 3 jobs, or care work and Table 3a jobs including a grant applied for before 2025-05-12, still allows 5 years. Except for Table 3 jobs, the application must be made within 28 days of completing 5 years (or before the permission held on 2027-01-27 expires), with no refused settlement application made on or after that date. The same Statement deletes the Immigration Salary List from 2027-01-01 (keeping care worker jobs under SW 11.2), adds Appendix Temporary Shortage List, and extends the SW 4.2(b)(ii) deadline for the earlier salary conditions to applications before 2035-04-04."
+      },
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "sources": [
+        {
+          "id": "SRC-814",
+          "title": "Statement of Changes in Immigration Rules HC 791（2026-12-10 提交议会，24 页）：Earned Settlement 第一阶段落入 Appendix Skilled Worker（APP SW10–SW13：SW 19.2(e)–(f)、SW 21.1–21.4、SW 23A.1–23A.7、SW 24 标题），关闭 Immigration Salary List（APP SW4–SW9、SW14–SW15、APP ISL1），新增 Appendix Temporary Shortage List（APP TSL1），以及监狱官与 Approved Premises 岗位、Eritrea 访客签证罚则、TWOV 等；Implementation 见 pp5–6",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1a786e03ce23c9c0f8b32b/E03741972__HC_791__-_Immigration_Rules_Changes__Web_Accessible_.pdf"
+        },
+        {
+          "id": "SRC-815",
+          "title": "Explanatory Memorandum to the Statement of Changes in Immigration Rules HC 791（14 页；§5.1–5.14 Skilled Worker 的 Earned Settlement 分阶段实施，§5.21–5.26 ISL 关闭与 TSL，§6.3–6.8 各批生效日）",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1a797a9155be4b7811ed0a/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Web_Accessible_.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-11"
+    },
     {
       "id": "au-onshore-application-charge",
       "countryCode": "AU",
@@ -26,6 +59,37 @@
         }
       ],
       "checkedOn": "2026-11-29"
+    },
+    {
+      "id": "ca-express-entry-categories-2026-11",
+      "countryCode": "CA",
+      "publishedOn": "2026-11-17",
+      "effectiveOn": "2026-11-17",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "Express Entry 类别轮次职业清单更新",
+        "zh-Hant": "Express Entry 類別輪次職業清單更新",
+        "en": "Express Entry category occupation lists updated"
+      },
+      "summary": {
+        "zh-Hans": "自该日起，类别轮次按新的职业清单核对，包括有加拿大工作经验的研究人员。",
+        "zh-Hant": "自該日起，類別輪次依新的職業清單核對，包括具有加拿大工作經驗的研究人員。",
+        "en": "From this date, category rounds use the new occupation lists, including researchers with Canadian work experience."
+      },
+      "journeyTemplateIDs": [],
+      "sources": [
+        {
+          "id": "SRC-276",
+          "title": "Express Entry category-based selection",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+        },
+        {
+          "id": "SRC-269",
+          "title": "Express Entry ministerial instructions",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system.html"
+        }
+      ],
+      "checkedOn": "2026-11-23"
     },
     {
       "id": "gb-finance-bill-173",
@@ -187,6 +251,65 @@
         }
       ],
       "checkedOn": "2026-12-01"
+    },
+    {
+      "id": "ca-federal-fees-2026",
+      "countryCode": "CA",
+      "publishedOn": "2026-04-30",
+      "effectiveOn": "2026-04-30",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "联邦永居申请费调整",
+        "zh-Hant": "聯邦永居申請費用調整",
+        "en": "Federal permanent residence fees adjusted"
+      },
+      "summary": {
+        "zh-Hans": "永居处理费、永久居留权费、担保费和生物识别费按该日起的费表核对，下一次调整日为 2028-04-30。",
+        "zh-Hant": "永居處理費、永久居留權費、擔保費與生物辨識費依該日起的費用表核對，下一次調整日為 2028 年 4 月 30 日。",
+        "en": "Processing, right of permanent residence, sponsorship and biometrics fees are checked against the schedule from this date. The next adjustment is on 2028-04-30."
+      },
+      "journeyTemplateIDs": [],
+      "sources": [
+        {
+          "id": "SRC-264",
+          "title": "IRCC fee list and fee changes",
+          "url": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "id": "SRC-261",
+          "title": "Immigration and Refugee Protection Act and Regulations",
+          "url": "https://laws-lois.justice.gc.ca/eng/XML/I-2.5.xml"
+        }
+      ],
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "id": "ca-citizenship-right-fee-2026",
+      "countryCode": "CA",
+      "publishedOn": "2026-03-31",
+      "effectiveOn": "2026-03-31",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "入籍权利费调整",
+        "zh-Hant": "入籍權利費調整",
+        "en": "Right of citizenship fee adjusted"
+      },
+      "summary": {
+        "zh-Hans": "自该日起，成年人入籍须另缴 CAD 123 的入籍权利费。",
+        "zh-Hant": "自該日起，成年人申請入籍須另繳 CAD 123 的入籍權利費。",
+        "en": "From this date, adults applying for citizenship also pay a right of citizenship fee of CAD 123."
+      },
+      "journeyTemplateIDs": [
+        "ca-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-264",
+          "title": "IRCC fee list and fee changes",
+          "url": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        }
+      ],
+      "checkedOn": "2026-11-23"
     },
     {
       "id": "gb-hc-1691",
