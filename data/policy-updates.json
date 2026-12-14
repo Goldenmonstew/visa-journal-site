@@ -50,7 +50,9 @@
         "zh-Hant": "自生效日起，在澳洲境內遞交 820/801 合併申請時，每位申請人的首期費用都包含一筆固定的 onshore application charge。主申請人持太平洋地區護照，或在境外遞交 309/100 申請，均免繳這筆費用。",
         "en": "From commencement, each applicant in a combined 820/801 application lodged in Australia pays a fixed onshore application charge as part of the first instalment. It does not apply when the primary applicant holds a Pacific-regional passport, or to offshore 309/100 applications."
       },
-      "journeyTemplateIDs": [],
+      "journeyTemplateIDs": [
+        "au-partner"
+      ],
       "sources": [
         {
           "id": "SRC-600",
@@ -90,6 +92,66 @@
         }
       ],
       "checkedOn": "2026-11-23"
+    },
+    {
+      "id": "au-visitor-no-further-stay",
+      "countryCode": "AU",
+      "publishedOn": "2026-11-13",
+      "effectiveOn": "2026-11-28",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "访客签证一律附 8503（不得再留）",
+        "zh-Hant": "訪客簽證一律附加 8503 條件（不得再留）",
+        "en": "Condition 8503 on every visitor visa (no further stay)"
+      },
+      "summary": {
+        "zh-Hans": "2026-11-28 起申请的 600、601、651 类签证（600 含全部类别）一律附 8503 条件。自最近一次入境以来持有过附 8503 签证的人（包括入境后在境内获批的），在境内申请保护签证以外的实质签证（含 820 配偶签证）前须先获部长豁免（reg 2.05）；按 reg 2.05(4AA) 获准的豁免只能用于递交 General Skilled Migration 签证（175、176、189、190、475、476、485、487、489、491、885、886、887 类）或 186、187、188、191、482、494 类签证（reg 2.07AG(1)），不能用于 820 等签证。过桥签证不属于实质签证。此前申请的签证不受影响。",
+        "zh-Hant": "2026 年 11 月 28 日起申請的 600、601、651 類簽證（600 類含所有類別）一律附加 8503 條件。自最近一次入境以來曾持有附 8503 條件簽證者（包括入境後在境內獲批的簽證），在境內申請保護簽證以外的實質簽證（含 820 伴侶簽證）前，須先取得部長豁免（reg 2.05）；依 reg 2.05(4AA) 取得的豁免僅可用於遞交 General Skilled Migration 簽證（175、176、189、190、475、476、485、487、489、491、885、886、887 類）或 186、187、188、191、482、494 類簽證（reg 2.07AG(1)），不適用於 820 等簽證。過橋簽證不屬於實質簽證。此前已申請的簽證不受影響。",
+        "en": "Subclass 600, 601 and 651 visas applied for on or after 2026-11-28 (every subclass 600 stream included) always carry condition 8503. Anyone who has held a visa subject to 8503 since last entering Australia, including one granted in Australia, needs a ministerial waiver (reg 2.05) before applying in Australia for any substantive visa other than a protection visa (including a subclass 820 partner visa). A waiver under reg 2.05(4AA) supports an application only for a General Skilled Migration visa (subclasses 175, 176, 189, 190, 475, 476, 485, 487, 489, 491, 885, 886 and 887) or a subclass 186, 187, 188, 191, 482 or 494 visa (reg 2.07AG(1)), not for a subclass 820 or similar visa. Bridging visas are not substantive visas. Visas applied for earlier are not affected."
+      },
+      "journeyTemplateIDs": [
+        "au-186-trt",
+        "au-191",
+        "au-partner",
+        "au-189-190",
+        "au-hk-189-191"
+      ],
+      "sources": [
+        {
+          "id": "SRC-560",
+          "title": "Migration Amendment (Preventing Further Stay for Visitor Visas) Regulations 2026",
+          "url": "https://www.legislation.gov.au/F2026L01503/asmade/2026-11-13/text/original/epub/OEBPS/document_1/document_1.html"
+        }
+      ],
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "id": "nz-resident-dependent-children",
+      "countryCode": "NZ",
+      "publishedOn": "2026-11-10",
+      "effectiveOn": "2026-11-12",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "申请居民签证时新增对子女居留身份的核查",
+        "zh-Hant": "申請居民簽證時增設子女居留身分查核",
+        "en": "New checks on dependent children for resident visa applications"
+      },
+      "summary": {
+        "zh-Hans": "如果申请人的受抚养子女在新西兰非法居留，即使子女没有一同申请，也可能影响居民签证申请。移民局列明了例外情形。这项规定不适用于永久居民签证。",
+        "zh-Hant": "申請人的受扶養子女如在紐西蘭非法居留，即使未一同申請，也可能影響居民簽證申請。移民局列明了例外情形。這項規定不適用於永久居民簽證。",
+        "en": "A dependent child who is in New Zealand unlawfully can affect a resident visa application even if the child is not included in it. Some exceptions apply. The rule does not apply to permanent resident visas."
+      },
+      "journeyTemplateIDs": [
+        "nz-skilled"
+      ],
+      "sources": [
+        {
+          "id": "SRC-252",
+          "title": "Immigration New Zealand — Resident visa applicants with dependent children unlawfully in New Zealand",
+          "url": "https://opmanual.immigration.govt.nz/content/en/91965.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "gb-finance-bill-173",
@@ -222,6 +284,90 @@
       "checkedOn": "2026-12-01"
     },
     {
+      "id": "jp-pr-guidelines",
+      "countryCode": "JP",
+      "publishedOn": "2026-10-01",
+      "effectiveOn": "2027-04-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "新版永住许可指南将全面适用",
+        "zh-Hant": "新版永住許可指南將全面適用",
+        "en": "Revised permanent residence guidelines to apply in full"
+      },
+      "summary": {
+        "zh-Hans": "新版指南说明了如何审查离境记录、日语能力和适龄子女就学情况等。部分申请已先行适用其中的收入规定。",
+        "zh-Hant": "新版指南列明如何審查離境紀錄、日語能力和學齡子女的就學情況等。部分申請已先行適用其中的收入規定。",
+        "en": "The guidelines explain how absences, Japanese language skills and children’s school attendance will be assessed. The income provisions already apply to some applications."
+      },
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "sources": [
+        {
+          "id": "SRC-114",
+          "title": "出入国在留管理庁「永住許可に関するガイドライン」",
+          "url": "https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "jp-pr-revocation",
+      "countryCode": "JP",
+      "publishedOn": "2026-10-01",
+      "effectiveOn": "2027-04-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "永住资格取消指南公布",
+        "zh-Hant": "永住資格取消指南公布",
+        "en": "Guidelines on revoking permanent residence"
+      },
+      "summary": {
+        "zh-Hans": "修正入管法新增了可能取消永住资格的情形，包括故意不缴纳税款等公共费用。指南说明了如何结合具体情况判断，以及何时改为其他在留资格。",
+        "zh-Hant": "修正入管法增列可能取消永住資格的情形，包括故意不繳納稅款等公共費用。指南說明如何按個別情況判斷，以及何時改為其他在留資格。",
+        "en": "The amended law adds grounds for revoking permanent residence, including deliberate non-payment of taxes or other public charges. The guidelines explain how individual circumstances are assessed and when another residence status may be granted."
+      },
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "sources": [
+        {
+          "id": "SRC-630",
+          "title": "出入国在留管理庁「永住者の在留資格の取消しに関するガイドライン」",
+          "url": "https://www.moj.go.jp/isa/content/001416944.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "jp-pr-work-status",
+      "countryCode": "JP",
+      "publishedOn": "2026-10-01",
+      "effectiveOn": "2027-04-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "永住申请中工作类在留资格的认定",
+        "zh-Hant": "永住申請中工作類在留資格的認定",
+        "en": "Qualifying work periods for permanent residence"
+      },
+      "summary": {
+        "zh-Hans": "按新版永住指南计算持工作类在留资格的年限时，将不计入以「企业内转勤」或「育成就劳」资格在留的时间。",
+        "zh-Hant": "依新版永住指南計算持有工作類在留資格的年限時，將不計入以「企業內轉勤」或「育成就勞」資格在留的期間。",
+        "en": "Under the revised guidelines, time as an Intra-company Transferee or in Employment for Skill Development will not count towards the qualifying period on a work status."
+      },
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "sources": [
+        {
+          "id": "SRC-114",
+          "title": "出入国在留管理庁「永住許可に関するガイドライン」",
+          "url": "https://www.moj.go.jp/isa/10_00279.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
       "id": "us-eb5-fees",
       "countryCode": "US",
       "publishedOn": "2026-09-30",
@@ -251,6 +397,172 @@
         }
       ],
       "checkedOn": "2026-12-01"
+    },
+    {
+      "id": "ie-naturalisation-general-scheme",
+      "countryCode": "IE",
+      "publishedOn": "2026-09-21",
+      "effectiveOn": null,
+      "status": "announced",
+      "title": {
+        "zh-Hans": "入籍修法草案（General Scheme）公布",
+        "zh-Hant": "入籍修法草案（General Scheme）公布",
+        "en": "Draft citizenship bill (General Scheme) published"
+      },
+      "summary": {
+        "zh-Hans": "草案拟延长一般入籍所需的居住年限，新增语言能力、公民知识和经济自足要求。草案尚未生效，生效日未定。",
+        "zh-Hant": "草案擬延長一般入籍所需的居住年限，並增設語言能力、公民知識及經濟自足方面的要求。草案尚未生效，生效日期未定。",
+        "en": "The proposal would extend the residence period for ordinary naturalisation and add language, civics and financial self-sufficiency requirements. It is not in force and has no set start date."
+      },
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-098",
+          "title": "General Scheme of the Irish Nationality and Citizenship (Amendment) Bill 2026",
+          "url": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "jp-pr-fees",
+      "countryCode": "JP",
+      "publishedOn": "2026-08-28",
+      "effectiveOn": "2026-10-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "永住许可手续费调整",
+        "zh-Hant": "永住許可手續費調整",
+        "en": "Revised permanent residence fees"
+      },
+      "summary": {
+        "zh-Hans": "永住许可手续费按申请受理日确定。调整前已受理的申请，即使在调整后获准，仍按原标准收费。",
+        "zh-Hant": "永住許可手續費依申請受理日決定。調整前已受理的申請，即使在調整後獲准，仍按原標準收費。",
+        "en": "The fee depends on when the application was accepted. The previous fee still applies to applications accepted before the change, even if permission is granted later."
+      },
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "sources": [
+        {
+          "id": "SRC-444",
+          "title": "出入国在留管理庁「在留許可手数料の額の改定等について」",
+          "url": "https://www.moj.go.jp/isa/01_00644.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "nz-citizenship-fees",
+      "countryCode": "NZ",
+      "publishedOn": "2026-08-27",
+      "effectiveOn": "2026-08-28",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "新西兰入籍申请费上调",
+        "zh-Hant": "紐西蘭調高入籍申請費",
+        "en": "New Zealand citizenship application fees increased"
+      },
+      "summary": {
+        "zh-Hans": "内政部上调了成人和儿童的入籍申请费，其他公民身份服务的收费也有调整。",
+        "zh-Hant": "內政部調高成人及兒童的入籍申請費，其他公民身分服務的收費也有調整。",
+        "en": "The Department of Internal Affairs has raised citizenship application fees for adults and children. Fees for other citizenship services have also changed."
+      },
+      "journeyTemplateIDs": [
+        "nz-citizenship",
+        "nz-prv-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-234",
+          "title": "Department of Internal Affairs — Citizenship application fees to increase",
+          "url": "https://www.dia.govt.nz/press.nsf/d77da9b523f12931cc256ac5000d19b6/3af634c887fcd7dfcc258e600013912c!OpenDocument"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "au-fees-2026-07",
+      "countryCode": "AU",
+      "publishedOn": "2026-07-01",
+      "effectiveOn": "2026-07-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "年度签证与入籍费率及雇主担保 CSIT 更新",
+        "zh-Hant": "年度簽證與入籍費用及僱主擔保 CSIT 調整",
+        "en": "Annual visa and citizenship fee indexation and ENS CSIT update"
+      },
+      "summary": {
+        "zh-Hans": "按递交日期适用最新财年的签证申请费、太平洋地区护照优惠费率、入籍申请费及 186 雇主提名核心技能收入门槛（CSIT）。",
+        "zh-Hant": "依遞交日期，適用新財政年度的簽證申請費、太平洋地區護照優惠費率、入籍申請費，以及 186 僱主提名的核心技能收入門檻（CSIT）。",
+        "en": "Applications use the indexed visa application charges, Pacific-regional passport concessions, citizenship fees and Core Skills Income Threshold (CSIT) for the financial year."
+      },
+      "journeyTemplateIDs": [
+        "au-186-trt",
+        "au-191",
+        "au-partner",
+        "au-189-190",
+        "au-hk-189-191",
+        "au-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-066",
+          "title": "Resident Return visa (subclasses 155 and 157)",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157"
+        },
+        {
+          "id": "SRC-217",
+          "title": "Form 1298i: Citizenship application fees",
+          "url": "https://immi.homeaffairs.gov.au/form-listing/forms/1298i.pdf"
+        },
+        {
+          "id": "SRC-200",
+          "title": "Migration Regulations 1994 (Compilation No. 292)",
+          "url": "https://www.legislation.gov.au/F1996B03551/2026-11-12/2026-11-12/text"
+        },
+        {
+          "id": "SRC-214",
+          "title": "Nominating a position: salary requirements",
+          "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+        },
+        {
+          "id": "SRC-221",
+          "title": "Current visa pricing",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+        }
+      ],
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "id": "nz-skilled-migrant-rules",
+      "countryCode": "NZ",
+      "publishedOn": "2026-06-18",
+      "effectiveOn": "2026-08-24",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "技术移民类别（SMC）规则调整",
+        "zh-Hant": "技術移民類別（SMC）規定調整",
+        "en": "Changes to the Skilled Migrant Category (SMC)"
+      },
+      "summary": {
+        "zh-Hans": "新规调整了积分和工作经验要求。如果移民局在新规生效前已发出邀请，即使在生效后才递交申请，仍按原有规定审理。",
+        "zh-Hant": "新規定調整了計分方式與工作經驗要求。若移民局在新規定生效前已發出邀請，即使在生效後才遞交申請，仍依原規定審理。",
+        "en": "The rules for points and work experience have changed. Applications based on invitations issued before the change are still assessed under the previous rules, even if submitted later."
+      },
+      "journeyTemplateIDs": [
+        "nz-skilled"
+      ],
+      "sources": [
+        {
+          "id": "SRC-236",
+          "title": "Immigration New Zealand — Applying for a Skilled Migrant Category Visa",
+          "url": "https://opmanual.immigration.govt.nz/content/en/77811.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "ca-federal-fees-2026",
@@ -310,6 +622,34 @@
         }
       ],
       "checkedOn": "2026-11-23"
+    },
+    {
+      "id": "jp-naturalisation-review",
+      "countryCode": "JP",
+      "publishedOn": "2026-03-27",
+      "effectiveOn": "2026-04-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "归化审查调整",
+        "zh-Hant": "歸化審查調整",
+        "en": "Revised residence and integration review for naturalisation"
+      },
+      "summary": {
+        "zh-Hans": "归化审查更重视在日本居住的时间和融入当地社会的情况。核查纳税和社会保险缴费记录的期间也延长了。",
+        "zh-Hant": "歸化審查更重視在日本居住的時間及融入當地社會的情況。查核納稅與社會保險繳費紀錄的期間也延長了。",
+        "en": "Naturalisation reviews place greater weight on residence and integration in Japan. Officials now check tax and social insurance payments over a longer period."
+      },
+      "journeyTemplateIDs": [
+        "jp-naturalisation"
+      ],
+      "sources": [
+        {
+          "id": "SRC-118",
+          "title": "法務省「法務大臣閣議後記者会見の概要」",
+          "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00706.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "gb-hc-1691",
@@ -378,6 +718,113 @@
       "checkedOn": "2026-11-04"
     },
     {
+      "id": "de-accelerated-naturalisation-repeal",
+      "countryCode": "DE",
+      "publishedOn": "2025-10-29",
+      "effectiveOn": "2025-10-30",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "取消 3 年加速入籍条款",
+        "zh-Hant": "廢除 3 年加速入籍條款",
+        "en": "Repeal of the 3-year accelerated naturalisation route"
+      },
+      "summary": {
+        "zh-Hans": "BGBl. 2025 I Nr. 256 删除了 StAG § 10 Abs. 3 凭特别突出融入表现缩短至 3 年的加速入籍路径，一般入籍统一适用 5 年居住要求。",
+        "zh-Hant": "BGBl. 2025 I Nr. 256 刪除了 StAG § 10 Abs. 3 憑特別優異融入表現縮短至 3 年的加速入籍路徑，一般入籍統一適用 5 年居住年限要求。",
+        "en": "BGBl. 2025 I Nr. 256 repealed StAG § 10 Abs. 3, removing the 3-year accelerated naturalisation track for exceptional integration achievements so ordinary naturalisation uniformly requires 5 years of residence."
+      },
+      "journeyTemplateIDs": [
+        "de-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-104",
+          "title": "Gesetz zur Änderung des Staatsangehörigkeitsgesetzes sowie weiterer Vorschriften",
+          "url": "https://www.recht.bund.de/bgbl/1/2025/256/VO.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "ie-registration-fee",
+      "countryCode": "IE",
+      "publishedOn": "2025-09-09",
+      "effectiveOn": "2025-09-05",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "IRP 登记费及豁免规定更新",
+        "zh-Hant": "IRP 登記費及豁免規定更新",
+        "en": "Updated IRP registration fee and waiver rules"
+      },
+      "summary": {
+        "zh-Hans": "新规取代了原有的收费规定，列明了办理居留登记或续期时可以免缴登记费的情形。",
+        "zh-Hant": "新規定取代了原有的收費辦法，列出辦理居留登記或續期時，哪些人可以免繳登記費。",
+        "en": "The new regulations replace the previous fee rules and set out who is exempt from paying the fee when registering or renewing a residence permission."
+      },
+      "journeyTemplateIDs": [
+        "ie-stamp4",
+        "ie-ltr"
+      ],
+      "sources": [
+        {
+          "id": "SRC-383",
+          "title": "Immigration Act 2004 (Registration Certificate Fee) Regulations 2025",
+          "url": "https://www.irishstatutebook.ie/eli/2025/si/421/made/en/print"
+        },
+        {
+          "id": "SRC-384",
+          "title": "Immigration Service Delivery: Frequently asked questions for registration",
+          "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/frequently-asked-questions-for-registration/"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "au-english-tests-2025",
+      "countryCode": "AU",
+      "publishedOn": "2025-08-06",
+      "effectiveOn": "2025-08-07",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "新版英语考试与成绩文书生效",
+        "zh-Hant": "新版英語考試與成績規定生效",
+        "en": "Updated English language test instruments take effect"
+      },
+      "summary": {
+        "zh-Hans": "按考试举行日期适用 LIN 25/014（Functional English）与 LIN 25/016（Competent / Proficient / Superior English）的考试种类和分数标准。",
+        "zh-Hant": "依考試舉行日期，適用 LIN 25/014（Functional English）與 LIN 25/016（Competent／Proficient／Superior English）所列的考試種類與分數標準。",
+        "en": "Test dates from commencement use the test types and component scores in LIN 25/014 (Functional English) and LIN 25/016 (Competent, Proficient and Superior English)."
+      },
+      "journeyTemplateIDs": [
+        "au-186-trt",
+        "au-189-190",
+        "au-hk-189-191"
+      ],
+      "sources": [
+        {
+          "id": "SRC-200",
+          "title": "Migration Regulations 1994 (Compilation No. 292)",
+          "url": "https://www.legislation.gov.au/F1996B03551/2026-11-12/2026-11-12/text"
+        },
+        {
+          "id": "SRC-205",
+          "title": "LIN 25/014: Functional English",
+          "url": "https://www.legislation.gov.au/F2025L00904/2025-08-06/2025-08-06/text/original/epub/OEBPS/document_1/document_1.html"
+        },
+        {
+          "id": "SRC-206",
+          "title": "LIN 25/016: Specification of Language Tests, Test Scores and Passports",
+          "url": "https://www.legislation.gov.au/F2025L00905/2025-08-06/2025-08-06/text/original/epub/OEBPS/document_1/document_1.html"
+        },
+        {
+          "id": "SRC-226",
+          "title": "Competent English",
+          "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english"
+        }
+      ],
+      "checkedOn": "2026-11-23"
+    },
+    {
       "id": "gb-cp-1326",
       "countryCode": "GB",
       "publishedOn": "2025-05-12",
@@ -409,6 +856,146 @@
         }
       ],
       "checkedOn": "2026-11-04"
+    },
+    {
+      "id": "de-nationality-reform",
+      "countryCode": "DE",
+      "publishedOn": "2024-03-26",
+      "effectiveOn": "2024-06-27",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "国籍法现代化法（StARModG）生效",
+        "zh-Hant": "《國籍法現代化法》（StARModG）生效",
+        "en": "Act to Modernise Nationality Law (StARModG) takes effect"
+      },
+      "summary": {
+        "zh-Hans": "StAG § 10 一般入籍所需的合法惯常居住年限由 8 年缩短为 5 年，同时放宽对多重国籍的限制，并更新全职工作生计例外与历史责任声明要求。",
+        "zh-Hant": "StAG § 10 一般入籍所需的合法慣常居住年限由 8 年縮短為 5 年，同時放寬多重國籍限制，並更新全職工作生計例外與歷史責任聲明要求。",
+        "en": "StAG § 10 ordinary naturalisation requires 5 years of lawful habitual residence instead of 8, permits multiple nationality, and updates the full-time work livelihood exception and historical-responsibility declaration."
+      },
+      "journeyTemplateIDs": [
+        "de-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-105",
+          "title": "Gesetz zur Modernisierung des Staatsangehörigkeitsrechts (StARModG)",
+          "url": "https://www.recht.bund.de/bgbl/1/2024/104/VO.html"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "de-skilled-settlement",
+      "countryCode": "DE",
+      "publishedOn": "2023-08-18",
+      "effectiveOn": "2024-03-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "技术人员定居年限与养老缴费期下调",
+        "zh-Hant": "技術人員申請定居許可所需年限與退休保險繳費期縮短",
+        "en": "Reduced residence and pension periods for skilled worker settlement"
+      },
+      "summary": {
+        "zh-Hans": "《技术移民法》改革生效后，AufenthG § 18c Abs. 1 技术人员定居许可所需持证年限由 4 年降至 3 年（养老保险缴费 36 个月），德国毕业档为 2 年（24 个月）。",
+        "zh-Hant": "《技術移民法》改革生效後，AufenthG § 18c Abs. 1 技術人員申請定居許可的持證年限由 4 年縮短為 3 年（退休保險繳費 36 個月），符合條件的德國畢業生為 2 年（24 個月）。",
+        "en": "Under the skilled immigration reform, AufenthG § 18c Abs. 1 skilled worker settlement drops from 4 to 3 years of residence with 36 months of pension contributions, or 2 years and 24 months for qualifying German graduates."
+      },
+      "journeyTemplateIDs": [
+        "de-settlement"
+      ],
+      "sources": [
+        {
+          "id": "SRC-439",
+          "title": "Gesetz zur Weiterentwicklung der Fachkräfteeinwanderung",
+          "url": "https://www.recht.bund.de/bgbl/1/2023/217/regelungstext.pdf?__blob=publicationFile"
+        }
+      ],
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "au-scv-citizenship",
+      "countryCode": "AU",
+      "publishedOn": "2023-04-22",
+      "effectiveOn": "2023-07-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "新西兰公民 SCV 直接入籍通道生效",
+        "zh-Hant": "紐西蘭公民 SCV 直接入籍途徑生效",
+        "en": "Direct citizenship pathway for New Zealand SCV holders takes effect"
+      },
+      "summary": {
+        "zh-Hans": "符合条件的新西兰特殊类别签证（SCV）持有人在计算入籍一般居住要求时可按专门规则视为永久居民。",
+        "zh-Hant": "符合條件的紐西蘭特殊類別簽證（SCV）持有人，在計算入籍一般居住要求時，可依特別規定視為永久居民。",
+        "en": "Eligible Special Category Visa (SCV) holders are treated as permanent residents under the special rules when assessing the general residence requirement for citizenship."
+      },
+      "journeyTemplateIDs": [
+        "au-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-216",
+          "title": "Pathways for New Zealand citizens",
+          "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/new-zealand-citizens/pathway-to-permanent-resident-and-citizenship"
+        }
+      ],
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "id": "au-hong-kong-streams",
+      "countryCode": "AU",
+      "publishedOn": "2021-10-29",
+      "effectiveOn": "2022-03-05",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "189 与 191 香港通道开放递交",
+        "zh-Hant": "189 與 191 香港類別開放遞交申請",
+        "en": "Hong Kong streams of subclasses 189 and 191 open"
+      },
+      "summary": {
+        "zh-Hans": "持有香港特区或 BN(O) 护照且持合资格前置主签证满规定年限并满足通常居住或指定地区要求者，可按香港通道申请永久居留。",
+        "zh-Hant": "持有香港特區護照或 BN(O) 護照、以主申請人身分持有合資格前置簽證滿規定年限，並符合通常居住或指定地區要求者，可經香港類別申請永久居留。",
+        "en": "Holders of an HKSAR or BN(O) passport with a qualifying primary temporary visa and the required usual or regional residence can apply for permanent residence."
+      },
+      "journeyTemplateIDs": [
+        "au-hk-189-191"
+      ],
+      "sources": [
+        {
+          "id": "SRC-062",
+          "title": "Migration Regulations 1994 (Compilation No. 291)",
+          "url": "https://www.legislation.gov.au/F1996B03551/2026-11-03/2026-11-03/text/original/epub/OEBPS/document_1/document_1.html"
+        }
+      ],
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "id": "au-191-regional-provisional",
+      "countryCode": "AU",
+      "publishedOn": "2019-04-08",
+      "effectiveOn": "2022-11-16",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "191 偏远地区临时签证转永居通道开放递交",
+        "zh-Hant": "191 偏遠地區臨時簽證轉永居類別開放遞交申請",
+        "en": "Subclass 191 Regional Provisional Visas stream opens"
+      },
+      "summary": {
+        "zh-Hans": "持合资格偏远地区前置签证满规定年限、遵守地区居住工作学习条件并备齐规定财年 ATO 评税通知者可递交 191 申请。",
+        "zh-Hant": "持合資格偏遠地區前置簽證滿規定年限、遵守在指定地區居住、工作與就學的條件，並備妥規定財政年度 ATO 評稅通知者，可遞交 191 申請。",
+        "en": "Applicants who have held a qualifying regional provisional visa, complied with regional conditions and obtained ATO notices of assessment for the required income years can apply."
+      },
+      "journeyTemplateIDs": [
+        "au-191"
+      ],
+      "sources": [
+        {
+          "id": "SRC-200",
+          "title": "Migration Regulations 1994 (Compilation No. 292)",
+          "url": "https://www.legislation.gov.au/F1996B03551/2026-11-12/2026-11-12/text"
+        }
+      ],
+      "checkedOn": "2026-11-23"
     }
   ]
 }

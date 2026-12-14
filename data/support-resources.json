@@ -1,0 +1,1122 @@
+{
+  "updatedOn": "2026-12-13",
+  "resources": [
+    {
+      "id": "samaritans",
+      "countryCode": "GB",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Samaritans 情绪支持热线",
+        "zh-Hant": "Samaritans 情緒支援專線",
+        "en": "Samaritans"
+      },
+      "sourceURL": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+      "checkedOn": "2026-12-13",
+      "phone": "116 123",
+      "languages": {
+        "zh-Hans": "英语。威尔士语专线 0808 164 0123，每天 19:00–23:00（英国时间）",
+        "zh-Hant": "英語。威爾斯語專線 0808 164 0123，每天 19:00–23:00（英國時間）",
+        "en": "English. Welsh language line 0808 164 0123, daily 7 pm to 11 pm UK time."
+      },
+      "hours": {
+        "zh-Hans": "116 123 全年 24 小时",
+        "zh-Hant": "116 123 全年 24 小時",
+        "en": "116 123: 24 hours a day, every day of the year."
+      },
+      "details": {
+        "zh-Hans": "在英国和爱尔兰拨打免费。",
+        "zh-Hant": "在英國和愛爾蘭撥打免費。",
+        "en": "Free to call from the UK and Ireland."
+      }
+    },
+    {
+      "id": "mind",
+      "countryCode": "GB",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Mind 心理支持热线",
+        "zh-Hant": "Mind 心理支援專線",
+        "en": "Mind Support Line"
+      },
+      "sourceURL": "https://www.mind.org.uk/information-support/helplines/",
+      "checkedOn": "2026-12-13",
+      "phone": "0300 102 1234",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "英语。可要求 Language Line 普通话或粤语电话口译，视口译员当时是否有空而定。",
+        "zh-Hant": "英語。可透過 Language Line 申請國語或廣東話電話口譯，視當時是否有口譯員而定。",
+        "en": "English. Mandarin and Cantonese telephone interpreting through Language Line, subject to availability."
+      },
+      "hours": {
+        "zh-Hans": "周一至周五 09:00–18:00（英国时间，公共假日除外）",
+        "zh-Hant": "週一至週五 09:00–18:00（英國時間，國定假日除外）",
+        "en": "Mon–Fri, 9 am to 6 pm UK time, excluding bank holidays."
+      },
+      "details": {
+        "zh-Hans": "面向英格兰和威尔士，提供情绪支持，不提供危机干预服务。",
+        "zh-Hant": "適用於英格蘭與威爾斯，提供情緒支持，非危機專線。",
+        "en": "For people in England and Wales. Emotional support only; Mind does not provide crisis services."
+      }
+    },
+    {
+      "id": "nhs-111-mental-health",
+      "countryCode": "GB",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "NHS 111 心理健康选项",
+        "zh-Hant": "NHS 111 心理健康選項",
+        "en": "NHS 111 mental health option"
+      },
+      "sourceURL": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+      "checkedOn": "2026-12-13",
+      "phone": "111",
+      "languages": {
+        "zh-Hans": "英语，可在通话时要求口译",
+        "zh-Hant": "英語，通話時可要求口譯",
+        "en": "English. Interpreting is available on request."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24 hours a day, 7 days a week."
+      },
+      "details": {
+        "zh-Hans": "英格兰各年龄段均可免费拨打，语音菜单中有心理健康选项。",
+        "zh-Hant": "英格蘭各年齡層皆可免費撥打，語音選單中有心理健康選項。",
+        "en": "Free for all ages in England. The phone menu includes a mental health option."
+      }
+    },
+    {
+      "id": "govuk-visas",
+      "countryCode": "GB",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "GOV.UK 签证与移民",
+        "zh-Hant": "GOV.UK 簽證與移民",
+        "en": "GOV.UK Visas and immigration"
+      },
+      "sourceURL": "https://www.gov.uk/browse/visas-immigration",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "ciac-immigration",
+      "countryCode": "GB",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "伦敦华人资料与咨询中心（CIAC）移民咨询会",
+        "zh-Hant": "倫敦華人資料與諮詢中心（CIAC）移民諮詢會",
+        "en": "Chinese Information and Advice Centre (London) immigration sessions"
+      },
+      "sourceURL": "https://ciac.co.uk/our-services/immigration-support/",
+      "checkedOn": "2026-12-13",
+      "phone": "0300 201 1868",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "每月的现场咨询会提供普通话和粤语口译",
+        "zh-Hant": "每月的現場諮詢會提供國語及廣東話口譯",
+        "en": "Mandarin and Cantonese interpreting at the monthly in-person sessions."
+      },
+      "hours": {
+        "zh-Hans": "中心周一至周五 10:00–18:00 开放（伦敦时间，公共假日除外）。咨询会需另行预约。",
+        "zh-Hant": "中心開放時間為週一至週五 10:00–18:00（倫敦時間，國定假日除外）。諮詢會需另行預約。",
+        "en": "Centre hours are Mon–Fri, 10 am to 6 pm London time, except bank holidays. Sessions are by appointment."
+      }
+    },
+    {
+      "id": "govuk-adviser",
+      "countryCode": "GB",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "GOV.UK 查找注册移民顾问",
+        "zh-Hant": "GOV.UK 尋找註冊移民顧問",
+        "en": "GOV.UK Find a registered immigration adviser"
+      },
+      "sourceURL": "https://www.gov.uk/find-an-immigration-adviser/search-for-an-adviser",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "govuk-scams",
+      "countryCode": "GB",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "英国签证与移民局（UKVI）反诈指南",
+        "zh-Hant": "英國簽證與移民局（UKVI）防詐指南",
+        "en": "UK Visas and Immigration scam guidance"
+      },
+      "sourceURL": "https://www.gov.uk/government/publications/frauds-tricks-and-scams/fraud-tricks-and-scams",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "us-988",
+      "countryCode": "US",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "988 自杀与危机生命线",
+        "zh-Hant": "988 自殺與危機生命線",
+        "en": "988 Suicide & Crisis Lifeline"
+      },
+      "sourceURL": "https://988lifeline.org/interpretation-services/chinese-simplified/",
+      "checkedOn": "2026-12-13",
+      "phone": "988",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "英语、西班牙语。仅电话提供口译，可说出所需语言，如普通话（Mandarin）或粤语（Cantonese）",
+        "zh-Hant": "英語、西班牙語。僅電話提供口譯，可說出需要的語言，例如國語（Mandarin）或廣東話（Cantonese）",
+        "en": "English and Spanish. For interpreting, say the language you need, such as Mandarin or Cantonese. Interpreting is by phone only."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "美国境内可拨打或发短信到 988。",
+        "zh-Hant": "在美國境內可撥打 988 或傳簡訊至 988。",
+        "en": "In the US, call or text 988."
+      }
+    },
+    {
+      "id": "nami",
+      "countryCode": "US",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "NAMI 心理支持热线",
+        "zh-Hant": "NAMI 心理支援專線",
+        "en": "NAMI HelpLine"
+      },
+      "sourceURL": "https://www.nami.org/nami-helpline/",
+      "checkedOn": "2026-12-13",
+      "phone": "1-800-950-6264",
+      "languages": {
+        "zh-Hans": "英语和西班牙语（西班牙语按 2）",
+        "zh-Hant": "英語和西班牙語（西班牙語按 2）",
+        "en": "English and Spanish (press 2 for Spanish)."
+      },
+      "hours": {
+        "zh-Hans": "周一至周五 10:00–22:00（美国东部时间，联邦假日除外）",
+        "zh-Hant": "週一至週五 10:00–22:00（美東時間，聯邦假日除外）",
+        "en": "Mon–Fri, 10 am to 10 pm Eastern time, excluding federal holidays."
+      },
+      "details": {
+        "zh-Hans": "提供情绪支持和心理健康信息，非危机热线。",
+        "zh-Hant": "提供情緒支持及心理健康資訊，非危機專線。",
+        "en": "Emotional support and mental health information. This is a non-crisis service."
+      }
+    },
+    {
+      "id": "dos-employment",
+      "countryCode": "US",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "美国国务院职业移民签证指南",
+        "zh-Hant": "美國國務院職業移民簽證指南",
+        "en": "U.S. Department of State employment-based immigrant visas"
+      },
+      "sourceURL": "https://travel.state.gov/content/travel/en/us-visas/immigrate/employment-based-immigrant-visas.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "uscis-green-card",
+      "countryCode": "US",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "USCIS 绿卡（永久居民）申请指南",
+        "zh-Hant": "USCIS 綠卡（永久居民）申請指南",
+        "en": "USCIS: Green Card"
+      },
+      "sourceURL": "https://www.uscis.gov/green-card",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "ftc-scams",
+      "countryCode": "US",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "美国 FTC 移民反诈与合法求助指南",
+        "zh-Hant": "美國 FTC 移民防詐與合法求助指南",
+        "en": "U.S. FTC guide to immigration scams and legal help"
+      },
+      "sourceURL": "https://consumer.ftc.gov/articles/how-avoid-immigration-scams-and-get-real-help",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "uscis-scams",
+      "countryCode": "US",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "USCIS 防范移民诈骗",
+        "zh-Hant": "USCIS 防範移民詐騙",
+        "en": "USCIS: Avoid Scams"
+      },
+      "sourceURL": "https://www.uscis.gov/avoid-scams",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "eoir-pro-bono",
+      "countryCode": "US",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "美国移民法庭公益法律服务名单（EOIR）",
+        "zh-Hant": "美國移民法庭公益法律服務名單（EOIR）",
+        "en": "EOIR List of Pro Bono Legal Service Providers"
+      },
+      "sourceURL": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "eoir-accredited-roster",
+      "countryCode": "US",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "美国司法部认可机构与认证代表名单（EOIR）",
+        "zh-Hant": "美國司法部認可機構與認證代表名單（EOIR）",
+        "en": "EOIR Recognition & Accreditation rosters"
+      },
+      "sourceURL": "https://www.justice.gov/eoir/recognition-accreditation-roster-reports",
+      "checkedOn": "2026-12-13",
+      "details": {
+        "zh-Hans": "名单列出获认可的机构及认证代表，可按州和城市查询。",
+        "zh-Hant": "名冊列出獲認可的機構和認證代表，可按州及城市查詢。",
+        "en": "The lists of recognized organizations and accredited representatives include a directory by state and city."
+      }
+    },
+    {
+      "id": "ca-988",
+      "countryCode": "CA",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "9-8-8 加拿大自杀危机求助热线",
+        "zh-Hant": "9-8-8 加拿大自殺危機求助專線",
+        "en": "9-8-8: Suicide Crisis Helpline"
+      },
+      "sourceURL": "https://988.ca/get-help/what-to-expect",
+      "checkedOn": "2026-12-13",
+      "phone": "988",
+      "languages": {
+        "zh-Hans": "英语和法语。其他语言可在接通时询问电话口译，视口译员是否有空而定",
+        "zh-Hant": "英語和法語。其他語言可在接通時詢問電話口譯，視當時是否有口譯員而定",
+        "en": "English and French. Telephone interpreting in other languages may be available on request."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24/7, every day of the year."
+      },
+      "details": {
+        "zh-Hans": "加拿大境内可免费拨打，也可用手机发短信到 988。",
+        "zh-Hant": "在加拿大境內可免費撥打，也可用手機傳簡訊至 988。",
+        "en": "Calls are free within Canada. Texts to 988 are available from mobile phones."
+      }
+    },
+    {
+      "id": "canada-211",
+      "countryCode": "CA",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "211 加拿大社区服务转介",
+        "zh-Hant": "211 加拿大社區服務轉介",
+        "en": "211 Canada community services referrals"
+      },
+      "sourceURL": "https://211.ca/",
+      "checkedOn": "2026-12-13",
+      "phone": "211",
+      "languages": {
+        "zh-Hans": "加拿大大部分地区提供 150 多种语言",
+        "zh-Hant": "加拿大大部分地區提供 150 多種語言",
+        "en": "150+ languages in most of Canada."
+      },
+      "hours": {
+        "zh-Hans": "大部分地区全天 24 小时，各地安排见官网",
+        "zh-Hant": "大部分地區全天 24 小時，各地安排見官網",
+        "en": "24 hours in most areas. Check the website for local availability."
+      },
+      "details": {
+        "zh-Hans": "提供当地心理健康和社区服务的转介信息。",
+        "zh-Hant": "提供當地心理健康及社區服務的轉介資訊。",
+        "en": "Referrals to local mental health and community services."
+      }
+    },
+    {
+      "id": "quebec-info-social",
+      "countryCode": "CA",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "魁北克 Info-Social 811",
+        "zh-Hant": "魁北克 Info-Social 811",
+        "en": "Québec Info-Social 811"
+      },
+      "sourceURL": "https://www.quebec.ca/en/health/finding-a-resource/info-social-811",
+      "checkedOn": "2026-12-13",
+      "phone": "811",
+      "languages": {
+        "zh-Hans": "法语和英语",
+        "zh-Hant": "法語和英語",
+        "en": "French and English."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24 hours a day, 365 days a year."
+      },
+      "details": {
+        "zh-Hans": "供身在魁北克的当地居民使用，须用座机或魁北克号码的手机拨打。服务不覆盖詹姆斯湾克里族地区和努纳维克。",
+        "zh-Hant": "限人在魁北克的當地居民使用，須以市話或魁北克門號的手機撥打。服務範圍不含詹姆斯灣克里族地區與努納維克。",
+        "en": "For Québec residents calling from within Québec using a landline or a cell phone with a Québec number. Excludes the Cree Territory of James Bay and Nunavik."
+      }
+    },
+    {
+      "id": "kids-help-phone",
+      "countryCode": "CA",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Kids Help Phone 青少年电话咨询",
+        "zh-Hant": "Kids Help Phone 青少年電話諮詢",
+        "en": "Kids Help Phone counselling"
+      },
+      "sourceURL": "https://kidshelpphone.ca/call/",
+      "checkedOn": "2026-12-13",
+      "phone": "1-800-668-6868",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "英语、法语。按 4 可接通普通话等 100 多种语言的口译",
+        "zh-Hant": "英語、法語。按 4 可使用國語等 100 多種語言的口譯服務",
+        "en": "English and French. Press 4 for interpreting in over 100 languages, including Mandarin."
+      },
+      "hours": {
+        "zh-Hans": "英法语全天 24 小时。多语言服务页写全天口译，新移民服务页列出 08:00–17:00（加拿大东部时间）。",
+        "zh-Hant": "英語和法語全天服務。多語服務頁列出全天口譯，新移民服務頁則列出 08:00–17:00（加拿大東部時間）。",
+        "en": "English and French 24/7. The multilingual page lists 24/7 interpreting. The newcomer page lists 8 am to 5 pm Eastern time."
+      },
+      "details": {
+        "zh-Hans": "面向加拿大的儿童、青少年和年轻成年人。",
+        "zh-Hant": "服務對象為加拿大的兒童、青少年及年輕成人。",
+        "en": "For children, teens and young adults in Canada."
+      }
+    },
+    {
+      "id": "success-help-lines",
+      "countryCode": "CA",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "S.U.C.C.E.S.S. 中文支援热线",
+        "zh-Hant": "S.U.C.C.E.S.S. 中文支援專線",
+        "en": "S.U.C.C.E.S.S. Help Lines (Mandarin and Cantonese)"
+      },
+      "sourceURL": "https://successbc.ca/counselling-crisis-support/services/help-lines/",
+      "checkedOn": "2026-12-13",
+      "phone": "1-888-721-0596",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "普通话（分机 1）、粤语（分机 2）",
+        "zh-Hant": "國語（分機 1）、廣東話（分機 2）",
+        "en": "Mandarin (ext. 1) and Cantonese (ext. 2)."
+      },
+      "hours": {
+        "zh-Hans": "每天 10:00–22:00（官网未注明时区）",
+        "zh-Hant": "每天 10:00–22:00（官網未註明時區）",
+        "en": "Daily, 10 am to 10 pm. The provider does not specify a time zone."
+      },
+      "details": {
+        "zh-Hans": "提供情绪支持和社区资源转介。",
+        "zh-Hant": "提供情緒支持與社區資源轉介。",
+        "en": "Emotional support and referrals to community resources."
+      }
+    },
+    {
+      "id": "ircc",
+      "countryCode": "CA",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "加拿大 IRCC 移民与公民事务",
+        "zh-Hant": "加拿大 IRCC 移民與公民事務",
+        "en": "IRCC Immigration and citizenship"
+      },
+      "sourceURL": "https://www.canada.ca/en/services/immigration-citizenship.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "ircc-representative",
+      "countryCode": "CA",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "加拿大 IRCC 查找获授权代表与反诈",
+        "zh-Hant": "加拿大 IRCC 尋找獲授權代表與防詐",
+        "en": "IRCC authorized representatives and fraud guidance"
+      },
+      "sourceURL": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "cicc-register",
+      "countryCode": "CA",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "CICC 持牌移民顾问公共登记查询",
+        "zh-Hant": "CICC 持牌移民顧問公開登記查詢",
+        "en": "CICC: Find an Immigration Consultant (public register)"
+      },
+      "sourceURL": "https://college-ic.ca/protecting-the-public/find-an-immigration-consultant",
+      "checkedOn": "2026-12-13",
+      "details": {
+        "zh-Hans": "公开登记表的“Entitled to Practise”一栏显示执业资格状态。",
+        "zh-Hant": "公開名冊中的「Entitled to Practise」欄位顯示執業資格狀態。",
+        "en": "The public register shows practice status under “Entitled to Practise”."
+      }
+    },
+    {
+      "id": "lifeline-au",
+      "countryCode": "AU",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Lifeline 危机支持热线",
+        "zh-Hant": "Lifeline 危機支援專線",
+        "en": "Lifeline Crisis Support"
+      },
+      "sourceURL": "https://www.lifeline.org.au/get-help/national-services/lifeline-crisis-support",
+      "checkedOn": "2026-12-13",
+      "phone": "13 11 14",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "英语。普通话和粤语口译可先拨 TIS National 131 450，再要求转接 Lifeline 13 11 14",
+        "zh-Hant": "英語。如需國語或廣東話口譯，可先撥 TIS National 131 450，再請對方轉接 Lifeline 13 11 14",
+        "en": "English. For Mandarin or Cantonese interpreting, call TIS National on 131 450 and ask for Lifeline on 13 11 14."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "澳大利亚境内也可发短信到 0477 13 11 14。",
+        "zh-Hant": "在澳洲境內也可傳簡訊至 0477 13 11 14。",
+        "en": "In Australia, text support is also available on 0477 13 11 14."
+      }
+    },
+    {
+      "id": "beyond-blue",
+      "countryCode": "AU",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Beyond Blue 心理咨询",
+        "zh-Hant": "Beyond Blue 心理諮詢",
+        "en": "Beyond Blue counselling"
+      },
+      "sourceURL": "https://www.beyondblue.org.au/get-support/talk-to-a-counsellor",
+      "checkedOn": "2026-12-13",
+      "phone": "1300 22 4636",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "英语。普通话和粤语可经 TIS National 131 450 电话口译",
+        "zh-Hant": "英語。可透過 TIS National 131 450 使用國語或廣東話電話口譯",
+        "en": "English. Mandarin and Cantonese interpreting via TIS National on 131 450."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "面向澳大利亚境内所有人，收取本地通话费。",
+        "zh-Hant": "澳洲境內皆可使用，通話費按市話費率計算。",
+        "en": "For everyone in Australia. Local call charges apply."
+      }
+    },
+    {
+      "id": "tis-national-au",
+      "countryCode": "AU",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "TIS National 电话口译",
+        "zh-Hant": "TIS National 電話口譯",
+        "en": "TIS National phone interpreting"
+      },
+      "sourceURL": "https://www.tisnational.gov.au/Non-English-speakers/Interpreting-services",
+      "checkedOn": "2026-12-13",
+      "phone": "131 450",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "150 多种语言，包括普通话和粤语",
+        "zh-Hant": "提供 150 多種語言，包括國語及廣東話",
+        "en": "Over 150 languages, including Mandarin and Cantonese."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "澳大利亚政府电话口译服务。可转接的时段取决于对方机构的服务时间。境内按本地通话收费，手机费用可能较高。",
+        "zh-Hant": "澳洲政府電話口譯服務。轉接時間依各機構服務時間而定。境內按市話費率計費，手機費用可能較高。",
+        "en": "Australian Government phone interpreting. Each organisation has its own hours. Local call charges apply in Australia. Mobile charges may be higher."
+      }
+    },
+    {
+      "id": "home-affairs-visas",
+      "countryCode": "AU",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "澳大利亚内政部签证查询",
+        "zh-Hant": "澳洲內政部簽證查詢",
+        "en": "Australian Home Affairs visa finder"
+      },
+      "sourceURL": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "home-affairs-scams",
+      "countryCode": "AU",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "澳大利亚内政部签证反诈指南",
+        "zh-Hant": "澳洲內政部簽證防詐指南",
+        "en": "Australian Home Affairs visa scam guidance"
+      },
+      "sourceURL": "https://immi.homeaffairs.gov.au/support-subsite/Pages/Scams/What-you-need-to-know.aspx",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "home-affairs-agent",
+      "countryCode": "AU",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "澳大利亚内政部如何查找注册移民代理",
+        "zh-Hant": "澳洲內政部如何尋找註冊移民代理",
+        "en": "Australian Home Affairs guide to registered migration agents"
+      },
+      "sourceURL": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "omara-register",
+      "countryCode": "AU",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "OMARA 注册移民代理查询",
+        "zh-Hant": "OMARA 註冊移民代理查詢",
+        "en": "OMARA register of migration agents"
+      },
+      "sourceURL": "https://portal.mara.gov.au/search-the-register-of-migration-agents/",
+      "checkedOn": "2026-12-13",
+      "details": {
+        "zh-Hans": "可按姓名、注册号（MARN）或公司名查询。",
+        "zh-Hant": "可依姓名、註冊編號（MARN）或公司名稱查詢。",
+        "en": "Search by name, registration number (MARN) or business name."
+      }
+    },
+    {
+      "id": "tell-lifeline",
+      "countryCode": "JP",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "TELL Lifeline 英语心理支持热线",
+        "zh-Hant": "TELL Lifeline 英語心理支援專線",
+        "en": "TELL Lifeline"
+      },
+      "sourceURL": "https://telljp.com/tell-hours/",
+      "checkedOn": "2026-12-13",
+      "phone": "0800-300-8355",
+      "languages": {
+        "zh-Hans": "英语",
+        "zh-Hant": "英語",
+        "en": "English"
+      },
+      "hours": {
+        "zh-Hans": "电话（日本时间）周日、周一 05:30–23:00，周二至周五 09:00–16:00 和 19:30–23:00，周六 09:00–23:00。",
+        "zh-Hant": "電話服務時間（日本時間）週日、週一 05:30–23:00，週二至週五 09:00–16:00 及 19:30–23:00，週六 09:00–23:00。",
+        "en": "Phone hours in Japan time. Sun and Mon 05:30–23:00, Tue–Fri 09:00–16:00 and 19:30–23:00, Sat 09:00–23:00."
+      },
+      "details": {
+        "zh-Hans": "仅限身在日本的人拨打。",
+        "zh-Hant": "限在日本境內撥打。",
+        "en": "For callers in Japan only."
+      }
+    },
+    {
+      "id": "yorisoi-foreign",
+      "countryCode": "JP",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Yorisoi 外语生活困扰咨询热线",
+        "zh-Hant": "Yorisoi 外語生活困擾諮詢專線",
+        "en": "Yorisoi Hotline foreign-language support"
+      },
+      "sourceURL": "https://www.since2011.net/yorisoi/n2/",
+      "checkedOn": "2026-12-13",
+      "phone": "0120-279-338",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "中文、英语等。中文服务按日期和时段轮班，详见官网当月排班表。",
+        "zh-Hant": "提供中文、英語等語言。中文服務時段依日期而異，詳見官網當月班表。",
+        "en": "Chinese, English and other languages. Chinese availability varies by date and time. See the monthly schedule."
+      },
+      "hours": {
+        "zh-Hans": "每天 10:00–22:00（日本时间）",
+        "zh-Hant": "每天 10:00–22:00（日本時間）",
+        "en": "Daily, 10:00 to 22:00 Japan time."
+      },
+      "details": {
+        "zh-Hans": "免费电话，在日本境内拨打，听完日语语音提示后按 2。福岛县请拨 0120-279-226。",
+        "zh-Hant": "免付費電話，在日本境內撥打，聽完日語語音提示後按 2。福島縣請撥 0120-279-226。",
+        "en": "Toll-free from within Japan. Press 2 after the Japanese greeting. In Fukushima, call 0120-279-226."
+      }
+    },
+    {
+      "id": "isa-permanent-residence",
+      "countryCode": "JP",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "日本出入国在留管理厅永住许可申请",
+        "zh-Hant": "日本出入國在留管理廳永住許可申請",
+        "en": "Japan Immigration Services Agency permanent residence applications"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/applications/procedures/16-4.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "isa-scams",
+      "countryCode": "JP",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "日本出入国在留管理厅冒充来电与邮件反诈提醒",
+        "zh-Hant": "日本出入國在留管理廳冒名來電與電子郵件防詐提醒",
+        "en": "Japan Immigration Services Agency warnings about impersonation calls and emails"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/publications/others/nyuukokukanri01_00142.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "nichibenren-lawyer-search",
+      "countryCode": "JP",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "日本律师联合会律师信息查询",
+        "zh-Hant": "日本律師聯合會律師資訊查詢",
+        "en": "Japan Federation of Bar Associations lawyer search"
+      },
+      "sourceURL": "https://member.nichibenren.or.jp/general_search",
+      "checkedOn": "2026-12-09",
+      "details": {
+        "zh-Hans": "可查询目前在日本律师联合会登记的所有律师。页面为日语。",
+        "zh-Hant": "可查詢目前在日本律師聯合會登記的所有律師。頁面為日語。",
+        "en": "Search all lawyers currently registered with the federation. The page is in Japanese."
+      }
+    },
+    {
+      "id": "houterasu-multilingual",
+      "countryCode": "JP",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "日本司法支援中心（法Terrace）多语言信息服务",
+        "zh-Hant": "日本司法支援中心（法Terrace）多語言資訊服務",
+        "en": "Japan Legal Support Center (Houterasu) Multilingual Information Service"
+      },
+      "sourceURL": "https://www.houterasu.or.jp/site/foreign-nationals/",
+      "checkedOn": "2026-12-13",
+      "phone": "0570-078377",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "中文、英语、韩语、越南语等 10 种语言及简明日语",
+        "zh-Hant": "中文、英語、韓語、越南語等 10 種語言及簡明日語",
+        "en": "Chinese, English, Korean, Vietnamese and other languages, plus Easy Japanese."
+      },
+      "hours": {
+        "zh-Hans": "周一至周五 09:00–17:00（日本时间，节假日和年末年初休息）",
+        "zh-Hant": "週一至週五 09:00–17:00（日本時間，國定假日及年末年初休息）",
+        "en": "Mon–Fri, 9 am to 5 pm Japan time, excluding public holidays and the year-end and New Year closure."
+      },
+      "details": {
+        "zh-Hans": "免费介绍日本法律制度和可咨询的律师会、相关机构，需自付通话费。用网络电话或预付费手机请拨 050-3754-5430。",
+        "zh-Hant": "免費介紹日本法律制度和可諮詢的律師公會、相關機構，需自付通話費。用網路電話或預付卡手機請撥 050-3754-5430。",
+        "en": "Free information on Japan's legal system, bar associations and relevant organisations; standard call charges apply. From IP phones or prepaid mobiles, call 050-3754-5430."
+      }
+    },
+    {
+      "id": "telefonseelsorge-de",
+      "countryCode": "DE",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "TelefonSeelsorge 德国心理支持热线",
+        "zh-Hant": "TelefonSeelsorge 德國心理支援專線",
+        "en": "TelefonSeelsorge"
+      },
+      "sourceURL": "https://www.telefonseelsorge.de/telefon/",
+      "checkedOn": "2026-12-13",
+      "phone": "0800 111 0 111",
+      "languages": {
+        "zh-Hans": "仅德语",
+        "zh-Hant": "僅德語",
+        "en": "German only"
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时，含周日和公共假日",
+        "zh-Hant": "每天 24 小時，含週日及國定假日",
+        "en": "24 hours a day, including Sundays and public holidays."
+      },
+      "details": {
+        "zh-Hans": "德国境内还可拨 0800 111 0 222 或 116 123。",
+        "zh-Hant": "在德國境內也可撥打 0800 111 0 222 或 116 123。",
+        "en": "Other numbers in Germany are 0800 111 0 222 and 116 123."
+      }
+    },
+    {
+      "id": "bamf-settlement-permit",
+      "countryCode": "DE",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "德国联邦移民与难民局：在德国长期定居",
+        "zh-Hant": "德國聯邦移民與難民署：在德國長期定居",
+        "en": "BAMF: Settling in Germany"
+      },
+      "sourceURL": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/Niederlassen/niederlassen-node.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "bamf-working-living-hotline",
+      "countryCode": "DE",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "「在德国工作与生活」咨询热线",
+        "zh-Hant": "「在德國工作與生活」諮詢專線",
+        "en": "Hotline Working and Living in Germany"
+      },
+      "sourceURL": "https://www.bamf.de/EN/Service/ServiceCenter/ThemenHotlines/ArbeitenUndLeben/arbeitenundleben-node.html",
+      "checkedOn": "2026-12-13",
+      "phone": "+49 30 1815-1111",
+      "languages": {
+        "zh-Hans": "德语和英语",
+        "zh-Hant": "德語和英語",
+        "en": "German and English."
+      },
+      "hours": {
+        "zh-Hans": "周一至周四 09:00–16:00，周五 09:00–12:00（中欧时间 CET）",
+        "zh-Hant": "週一至週四 09:00–16:00，週五 09:00–12:00（中歐時間 CET）",
+        "en": "Mon–Thu 09:00–16:00 and Fri 09:00–12:00 CET."
+      },
+      "details": {
+        "zh-Hans": "由德国联邦移民与难民局和联邦劳动局共同运营，德国境内座机按普通通话收费。",
+        "zh-Hant": "由德國聯邦移民與難民署及聯邦勞動局共同營運，德國境內市話依一般費率計費。",
+        "en": "Run jointly by BAMF and the Federal Employment Agency. Standard rates apply to German landline calls."
+      }
+    },
+    {
+      "id": "ejf-berlin",
+      "countryCode": "DE",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "柏林 EJF 移民与难民咨询",
+        "zh-Hant": "柏林 EJF 移民與難民諮詢",
+        "en": "EJF migration and refugee counselling in Berlin"
+      },
+      "sourceURL": "https://www.ejf.de/hilfe-und-arbeitsfelder/hilfe-in-besonderen-lebenssituationen/migration-und-integration-1/migrationsrechts-und-fluechtlingsberatung",
+      "checkedOn": "2026-12-13",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "中文、德语和英语",
+        "zh-Hant": "中文、德語及英語",
+        "en": "Chinese, German and English."
+      },
+      "hours": {
+        "zh-Hans": "须提前通过电话或电子邮件预约",
+        "zh-Hant": "須事先以電話或電子郵件預約",
+        "en": "Appointments arranged in advance by phone or email."
+      },
+      "details": {
+        "zh-Hans": "面向柏林的移民和难民，提供免费、保密的居留和国籍咨询。",
+        "zh-Hant": "為柏林的移民及難民提供免費且保密的居留與國籍諮詢。",
+        "en": "Free, confidential information on residence and citizenship for migrants and refugees in Berlin."
+      }
+    },
+    {
+      "id": "brak-lawyer-register",
+      "countryCode": "DE",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "德国联邦律师协会官方律师名录",
+        "zh-Hant": "德國聯邦律師公會官方律師名錄",
+        "en": "Official Nationwide Register of Lawyers (BRAK)"
+      },
+      "sourceURL": "https://www.brak.de/service/bundesweites-amtliches-anwaltsverzeichnis/",
+      "checkedOn": "2026-12-13",
+      "details": {
+        "zh-Hans": "可查询在德国执业的所有律师是否登记在册。",
+        "zh-Hant": "可查詢在德國執業的所有律師是否登記在冊。",
+        "en": "Check whether a lawyer is admitted to practise in Germany."
+      }
+    },
+    {
+      "id": "deutschland-visa-fraud",
+      "countryCode": "DE",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "deutschland.de 签证反诈指南",
+        "zh-Hant": "deutschland.de 簽證防詐指南",
+        "en": "deutschland.de guide to visa fraud"
+      },
+      "sourceURL": "https://www.deutschland.de/en/topic/politics/visa-for-germany",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "tautoko-nz",
+      "countryCode": "NZ",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "TAUTOKO 自杀危机热线",
+        "zh-Hant": "TAUTOKO 自殺危機專線",
+        "en": "TAUTOKO Suicide Crisis Helpline"
+      },
+      "sourceURL": "https://www.lifeline.org.nz/services/suicide-crisis-helpline",
+      "checkedOn": "2026-12-13",
+      "phone": "0508 828 865",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "每天 07:00 至午夜（新西兰时间）",
+        "zh-Hant": "每天 07:00 至午夜（紐西蘭時間）",
+        "en": "Daily, 7 am to midnight (New Zealand time)."
+      },
+      "details": {
+        "zh-Hans": "面向新西兰全国有自杀念头的人。",
+        "zh-Hant": "服務對象為紐西蘭各地有自殺念頭的人。",
+        "en": "For people experiencing thoughts of suicide across New Zealand."
+      }
+    },
+    {
+      "id": "nz-1737",
+      "countryCode": "NZ",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "1737 Need to talk? 心理支持热线",
+        "zh-Hant": "1737 Need to talk? 心理支援專線",
+        "en": "1737 Need to talk?"
+      },
+      "sourceURL": "https://www.1737.org.nz/how-1737-works",
+      "checkedOn": "2026-12-13",
+      "phone": "1737",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "在新西兰可拨打或发短信至 1737，获得简短的情绪支持。1737 不属于危机干预团队。",
+        "zh-Hant": "在紐西蘭可撥打 1737 或傳簡訊至 1737，取得短期情緒支持。1737 並非危機介入團隊。",
+        "en": "Call or text 1737 in New Zealand for brief emotional support. The service is separate from crisis teams."
+      }
+    },
+    {
+      "id": "lifeline-aotearoa",
+      "countryCode": "NZ",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Lifeline Aotearoa 支持热线",
+        "zh-Hant": "Lifeline Aotearoa 支援專線",
+        "en": "Lifeline Aotearoa helpline"
+      },
+      "sourceURL": "https://www.lifeline.org.nz/services/lifeline-helpline",
+      "checkedOn": "2026-12-13",
+      "phone": "0800 543 354",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "每天 07:00 至午夜（新西兰时间）",
+        "zh-Hant": "每天 07:00 至午夜（紐西蘭時間）",
+        "en": "Daily, 7 am to midnight (New Zealand time)."
+      },
+      "details": {
+        "zh-Hans": "新西兰境内也可发短信至 4357。",
+        "zh-Hant": "在紐西蘭境內也可傳簡訊至 4357。",
+        "en": "In New Zealand, text support is also available on 4357."
+      }
+    },
+    {
+      "id": "asian-helpline-nz",
+      "countryCode": "NZ",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Asian Family Services 亚裔求助热线",
+        "zh-Hant": "Asian Family Services 亞裔求助專線",
+        "en": "Asian Family Services Asian Helpline"
+      },
+      "sourceURL": "https://www.asianfamilyservices.nz/services",
+      "checkedOn": "2026-12-13",
+      "phone": "0800 862 342",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "普通话、粤语、英语、韩语、越南语、日语、泰语、印地语",
+        "zh-Hant": "國語、廣東話、英語、韓語、越南語、日語、泰語及印地語",
+        "en": "Mandarin, Cantonese, English, Korean, Vietnamese, Japanese, Thai and Hindi."
+      },
+      "hours": {
+        "zh-Hans": "周一至周五 09:00–20:00（新西兰时间）",
+        "zh-Hant": "週一至週五 09:00–20:00（紐西蘭時間）",
+        "en": "Monday to Friday, 09:00–20:00 (New Zealand time)."
+      },
+      "details": {
+        "zh-Hans": "面向新西兰的亚裔群体，提供情绪支持，非危机热线。",
+        "zh-Hant": "為紐西蘭的亞裔社群提供情緒支持，非危機專線。",
+        "en": "Non-crisis emotional support for Asian communities in New Zealand."
+      }
+    },
+    {
+      "id": "inz",
+      "countryCode": "NZ",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "新西兰移民局",
+        "zh-Hant": "紐西蘭移民局",
+        "en": "Immigration New Zealand"
+      },
+      "sourceURL": "https://www.immigration.govt.nz/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "inz-scams",
+      "countryCode": "NZ",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "新西兰移民局防范移民诈骗",
+        "zh-Hant": "紐西蘭移民局防範移民詐騙",
+        "en": "Immigration New Zealand: protecting yourself from scams"
+      },
+      "sourceURL": "https://www.immigration.govt.nz/work/protecting-yourself-from-immigration-scams/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "iaa-register",
+      "countryCode": "NZ",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "新西兰移民顾问管理局持牌顾问查询",
+        "zh-Hant": "紐西蘭移民顧問管理局持牌顧問查詢",
+        "en": "Immigration Advisers Authority licensed adviser register"
+      },
+      "sourceURL": "https://www.iaa.govt.nz/for-migrants/",
+      "checkedOn": "2026-12-13",
+      "details": {
+        "zh-Hans": "可查询某人是否持有有效执照，也可投诉持牌或无牌的移民顾问。",
+        "zh-Hant": "可查詢某人是否持有有效執照，也可投訴持牌或無牌的移民顧問。",
+        "en": "Check whether a person is currently licensed, or make a complaint about a licensed or unlicensed adviser."
+      }
+    },
+    {
+      "id": "pieta",
+      "countryCode": "IE",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Pieta 危机热线",
+        "zh-Hant": "Pieta 危機專線",
+        "en": "Pieta Crisis Helpline"
+      },
+      "sourceURL": "https://www.pieta.ie/faq/",
+      "checkedOn": "2026-12-13",
+      "phone": "1800 247 247",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24 hours a day, 365 days a year."
+      },
+      "details": {
+        "zh-Hans": "面向处于危机中的人，也可发送短信 HELP 至 51444，按标准短信费计。",
+        "zh-Hant": "服務對象為正經歷危機的人，也可傳送簡訊 HELP 至 51444，按一般簡訊費率計費。",
+        "en": "For anyone in crisis. Text HELP to 51444 at standard messaging rates."
+      }
+    },
+    {
+      "id": "samaritans-ireland",
+      "countryCode": "IE",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "Samaritans 爱尔兰情绪支持热线",
+        "zh-Hant": "Samaritans 愛爾蘭情緒支援專線",
+        "en": "Samaritans Ireland"
+      },
+      "sourceURL": "https://www.samaritans.org/ireland/samaritans-ireland/",
+      "checkedOn": "2026-12-13",
+      "phone": "116 123",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24 hours a day, every day of the year."
+      },
+      "details": {
+        "zh-Hans": "在爱尔兰拨打免费。",
+        "zh-Hant": "在愛爾蘭撥打免費。",
+        "en": "Free to call in Ireland."
+      }
+    },
+    {
+      "id": "irish-immigration-service",
+      "countryCode": "IE",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "爱尔兰移民服务署（ISD）",
+        "zh-Hant": "愛爾蘭移民服務署（ISD）",
+        "en": "Irish Immigration Service (Immigration Service Delivery)"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "crosscare-migrant-project",
+      "countryCode": "IE",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "Crosscare 移民服务",
+        "zh-Hant": "Crosscare 移民服務",
+        "en": "Crosscare Migrant Project"
+      },
+      "sourceURL": "https://crosscare.ie/services/migrants-refugees-emigrants/",
+      "checkedOn": "2026-12-13",
+      "phone": "01 873 2844",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "提供中文服务，官网未注明普通话或粤语",
+        "zh-Hant": "提供中文服務，官網未註明是國語或廣東話",
+        "en": "Chinese-language service available. Mandarin or Cantonese not specified."
+      },
+      "hours": {
+        "zh-Hans": "办公室周一至周五 09:00–13:00、14:00–17:00 开放（爱尔兰时间），会谈需预约。",
+        "zh-Hant": "辦公時間為週一至週五 09:00–13:00、14:00–17:00（愛爾蘭時間），會談須預約。",
+        "en": "Office hours are Mon–Fri, 9 am to 1 pm and 2 pm to 5 pm Irish time. Meetings by appointment."
+      },
+      "details": {
+        "zh-Hans": "面向在爱尔兰的非欧盟移民或有非欧盟家庭成员的移民，提供居留、家庭签证和入籍信息。",
+        "zh-Hant": "為在愛爾蘭的非歐盟移民或有非歐盟籍家人的移民，提供居留、家庭簽證和入籍資訊。",
+        "en": "Information on residence, family visas and citizenship for migrants in Ireland from outside the EU or with non-EU family members."
+      }
+    },
+    {
+      "id": "law-society-ireland-solicitor",
+      "countryCode": "IE",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "爱尔兰律师协会 查找律师",
+        "zh-Hant": "愛爾蘭律師公會 尋找律師",
+        "en": "Law Society of Ireland Find a Solicitor"
+      },
+      "sourceURL": "https://www.lawsociety.ie/find-a-solicitor",
+      "checkedOn": "2026-12-13"
+    }
+  ]
+}

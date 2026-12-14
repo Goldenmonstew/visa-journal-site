@@ -1,0 +1,1721 @@
+{
+  "updatedOn": "2026-12-13",
+  "details": [
+    {
+      "id": "PD-652",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "哪些许可可以合计满十年？",
+        "zh-Hant": "哪些許可期間可以合併計入十年？",
+        "en": "Which permissions count towards ten years?"
+      },
+      "summary": {
+        "zh-Hans": "HC 791 列明了哪些许可可以计入 Skilled Worker 的五年定居期。对于十年定居期，条文没有列出可合并的许可类别。",
+        "zh-Hant": "HC 791 列出申請 Skilled Worker 定居時，哪些許可期間可計入五年。至於十年這一項，條文未列出可合併計算的許可類別。",
+        "en": "HC 791 lists permissions that can count towards five years for Skilled Worker settlement. It does not give a corresponding list for the ten-year period."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民规则修订 HC 791 · SW 21.1–21.4",
+        "zh-Hant": "移民規則修正案 HC 791 · SW 21.1–21.4",
+        "en": "Immigration Rules changes HC 791 · SW 21.1–21.4"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6b1a786e03ce23c9c0f8b32b/E03741972__HC_791__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-003",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "定居改革后续各阶段何时生效？",
+        "zh-Hant": "定居改革後續各階段何時生效？",
+        "en": "When will the later settlement changes take effect?"
+      },
+      "summary": {
+        "zh-Hans": "首批 Skilled Worker 定居变更从 2027 年 1 月 27 日起生效。说明文件提到，后续措施从 2027 年起分批写入移民规则，没有列出各批日期。",
+        "zh-Hant": "首波 Skilled Worker 定居規定將於 2027 年 1 月 27 日生效。說明文件提到，後續措施自 2027 年起分批納入移民規則，未逐一列出生效日。",
+        "en": "The first Skilled Worker settlement changes take effect on 27 January 2027. Further changes are planned in stages from 2027, without individual start dates."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "HC 791 说明备忘录 · §5.14",
+        "zh-Hant": "HC 791 說明備忘錄 · §5.14",
+        "en": "HC 791 explanatory memorandum · §5.14"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6b1a797a9155be4b7811ed0a/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Web_Accessible_.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-001",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "定居改革的办理细节",
+        "zh-Hant": "定居改革的作業細節",
+        "en": "How the settlement reforms will work in practice"
+      },
+      "summary": {
+        "zh-Hans": "政府说还会听取受影响群体的意见，再发布指引说明具体办理方式。回应文件没有列出全部操作细节。",
+        "zh-Hant": "政府表示會繼續聽取受影響民眾的意見，再公布辦理指引。回應文件尚未列出完整的作業細節。",
+        "en": "The government plans to consult affected groups further and publish guidance on how to put the framework into practice."
+      },
+      "clarification": {
+        "zh-Hans": "实施前，具体日期未提及。",
+        "zh-Hant": "實施前，未載明確切日期。",
+        "en": "Before implementation. No date is given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 10",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 10",
+        "en": "Settlement consultation response CP 1707 · p. 10"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-002",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "后续改革的影响评估",
+        "zh-Hant": "後續改革的影響評估",
+        "en": "Impact assessments for later phases"
+      },
+      "summary": {
+        "zh-Hans": "与 HC 791 一同发布的评估只涵盖首批定居改革。政府会为后续阶段另做评估。",
+        "zh-Hant": "隨 HC 791 公布的評估僅涵蓋第一階段的定居改革。政府會另行評估後續各階段的影響。",
+        "en": "The assessment accompanying HC 791 covers only the first phase of the settlement reforms. Later phases will have separate assessments."
+      },
+      "clarification": {
+        "zh-Hans": "随各阶段实施，具体日期未提及。",
+        "zh-Hant": "配合各階段實施，未載明確切日期。",
+        "en": "Alongside each later phase. No dates are given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "HC 791 说明备忘录 · §9.3–9.4",
+        "zh-Hant": "HC 791 說明備忘錄 · §9.3–9.4",
+        "en": "HC 791 explanatory memorandum · §9.3–9.4"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6b1a797a9155be4b7811ed0a/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Web_Accessible_.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-004",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "新规如何看待生效前的记录？",
+        "zh-Hant": "新制實施前的紀錄會如何採計？",
+        "en": "How will earlier events be treated?"
+      },
+      "summary": {
+        "zh-Hans": "政府回应说明一般按作决定时的规则审理，也可能有过渡安排。改革前领取福利或违反移民规定的记录如何计入，没有逐项说明。",
+        "zh-Hant": "政府回應指出，原則上依作成決定時的規定審查，也可能另訂過渡措施。新制實施前領取福利或違反移民規定的紀錄如何採計，文件未逐項說明。",
+        "en": "The response describes a general rule of using the rules at the time of decision, subject to transitional provisions. It does not spell out how earlier benefit claims or immigration breaches will count."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 41",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 41",
+        "en": "Settlement consultation response CP 1707 · p. 41"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-005",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "哪些收入可以计入定居改革的门槛？",
+        "zh-Hant": "哪些收入可計入新制定居門檻？",
+        "en": "Which earnings will count under the reforms?"
+      },
+      "summary": {
+        "zh-Hans": "政府回应列出年收入门槛，未说明奖金、自雇收入或海外收入如何计入，也没有说明用税前还是税后金额。",
+        "zh-Hant": "政府回應列出年收入門檻，未說明獎金、自營所得或海外所得如何採計，也未說明以稅前或稅後金額為準。",
+        "en": "The response gives annual thresholds but does not specify how bonuses, self-employment income or overseas earnings count, or whether to use gross or net figures."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · pp. 15–16",
+        "zh-Hant": "定居改革政府回應 CP 1707 · pp. 15–16",
+        "en": "Settlement consultation response CP 1707 · pp. 15–16"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-006",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "收入按哪一年算，怎么证明？",
+        "zh-Hant": "收入年度如何認定，須附哪些證明？",
+        "en": "How will a year of earnings be measured?"
+      },
+      "summary": {
+        "zh-Hans": "定居改革允许选取收入较高的年份。文件没有说明按纳税年度还是连续十二个月计算，也没列出证明材料。",
+        "zh-Hant": "定居改革允許採計收入較高的年度。文件未說明以課稅年度或連續十二個月計算，也未列出應備的證明文件。",
+        "en": "The framework allows applicants to use their better earning years. It does not specify tax years or rolling twelve-month periods, or list the evidence required."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 16",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 16",
+        "en": "Settlement consultation response CP 1707 · p. 16"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-007",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "门槛调整后，往年收入和哪一档比？",
+        "zh-Hant": "門檻調整後，往年收入適用哪一年的標準？",
+        "en": "Which threshold applies to past earnings?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案把收入门槛与所得税门槛挂钩。税收标准调整后，往年收入是按当年的门槛还是申请时的门槛核对，文件未说明。",
+        "zh-Hant": "改革方案讓收入門檻隨所得稅門檻調整。調整後，過去的收入應按當年或申請時的標準核對，文件未說明。",
+        "en": "Earnings thresholds will track income tax thresholds. The response does not say whether past earnings will be compared with the threshold for that year or the one at application."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 15",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 15",
+        "en": "Settlement consultation response CP 1707 · p. 15"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-008",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "苏格兰纳税人适用哪套收入门槛？",
+        "zh-Hant": "蘇格蘭納稅人適用哪一套收入門檻？",
+        "en": "Which thresholds apply to Scottish taxpayers?"
+      },
+      "summary": {
+        "zh-Hans": "定居改革附件以英格兰的所得税档位说明较高收入门槛，未交代苏格兰税档不同时怎样处理。",
+        "zh-Hant": "定居改革附件以英格蘭的所得稅級距說明較高的收入門檻，未說明蘇格蘭的級距不同時如何認定。",
+        "en": "The annex refers to income tax bands in England. It does not explain how the higher earnings thresholds will work where Scottish tax bands differ."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · pp. 15, 52",
+        "zh-Hant": "定居改革政府回應 CP 1707 · pp. 15, 52",
+        "en": "Settlement consultation response CP 1707 · pp. 15, 52"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-009",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "最低收入要求有哪些豁免？",
+        "zh-Hant": "哪些人可免除最低收入要求？",
+        "en": "Who will be exempt from the minimum income requirement?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案列举了儿童、年满 65 岁者和因身心状况无法达标的人。文件未说明是否还有其他豁免，也未列出身心状况的认定标准。",
+        "zh-Hant": "改革方案列舉兒童、年滿 65 歲者及因身心狀況無法達標者。文件未說明是否另有其他豁免，也未列出身心狀況的認定標準。",
+        "en": "The response names children, people aged 65 or over and those unable to meet the threshold for health reasons. It gives no full list or criteria for assessing health exemptions."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 15",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 15",
+        "en": "Settlement consultation response CP 1707 · p. 15"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-010",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "伴侣在什么情况下可以合并收入？",
+        "zh-Hant": "伴侶在什麼情況下可以合併計算收入？",
+        "en": "When can partners combine earnings?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案允许部分伴侣合并收入，提到关系必须真实且持续，只有一方可依赖另一方的收入。哪些伴侣符合全部条件，文件没有完整说明。",
+        "zh-Hant": "改革方案允許部分伴侶合併計算收入，並提到雙方關係須真實且持續，僅一方可仰賴另一方的收入。文件未列出完整的適用條件。",
+        "en": "The framework lets some couples combine earnings. It requires an ongoing genuine relationship and allows only one partner to rely on the other’s earnings, but does not fully define eligible couples."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 17",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 17",
+        "en": "Settlement consultation response CP 1707 · p. 17"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-011",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "三年定居路径中的顶尖人才如何认定？",
+        "zh-Hant": "三年定居途徑如何認定頂尖人才？",
+        "en": "Who qualifies for the three-year talent route?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案把 Highest Talent Group 列为一项途径，脚注说明仍待审查。文件没有列明进入这一组的资格。",
+        "zh-Hant": "改革方案將 Highest Talent Group 列為一種途徑，註腳說明仍待審查。文件未列明這一組的資格條件。",
+        "en": "The reform table lists a Highest Talent Group option but leaves its eligibility criteria for review."
+      },
+      "clarification": {
+        "zh-Hans": "待移民咨询委员会提交报告后审查，日期未提及。",
+        "zh-Hant": "待移民諮詢委員會提出報告後審查，未載明日期。",
+        "en": "Review awaits the Migration Advisory Committee report. No date is given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 46",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 46",
+        "en": "Settlement consultation response CP 1707 · p. 46"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-013",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "哪些福利会计入，哪些情况可豁免？",
+        "zh-Hant": "哪些福利會列入計算，哪些情況可豁免？",
+        "en": "Which benefits and exemptions will count?"
+      },
+      "summary": {
+        "zh-Hans": "政府先沿用现有的公共福利定义，再确定定居改革涵盖哪些补助，以及为弱势群体提供哪些保障或豁免。",
+        "zh-Hant": "政府將先沿用現行的公共福利定義，再決定定居新制涵蓋哪些補助，以及弱勢族群可享有哪些保障或豁免。",
+        "en": "The government will start with the existing definition of public funds. The final list of benefits and the safeguards or exemptions for vulnerable groups are still open."
+      },
+      "clarification": {
+        "zh-Hans": "保障和豁免细节在实施前公布，具体日期未提及。",
+        "zh-Hant": "保障與豁免措施的細節將於實施前公布，未載明確切日期。",
+        "en": "Safeguards and exemptions will be detailed before implementation. No date is given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 18",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 18",
+        "en": "Settlement consultation response CP 1707 · p. 18"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-014",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "家人领取的福利会算到申请人名下吗？",
+        "zh-Hant": "家人領取的福利會算在申請人名下嗎？",
+        "en": "Will benefits claimed by family members count?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案说的是申请人本人使用公共福利的情况，没有说明伴侣或子女领取的福利如何处理。",
+        "zh-Hant": "改革方案談的是申請人本人使用公共福利的情形，未說明如何處理伴侶或子女領取的福利。",
+        "en": "The response discusses the applicant’s own use of public funds. It does not say how claims by a partner or child will be treated."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 18",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 18",
+        "en": "Settlement consultation response CP 1707 · p. 18"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-015",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "哪些移民违规会延长定居年限？",
+        "zh-Hant": "哪些違反移民規定的行為會延長定居年限？",
+        "en": "Which immigration breaches will extend the qualifying period?"
+      },
+      "summary": {
+        "zh-Hans": "改革回应举了成年后逾期居留、违反许可条件、申请中欺骗等例子，完整清单留给移民规则列明。",
+        "zh-Hant": "改革回應列舉成年後逾期居留、違反許可條件及申請時欺瞞等情形，完整清單留待移民規則明訂。",
+        "en": "The response gives examples such as overstaying, breaking a visa condition or using deception as an adult. The full list is left to the Immigration Rules."
+      },
+      "clarification": {
+        "zh-Hans": "随相关移民规则公布，具体日期未提及。",
+        "zh-Hant": "隨相關移民規則公布，未載明確切日期。",
+        "en": "With the relevant Immigration Rules. No date is given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 13",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 13",
+        "en": "Settlement consultation response CP 1707 · p. 13"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-016",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "违规后的二十年从何时起算？",
+        "zh-Hant": "違規後的二十年從何時起算？",
+        "en": "When would the twenty years start after a breach?"
+      },
+      "summary": {
+        "zh-Hans": "改革方案为成年后有指定违规记录的人列出二十年路径，未说明从哪天起算，也没说会追溯多久以前的违规。",
+        "zh-Hant": "改革方案為成年後有特定違規紀錄者列出二十年途徑，未說明從哪一天起算，也未載明違規紀錄的追溯期間。",
+        "en": "The framework sets out a twenty-year route for certain breaches in adulthood. It gives no start point for that period or limit on how far back to look."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · pp. 13, 46",
+        "zh-Hant": "定居改革政府回應 CP 1707 · pp. 13, 46",
+        "en": "Settlement consultation response CP 1707 · pp. 13, 46"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-018",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "欠政府的款项包括哪些？",
+        "zh-Hant": "積欠政府的款項包括哪些？",
+        "en": "Which debts to government will count?"
+      },
+      "summary": {
+        "zh-Hans": "定居改革回应列举了医疗费、税款、国民保险费和欠内政部的诉讼费，未列明最低金额，也没有给出完整清单。",
+        "zh-Hant": "定居改革回應列舉醫療費、稅款、國民保險費及積欠內政部的訴訟費，未載明金額下限，也未提供完整清單。",
+        "en": "The response mentions NHS bills, tax, National Insurance and litigation costs owed to the Home Office. It gives neither a minimum amount nor an exhaustive list."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 12",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 12",
+        "en": "Settlement consultation response CP 1707 · p. 12"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-020",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "英国生活考试会怎样改版？",
+        "zh-Hant": "英國生活測驗會如何改版？",
+        "en": "How will the Life in the UK Test change?"
+      },
+      "summary": {
+        "zh-Hans": "政府正在检视考试内容，希望更贴近当代英国生活。回应文件没有公布新版内容或启用日期。",
+        "zh-Hant": "政府正檢討測驗內容，希望更貼近當代英國生活。回應文件未公布新版內容或啟用日期。",
+        "en": "The government is reviewing the test to reflect life in the UK today. The response does not set out a revised syllabus or launch date."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 21",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 21",
+        "en": "Settlement consultation response CP 1707 · p. 21"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-037",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "哪些护工适用失业后的求职宽限期？",
+        "zh-Hant": "哪些照顧服務員適用失業後的求職寬限期？",
+        "en": "Which care workers get extra time to find a job?"
+      },
+      "summary": {
+        "zh-Hans": "政府说，从 2027 年 2 月 1 日起，因雇主的担保执照被吊销而失业的护工最多有 120 天取得新工作邀约，另有 60 天处理签证和雇佣手续。文件没说是否仅限适用过渡安排的护工，也没提其他失业原因。",
+        "zh-Hant": "政府表示，自 2027 年 2 月 1 日起，因雇主的擔保執照遭吊銷而失業的照顧服務員，最多有 120 天取得新工作的錄取通知，另有 60 天辦理簽證與聘僱手續。文件未說明是否僅限適用過渡措施者，也未提及其他失業原因。",
+        "en": "From 1 February 2027, care workers who lose their job because their sponsor’s licence is revoked have up to 120 days to secure an offer and another 60 days to sort out their visa and employment. The response does not say whether this is limited to the transitional group or covers other reasons for job loss."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "定居改革政府回应 CP 1707 · p. 43",
+        "zh-Hant": "定居改革政府回應 CP 1707 · p. 43",
+        "en": "Settlement consultation response CP 1707 · p. 43"
+      },
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-076",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "工作签证的新薪资门槛和折扣",
+        "zh-Hant": "工作簽證的新薪資門檻與減免",
+        "en": "New work visa salary thresholds and discounts"
+      },
+      "summary": {
+        "zh-Hans": "预算案计划从 2027 年春季起调整薪资标准和新入职者折扣。文件没有列出各职业的新金额或过渡安排。",
+        "zh-Hant": "預算案規劃自 2027 年春季起調整薪資標準及新進人員適用的減免。文件未列出各職業的新金額或過渡措施。",
+        "en": "The Budget plans changes to salary thresholds and new entrant discounts from spring 2027. It gives no new amounts by occupation or transitional arrangements."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "英国 2026 年预算案 · §7.9",
+        "zh-Hant": "英國 2026 年預算案 · §7.9",
+        "en": "UK Budget 2026 · §7.9"
+      },
+      "sourceURL": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-079",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-skilled-worker"
+      ],
+      "title": {
+        "zh-Hans": "失业后找新工作的时间如何分档？",
+        "zh-Hant": "失業後另覓工作的期限如何分級？",
+        "en": "How much time would workers have to find a new job?"
+      },
+      "summary": {
+        "zh-Hans": "预算案拟在 2027 年为部分高技能人员提供最长六个月的求职期，长短与上一份高薪工作的年限有关。具体适用对象和各档期限未列明。",
+        "zh-Hant": "預算案規劃於 2027 年讓部分高技能工作者有最長六個月另覓工作，期限取決於上一份高薪工作的年資。適用對象及各級期限尚未列明。",
+        "en": "The Budget proposes up to six months in 2027 for certain highly skilled workers to find another job, depending on time in their last high-paid role. It gives no full eligibility criteria or bands."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "英国 2026 年预算案 · §7.9",
+        "zh-Hant": "英國 2026 年預算案 · §7.9",
+        "en": "UK Budget 2026 · §7.9"
+      },
+      "sourceURL": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-091",
+      "countryCode": "CA",
+      "journeyTemplateIDs": [
+        "ca-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "闰日签署入籍申请，从哪天往前算？",
+        "zh-Hant": "閏日簽署入籍申請，往前推算到哪一天？",
+        "en": "Where does the five-year period start for a leap-day signature?"
+      },
+      "summary": {
+        "zh-Hans": "移民部说明入籍按签署前五年计算实际居住天数，闰日也算一天。但在 2 月 29 日签署时，五年前没有同月同日，说明中没有指定起点。",
+        "zh-Hant": "移民部按簽署入籍申請前五年計算實際居住天數，閏日也算一天。若在 2 月 29 日簽署，五年前沒有同月同日，文件未指定起算日。",
+        "en": "IRCC counts the five years before signature, including leap days. For an application signed on 29 February, the guide gives no start date for a year with no matching day."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "IRCC 实际居住天数计算说明",
+        "zh-Hant": "IRCC 實際居住天數計算說明",
+        "en": "IRCC guidance on physical presence"
+      },
+      "sourceURL": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/canadian-citizenship/grant/residence/calculate-physical-presence.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-085",
+      "countryCode": "AU",
+      "journeyTemplateIDs": [
+        "au-186-trt"
+      ],
+      "title": {
+        "zh-Hans": "186 TRT 分段累计满两年怎么算？",
+        "zh-Hant": "186 TRT 分段累計兩年如何計算？",
+        "en": "How do separate periods add up to two years for 186 TRT?"
+      },
+      "summary": {
+        "zh-Hans": "条例允许合并多段符合条件的持签时间。涉及闰年时，文件没有说明分段累计满两年相当于多少天。",
+        "zh-Hant": "條例允許合併多段符合條件的持有簽證期間。若跨越閏年，條文未說明分段累計兩年相當於幾天。",
+        "en": "The regulations allow time on qualifying visas to be added together. They do not give a day count for separate periods spanning a leap year."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "《移民条例》卷二 · 186.226–227",
+        "zh-Hant": "《移民條例》第二卷 · 186.226–227",
+        "en": "Migration Regulations 1994, vol. 2 · 186.226–227"
+      },
+      "sourceURL": "https://www.legislation.gov.au/F1996B03551/2026-11-03/2026-11-03/text/original/epub/OEBPS/document_2/document_2.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-108",
+      "countryCode": "AU",
+      "journeyTemplateIDs": [
+        "au-hk-189-191"
+      ],
+      "title": {
+        "zh-Hans": "香港类别的连续居住允许离境多久？",
+        "zh-Hant": "香港類別的連續居住期間可離境多久？",
+        "en": "How much time abroad is allowed for the Hong Kong streams?"
+      },
+      "summary": {
+        "zh-Hans": "189 和 191 香港类别都要求申请前连续以澳大利亚为通常居住地。这两条规定没有列出离境天数上限。",
+        "zh-Hant": "189 與 191 香港類別都要求申請前連續以澳洲為通常居住地。這兩條規定未列出離境天數上限。",
+        "en": "The 189 and 191 Hong Kong streams require continuous usual residence in Australia before application. Neither provision states a maximum number of days abroad."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "《移民条例》卷二 · 189.242, 191.232",
+        "zh-Hant": "《移民條例》第二卷 · 189.242, 191.232",
+        "en": "Migration Regulations 1994, vol. 2 · 189.242, 191.232"
+      },
+      "sourceURL": "https://www.legislation.gov.au/F1996B03551/2026-11-03/2026-11-03/text/original/epub/OEBPS/document_2/document_2.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-123",
+      "countryCode": "DE",
+      "journeyTemplateIDs": [
+        "de-settlement"
+      ],
+      "title": {
+        "zh-Hans": "蓝卡持有人换工作有空档，前后月份能合计吗？",
+        "zh-Hant": "藍卡持有人轉職有空檔，前後月份能否合計？",
+        "en": "Can Blue Card holders add up work on either side of a gap?"
+      },
+      "summary": {
+        "zh-Hans": "《居留法》要求有符合条件的就业和同期养老保障。条文没有说明换工作中间有空档时，两段合格就业能否合计。",
+        "zh-Hant": "《居留法》要求符合條件的就業期間須有相應的退休保障。轉職期間若有空檔，條文未說明前後兩段符合條件的就業期間能否合併計算。",
+        "en": "The Residence Act requires qualifying employment with pension coverage for that period. It does not say whether periods separated by a gap between jobs can be combined."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "德国《居留法》 · § 18c (2)",
+        "zh-Hant": "德國《居留法》 · § 18c (2)",
+        "en": "German Residence Act · § 18c (2)"
+      },
+      "sourceURL": "https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-125",
+      "countryCode": "DE",
+      "journeyTemplateIDs": [
+        "de-settlement"
+      ],
+      "title": {
+        "zh-Hans": "申请欧盟长期居留，离境累计超过十个月怎么扣？",
+        "zh-Hant": "申請歐盟長期居留，離境累計超過十個月如何扣除？",
+        "en": "How are absences over ten months in total deducted for EU long-term residence?"
+      },
+      "summary": {
+        "zh-Hans": "《居留法》这项规定允许把单次不超过连续六个月、累计不超过十个月的离境时间计入居住期。累计超限时，条文没有说明是扣除导致超限的整次离境，还是只扣超出的部分。",
+        "zh-Hant": "《居留法》這項規定允許將單次不超過連續六個月、累計不超過十個月的離境期間計入居住年限。累計超過上限時，條文未說明應扣除該次離境的全部期間，或僅扣除超出的部分。",
+        "en": "This provision counts absences of up to six consecutive months per trip and ten months in total. If a trip takes the total over the limit, it does not say whether to deduct the whole trip or just the excess."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "德国《居留法》 · § 9b Abs. 1 S. 1 Nr. 1 b",
+        "zh-Hant": "德國《居留法》 · § 9b Abs. 1 S. 1 Nr. 1 b",
+        "en": "German Residence Act · § 9b Abs. 1 S. 1 Nr. 1 b"
+      },
+      "sourceURL": "https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-157",
+      "countryCode": "DE",
+      "journeyTemplateIDs": [
+        "de-settlement"
+      ],
+      "title": {
+        "zh-Hans": "欧盟长期居留的新中断规则适用于以往的出境吗？",
+        "zh-Hant": "歐盟長期居留的新中斷規定適用於過去的出境嗎？",
+        "en": "Does the new EU long-term residence rule cover earlier departures?"
+      },
+      "summary": {
+        "zh-Hans": "在德国获国际保护的人，如果被发现在另一成员国没有当地居留权，修法规定这次出境会中断居住期。条文没有说明是否追溯到生效前的出境。",
+        "zh-Hant": "在德國獲國際保護者若在另一會員國被查獲無當地居留權，依修正條文，這次出境會中斷居住期間。條文未說明是否適用於生效前的出境。",
+        "en": "For people granted international protection in Germany, a departure interrupts residence if they are found in another member state without a right to stay there. The amendment does not address earlier departures."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "联邦法律公报 2026 年第 111 号 · Art. 2 Nr. 3",
+        "zh-Hant": "聯邦法律公報 2026 年第 111 號 · Art. 2 Nr. 3",
+        "en": "Federal Law Gazette 2026 I No. 111 · Art. 2 Nr. 3"
+      },
+      "sourceURL": "https://www.recht.bund.de/bgbl/1/2026/111/regelungstext.pdf?__blob=publicationFile",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-156",
+      "countryCode": "DE",
+      "journeyTemplateIDs": [
+        "de-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍限制期是否涉及新规生效前的撤销决定？",
+        "zh-Hant": "入籍限制期是否適用於新制生效前的撤銷決定？",
+        "en": "Does the naturalisation bar cover past withdrawals?"
+      },
+      "summary": {
+        "zh-Hans": "修法规定，原入籍决定被依法撤销且已无法再申诉时，会触发入籍限制期。对于新规生效前已确定的撤销决定，修法没有列出过渡安排。",
+        "zh-Hant": "修法規定，原入籍處分遭撤銷且已確定時，會開始計算入籍限制期。對於新制生效前已確定的撤銷處分，修正條文未列過渡措施。",
+        "en": "The amendment introduces a bar on naturalisation following a final withdrawal of citizenship under section 35. It gives no transitional rule for withdrawals already final when it took effect."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "联邦法律公报 2025 年第 364 号 · Art. 3, § 35a",
+        "zh-Hant": "聯邦法律公報 2025 年第 364 號 · Art. 3, § 35a",
+        "en": "Federal Law Gazette 2025 I No. 364 · Art. 3, § 35a"
+      },
+      "sourceURL": "https://www.recht.bund.de/bgbl/1/2025/364/regelungstext.pdf?__blob=publicationFile",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-116",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-stamp4"
+      ],
+      "title": {
+        "zh-Hans": "转 Stamp 4 前换过雇主，工作时间如何累计？",
+        "zh-Hant": "轉換為 Stamp 4 前曾更換雇主，年資如何累計？",
+        "en": "How does changing employer affect time towards Stamp 4?"
+      },
+      "summary": {
+        "zh-Hans": "移民局按合格许可下的工作开始日计算月份，区分不同许可类别。同类许可下换雇主或工作中断后，之前的月份能否合计，页面未说明。",
+        "zh-Hant": "移民署依許可類別及符合條件的到職日計算月數。同類許可下更換雇主或工作中斷後，先前的月數能否合計，網頁未說明。",
+        "en": "ISD sets employment periods by permission type and explains when counting starts. It does not say whether earlier months carry over after a break or a change of employer within the same category."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局 Stamp 4 转换说明",
+        "zh-Hant": "移民署轉換為 Stamp 4 的說明",
+        "en": "ISD guidance on Stamp 4 upgrades"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/information-on-stamp-4-upgrades/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-326",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-stamp4"
+      ],
+      "title": {
+        "zh-Hans": "提前办理续期时，哪一天要满足 Stamp 4 的工作月数？",
+        "zh-Hant": "提早辦理續期時，哪一天須滿足 Stamp 4 的工作月數？",
+        "en": "When is the employment period checked for an early renewal?"
+      },
+      "summary": {
+        "zh-Hans": "移民局说明工作满规定月数后可转 Stamp 4。对于提前开始的续期手续，页面没有单列核对月数的日期。",
+        "zh-Hant": "移民署說明工作滿規定月數後可轉為 Stamp 4。若提早辦理續期，網頁未另列認定工作月數的基準日。",
+        "en": "ISD describes the months of employment needed to move to Stamp 4. The page gives no separate assessment date for a renewal started early."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局 Stamp 4 转换说明",
+        "zh-Hant": "移民署轉換為 Stamp 4 的說明",
+        "en": "ISD guidance on Stamp 4 upgrades"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/information-on-stamp-4-upgrades/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-335",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-ltr"
+      ],
+      "title": {
+        "zh-Hans": "多段居留登记中不足一个月的部分怎么算？",
+        "zh-Hant": "多段居留登記中未滿一個月的部分如何計算？",
+        "en": "How are partial months added across registrations?"
+      },
+      "summary": {
+        "zh-Hans": "长期居留指南举例说明，重叠的登记时间只算一次。不同月份天数不同时，零散天数怎样折成整月，指南没有说明。",
+        "zh-Hant": "長期居留指南舉例說明，登記期間重疊的部分只計一次。若各月天數不同，零星天數如何換算為整月，指南未說明。",
+        "en": "The Long Term Residency guide counts overlapping registrations once. It does not explain how to combine leftover days from months of different lengths."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局长期居留指南",
+        "zh-Hant": "移民署長期居留指南",
+        "en": "ISD guide to Long Term Residency"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/long-term-residency/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-555",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-ltr"
+      ],
+      "title": {
+        "zh-Hans": "疫情自动延期结束后，等续签的时间能计入长期居留吗？",
+        "zh-Hant": "疫情自動延期結束後，等候續期的時間可計入長期居留嗎？",
+        "en": "Does time waiting for renewal after COVID extensions count?"
+      },
+      "summary": {
+        "zh-Hans": "长期居留指南按护照印章或有效居留卡计算。最后一次自动延期结束后，按时申请续期、只有回执的等候期是否视为有效登记，指南没有说明。",
+        "zh-Hant": "長期居留指南依護照戳記或有效居留證計算。最後一次自動延期結束後，已按時申請續期但僅持有收件證明的等候期間，是否視為有效登記，指南未說明。",
+        "en": "ISD uses passport stamps or valid residence cards. The guide does not say whether a receipt for timely renewal after the last automatic extension covers the wait as a valid registration."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局长期居留指南",
+        "zh-Hant": "移民署長期居留指南",
+        "en": "ISD guide to Long Term Residency"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/long-term-residency/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-112",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍前较早年份的离境天数要扣除吗？",
+        "zh-Hant": "入籍前較早年度的離境天數是否扣除？",
+        "en": "Do earlier absences reduce total residence?"
+      },
+      "summary": {
+        "zh-Hans": "一般入籍指南说明了申请前最后一年的离境规则。计算此前八年内的累计居住时间时，是否也要扣除在境外的天数，指南未说明。",
+        "zh-Hant": "一般入籍指南列出申請前最後一年的離境規定。計算再往前八年內的累計居住期間時，是否也須扣除在國外的天數，指南未說明。",
+        "en": "The guide explains absences in the final year before application. It does not say whether days abroad reduce the residence total in the preceding eight years."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局入籍指南",
+        "zh-Hant": "移民署入籍指南",
+        "en": "ISD guide to Irish citizenship"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-113",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "累计居住时，哪些闰日需要多算一天？",
+        "zh-Hant": "累計居住期間，哪些閏日須加計一天？",
+        "en": "Which leap days affect the residence total?"
+      },
+      "summary": {
+        "zh-Hans": "入籍指南提到闰年要多算一天，没有说看整个考察期内的闰日，还是只看有合格许可覆盖的闰日。",
+        "zh-Hant": "入籍指南提到閏年須加計一天，未說明要計入整段審查期間的閏日，或僅計入持有符合條件許可期間的閏日。",
+        "en": "The guide adds a day for leap years. It does not specify whether this covers every leap day in the review period or just those covered by eligible permissions."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局入籍指南",
+        "zh-Hant": "移民署入籍指南",
+        "en": "ISD guide to Irish citizenship"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-461",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "最后一次自动延期和等候续期的时间能计入入籍居住期吗？",
+        "zh-Hant": "最後一次自動延期及等候續期的期間可否計入入籍所需的居住年限？",
+        "en": "Does the final COVID extension or the wait for renewal count towards citizenship?"
+      },
+      "summary": {
+        "zh-Hans": "司法部说明了第九次自动延期至 2022 年 5 月 31 日，以及按时申请续期后凭回执等候的居留安排。声明没有单独说明这次延期和之后的等候期如何计入入籍所需的居住时间。",
+        "zh-Hant": "司法部說明了第九次自動延期至 2022 年 5 月 31 日，以及按時申請續期後憑收件證明等候審理的居留安排。聲明未另行說明這次延期與之後的等候期間如何計入入籍所需的居住年限。",
+        "en": "The Department of Justice describes the ninth extension to 31 May 2022 and the arrangements for people waiting with proof of a timely renewal application. The statement does not specify how either period counts towards residence for citizenship."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "爱尔兰司法部关于居留许可续期的声明 · 2022-05-27",
+        "zh-Hant": "愛爾蘭司法部關於居留許可續期的聲明 · 2022-05-27",
+        "en": "Irish Department of Justice statement on renewing permissions · 2022-05-27"
+      },
+      "sourceURL": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/statement-from-the-minister-for-justice-on-the-arrangements-for-the-renewal-and-registration-of-immigration-permissions-post-31-may-2022/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-462",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "年轻申请人的学生许可最多能计入多久？",
+        "zh-Hant": "年輕申請人的學生許可期間最多可採計多久？",
+        "en": "How much time as a student can count for young applicants?"
+      },
+      "summary": {
+        "zh-Hans": "对于未成年时合法抵达爱尔兰并继续就学的人，指南说部分 Stamp 2 或 2A 时间可酌情计入。文件没有给出最长时间。",
+        "zh-Hant": "未成年時合法抵達愛爾蘭並繼續就學者，部分持有 Stamp 2 或 2A 的期間可酌情採計。指南未列出可採計的最長期間。",
+        "en": "The guide allows discretion over limited time on Stamp 2 or 2A for people who arrived lawfully as children and continued studying in Ireland. It gives no maximum period."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "移民局入籍指南",
+        "zh-Hant": "移民署入籍指南",
+        "en": "ISD guide to Irish citizenship"
+      },
+      "sourceURL": "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-490",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍草案何时生效，已递交的申请怎么办？",
+        "zh-Hant": "入籍草案何時生效，已提出的申請如何處理？",
+        "en": "When would the citizenship proposals take effect?"
+      },
+      "summary": {
+        "zh-Hans": "草案拟由部长分批指定生效日。关于哪些居留期不计入，草案另有过渡说明，但没有交代一般入籍的新年限如何适用于在审申请。",
+        "zh-Hant": "草案擬由部長分批指定生效日。哪些居留期間不予採計另有過渡說明，但一般入籍的新年限如何適用於審理中的申請，草案未交代。",
+        "en": "The draft lets the minister set separate start dates. It addresses transition for excluded residence periods but does not explain how the new residence lengths would apply to pending applications."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 2, 5, 9",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 2, 5, 9",
+        "en": "2026 citizenship bill, General Scheme · Heads 2, 5, 9"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-491",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "草案要求连续居住两年，期间能离境多久？",
+        "zh-Hant": "草案要求連續居住兩年，期間可離境多久？",
+        "en": "What absences would be allowed over the proposed two years?"
+      },
+      "summary": {
+        "zh-Hans": "草案拟把一般入籍申请前的连续居住期延长到两年。文件没有列出这两年内可以离境的天数。",
+        "zh-Hant": "草案擬將一般入籍申請前的連續居住期間延長為兩年。文件未列出這兩年間可離境的天數。",
+        "en": "The proposal extends continuous residence immediately before a general naturalisation application to two years. It gives no absence allowance for those two years."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
+        "en": "2026 citizenship bill, General Scheme · Head 5"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-492",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "草案中的累计六年如何折算为天数？",
+        "zh-Hant": "草案中的累計六年如何換算為天數？",
+        "en": "How many days would make up the proposed six years?"
+      },
+      "summary": {
+        "zh-Hans": "草案拟要求在最后两年之前的十年内累计居住六年。条文按年写，没有给出换算天数或处理闰日的方法。",
+        "zh-Hant": "草案擬要求在最後兩年之前的十年內累計居住六年。條文以年為單位，未說明如何換算天數及處理閏日。",
+        "en": "The draft proposes six years of residence in the ten years preceding the final two. It does not convert those years to days or specify how to handle leap days."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
+        "en": "2026 citizenship bill, General Scheme · Head 5"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-493",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "草案的经济自足要求包括哪些收入和补助？",
+        "zh-Hant": "草案的經濟自足條件如何認定收入與補助？",
+        "en": "What income and benefits would the draft cover?"
+      },
+      "summary": {
+        "zh-Hans": "一般入籍草案提出经济自足要求，最低收入金额和涉及的社会福利、住房支持清单留给部长另行规定。",
+        "zh-Hant": "一般入籍草案提出經濟自足要求，最低收入金額及涉及的社會福利、住宅補助清單，留待部長另訂。",
+        "en": "The draft proposes a self-sufficiency test for general naturalisation. It leaves the minimum income and lists of welfare payments and housing supports to ministerial regulations."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 5, 7",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 5, 7",
+        "en": "2026 citizenship bill, General Scheme · Heads 5, 7"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-494",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "草案中的语言和公民知识要求怎么核验？",
+        "zh-Hant": "草案中的語言能力與公民知識如何查驗？",
+        "en": "How would language and civics knowledge be assessed?"
+      },
+      "summary": {
+        "zh-Hans": "入籍草案提出语言和公民知识要求。具体标准、核验方式和可豁免的情形，都留待另行规定。",
+        "zh-Hant": "入籍草案提出語言能力與公民知識的要求。具體標準、查驗方式及可豁免的情形，均留待另訂。",
+        "en": "The citizenship draft introduces language and civics requirements. It leaves the standards, assessment methods and grounds for exemptions to later regulations."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 5, 8",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 5, 8",
+        "en": "2026 citizenship bill, General Scheme · Heads 5, 8"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-495",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "草案列出的违法行为以定罪为准吗？",
+        "zh-Hant": "草案列出的犯罪行為須經定罪才算嗎？",
+        "en": "Would the offences in the draft require a conviction?"
+      },
+      "summary": {
+        "zh-Hans": "草案涉及申请前后发生的特定移民违法行为。文件未说明是否必须已有定罪，也未说明如何处理生效前的行为。",
+        "zh-Hant": "草案涵蓋申請前後的特定移民犯罪行為。文件未說明是否須經定罪，也未說明如何處理生效前的行為。",
+        "en": "The draft addresses listed immigration offences before or after an application. It does not say whether a conviction is required or how conduct before commencement would be treated."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
+        "en": "2026 citizenship bill, General Scheme · Head 5"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-496",
+      "countryCode": "IE",
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "还有哪些临时许可拟不计入入籍年限？",
+        "zh-Hant": "還有哪些臨時許可擬不計入入籍年限？",
+        "en": "Which other temporary permissions might be excluded?"
+      },
+      "summary": {
+        "zh-Hans": "草案列出几类拟不计入的居留期间，还允许部长另行指定其他临时或短期许可。这份补充清单没有列在草案里。",
+        "zh-Hant": "草案列出數類擬不予採計的居留期間，並授權部長另行指定其他臨時或有期限的許可。草案未列出這份補充清單。",
+        "en": "The draft lists periods it would exclude and lets the minister specify other temporary or time-limited permissions. It does not supply that additional list."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 9",
+        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 9",
+        "en": "2026 citizenship bill, General Scheme · Head 9"
+      },
+      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-364",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "新版永住指南如何核验日语和制度知识？",
+        "zh-Hant": "新版永住指南如何查驗日語能力與制度知識？",
+        "en": "How will Japanese proficiency and knowledge of local rules be checked?"
+      },
+      "summary": {
+        "zh-Hans": "新版指南把相当于 B1 的日语能力列为考量因素，并列出例外。指南提到会以指定方式确认对日本制度的了解，但没有列全核验方式。",
+        "zh-Hant": "新版指南將相當於 B1 的日語能力列為考量因素，並列出例外。對日本制度的瞭解程度將以指定方式確認，指南未列出完整的查驗方式。",
+        "en": "The revised guidelines consider B1-equivalent Japanese, with exceptions. They refer to a designated way to check knowledge of Japanese systems but do not list the full assessment methods."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 10 月版） · 第2の5(8)・(9)",
+        "zh-Hant": "永住許可指南（2026 年 10 月版） · 第2の5(8)・(9)",
+        "en": "Permanent residence guidelines, October 2026 · 第2の5(8)・(9)"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/10_00279.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-132",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "旧版永住指南对离境天数有统一上限吗？",
+        "zh-Hant": "舊版永住指南是否訂有統一的離境天數上限？",
+        "en": "Is there a fixed absence limit in the earlier residence guidelines?"
+      },
+      "summary": {
+        "zh-Hans": "2026 年 2 月版指南要求一般永住申请人连续在留，但没有列出单次或累计离境多少天会中断在留。",
+        "zh-Hant": "2026 年 2 月版指南要求一般永住申請人連續在留，但未列出單次或累計離境幾天會中斷在留。",
+        "en": "The February 2026 guidelines require continuous residence for the general route. They set no day limit for a single trip or for all absences combined."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 2 月版） · 1(3)ア、2",
+        "zh-Hant": "永住許可指南（2026 年 2 月版） · 1(3)ア、2",
+        "en": "Permanent residence guidelines, February 2026 · 1(3)ア、2"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-131",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "新版永住指南怎样计算离境时间？",
+        "zh-Hant": "新版永住指南如何計算離境期間？",
+        "en": "How will absences be counted under the revised guidelines?"
+      },
+      "summary": {
+        "zh-Hans": "新版指南以月和年说明哪些长期离境在没有合理理由时通常会被负面评价。文件没说按日历月还是天数换算，也没说明出境和返日当天怎么算。",
+        "zh-Hant": "新版指南以月及年說明哪些長期離境在無合理理由時通常會受到不利評價。文件未說明按日曆月或天數換算，也未交代出境及返日當天如何採計。",
+        "en": "The revised guidelines describe extended absences without reasonable grounds in months and years. They do not specify calendar months versus day counts or how to count travel days."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 10 月版） · 第2の5(6)",
+        "zh-Hant": "永住許可指南（2026 年 10 月版） · 第2の5(6)",
+        "en": "Permanent residence guidelines, October 2026 · 第2の5(6)"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/10_00279.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-133",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "永住年限有特例时，离境标准也一样吗？",
+        "zh-Hant": "永住年限有例外時，離境標準也相同嗎？",
+        "en": "Do the same absence standards apply to exceptions?"
+      },
+      "summary": {
+        "zh-Hans": "新版指南在一般在留年限下列出离境标准。配偶、高度人才等年限特例中，文件没有说明这些标准如何适用。",
+        "zh-Hant": "新版指南在一般在留年限下列出離境標準。配偶、高度人才等年限例外情形如何適用這些標準，文件未說明。",
+        "en": "The revised guidelines set absence standards alongside the ordinary residence periods. They do not explain how these apply to exceptions for spouses or highly skilled professionals."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 10 月版） · 第2の5(6)、第3",
+        "zh-Hant": "永住許可指南（2026 年 10 月版） · 第2の5(6)、第3",
+        "en": "Permanent residence guidelines, October 2026 · 第2の5(6)、第3"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/10_00279.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-134",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "哪些在留期间可以合计满十年？",
+        "zh-Hant": "哪些在留期間可以合併計入十年？",
+        "en": "Which periods of residence count towards ten years?"
+      },
+      "summary": {
+        "zh-Hans": "新版永住指南没有定义「居住资格」，也没明确「留学」或「家族滞在」期间是否计入十年。毕业后继续求职等临时性的「特定活动」不计入，但前后的在留能否接续，指南没有说明。",
+        "zh-Hant": "新版永住指南未定義「居住資格」，也未明定「留學」或「家族滯在」期間是否計入十年。畢業後繼續求職等臨時性的「特定活動」不予採計，但前後的在留期間能否合併計算，指南未說明。",
+        "en": "The revised guidelines do not define 居住資格 (residential status) or specify whether time as a Student or Dependent counts towards ten years. They exclude certain temporary Designated Activities, such as job hunting after graduation, without saying whether time on either side can be combined."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 10 月版） · 第2の5(6)、第5の1",
+        "zh-Hant": "永住許可指南（2026 年 10 月版） · 第2の5(6)、第5の1",
+        "en": "Permanent residence guidelines, October 2026 · 第2の5(6)、第5の1"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/10_00279.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-135",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "配偶永住特例中的婚姻生活从哪天算起？",
+        "zh-Hant": "配偶申請永住的婚姻生活期間從哪一天起算？",
+        "en": "When does married life start for the spouse exception?"
+      },
+      "summary": {
+        "zh-Hans": "新版指南要求持续有实际婚姻生活。登记结婚和开始共同生活不在同一天时，指南没有指定从哪天起算。",
+        "zh-Hant": "新版指南要求持續有實質婚姻生活。若結婚登記日與開始共同生活的日期不同，指南未指定起算日。",
+        "en": "The revised guidelines require a period of genuine married life. They do not specify the start date when registration and living together began on different days."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住许可指南（2026 年 10 月版） · 第3の1",
+        "zh-Hant": "永住許可指南（2026 年 10 月版） · 第3の1",
+        "en": "Permanent residence guidelines, October 2026 · 第3の1"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/10_00279.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-636",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "疫情中断特例也能接续在留资格或积分吗？",
+        "zh-Hant": "疫情中斷特例也能銜接在留資格或點數嗎？",
+        "en": "Does the COVID concession preserve status or points histories?"
+      },
+      "summary": {
+        "zh-Hans": "因疫情未能按期返日的部分申请人，申请永住时可视为连续在留。通知没有说明特定资格或高度人才积分的连续要求能否同样接续。",
+        "zh-Hant": "部分因疫情未能如期返日者，申請永住時可視為連續在留。通知未說明特定資格或高度人才點數須持續具備的期間能否同樣銜接。",
+        "en": "The notice treats some pandemic-related interruptions as continuous residence for permanent residence applications. It does not address continuity of a particular status or a required points score."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "疫情期间再入境与永住申请说明",
+        "zh-Hant": "疫情期間再入境與永住申請說明",
+        "en": "Re-entry during COVID-19 and permanent residence"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/content/930006016.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-500",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "新规生效前判处的拘禁刑如何处理？",
+        "zh-Hant": "新制施行前判處的拘禁刑如何處理？",
+        "en": "How will earlier custodial sentences be treated?"
+      },
+      "summary": {
+        "zh-Hans": "永住取消指南把取得永住后、修法生效前的拘禁刑记录列为考量因素。文件没有说明这类判刑本身是否构成新增的第 9 项取消事由。",
+        "zh-Hant": "永住資格撤銷指南將取得永住後、修法施行前的拘禁刑紀錄列為考量因素。這類判刑本身是否構成新增的第 9 款撤銷事由，文件未說明。",
+        "en": "The guidelines consider custodial sentences imposed after permanent residence but before the amendment takes effect. They do not say whether those sentences themselves trigger the new ground in item 9."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住资格取消指南 · 第2の3、第4の2(3)",
+        "zh-Hant": "永住資格撤銷指南 · 第2の3、第4の2(3)",
+        "en": "Guidelines on revoking permanent residence · 第2の3、第4の2(3)"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/content/001416944.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-502",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-pr"
+      ],
+      "title": {
+        "zh-Hans": "施行前已经结束的违规是否涉及永住取消？",
+        "zh-Hant": "施行前已結束的違規是否涉及永住資格撤銷？",
+        "en": "What if a breach ended before the new rules took effect?"
+      },
+      "summary": {
+        "zh-Hans": "指南交代了施行前故意欠缴税费的处理方式。对于此前已经结束的其他入管法义务违反，文件没有说明第 8 项是否适用。",
+        "zh-Hant": "指南說明了施行前故意積欠稅費的處理方式。若違反其他入管法義務的情形在施行前已結束，文件未說明第 8 款是否適用。",
+        "en": "The guidelines address earlier deliberate non-payment of public charges. They do not explain whether item 8 covers other breaches of immigration duties that ended before commencement."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "永住资格取消指南 · 第2の1–2（注2）",
+        "zh-Hant": "永住資格撤銷指南 · 第2の1–2（注2）",
+        "en": "Guidelines on revoking permanent residence · 第2の1–2（注2）"
+      },
+      "sourceURL": "https://www.moj.go.jp/isa/content/001416944.pdf",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-137",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-naturalisation"
+      ],
+      "title": {
+        "zh-Hans": "归化审查原则上的十年在留如何适用？",
+        "zh-Hant": "歸化審查原則上要求在留十年，適用範圍為何？",
+        "en": "How does the ten-year principle apply to naturalisation?"
+      },
+      "summary": {
+        "zh-Hans": "政府答复提到，审查一般会考虑十年以上在留及融入情况。答复没有说明对日本人配偶等简化归化情形如何适用这段年限。",
+        "zh-Hant": "政府答覆提到，審查原則上會考量十年以上的在留期間與融入情形。對日本人配偶等簡易歸化情形如何適用這段年限，答覆未說明。",
+        "en": "The government describes a general expectation of ten years in Japan and integration into society. The reply does not specify how that period applies to simplified naturalisation, including for spouses of Japanese nationals."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "日本政府关于归化审查的答复",
+        "zh-Hant": "日本政府就歸化審查的答覆",
+        "en": "Government reply on naturalisation reviews"
+      },
+      "sourceURL": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/221/touh/t221091.htm",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-138",
+      "countryCode": "JP",
+      "journeyTemplateIDs": [
+        "jp-naturalisation"
+      ],
+      "title": {
+        "zh-Hans": "归化要求连续居住，出境多久算中断？",
+        "zh-Hant": "歸化要求連續居住，離境多久算中斷？",
+        "en": "When does time abroad interrupt residence for naturalisation?"
+      },
+      "summary": {
+        "zh-Hans": "法务省问答说明了一般归化所需的连续居住条件，没有给出离境天数上限。",
+        "zh-Hant": "法務省問答說明一般歸化須符合連續居住條件，未列出離境天數上限。",
+        "en": "The ministry explains the continuous residence requirement for ordinary naturalisation but gives no maximum number of days abroad."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "法务省国籍问答 · Q9",
+        "zh-Hant": "法務省國籍問答 · Q9",
+        "en": "Ministry of Justice nationality Q&A · Q9"
+      },
+      "sourceURL": "https://www.moj.go.jp/MINJI/minji78.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-547",
+      "countryCode": "NZ",
+      "journeyTemplateIDs": [
+        "nz-prv",
+        "nz-prv-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "拿到新居民签证后，还能用上一张签证的宽限期吗？",
+        "zh-Hant": "取得新的居民簽證後，仍可適用前一張簽證的寬限期嗎？",
+        "en": "Can a previous resident visa still count after a new one is issued?"
+      },
+      "summary": {
+        "zh-Hans": "按手册规定，符合条件的居民签证失效后，有 90 天的时间申请永久居民签证。期间又拿到新居民签证的人，能否仍凭上一张签证申请，手册没有说明。",
+        "zh-Hant": "手冊列出在符合條件的居民簽證失效後 90 天內申請永久居民簽證的規定。若在這段期間取得新的居民簽證，是否仍可依前一張簽證提出申請，手冊未說明。",
+        "en": "The manual allows applications for permanent residence within 90 days of a qualifying resident visa expiring. It does not say whether someone issued a new resident visa during that period can still rely on the previous one."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "新西兰移民局操作手册 · RV2.5(a)(ii)",
+        "zh-Hant": "紐西蘭移民局作業手冊 · RV2.5(a)(ii)",
+        "en": "Immigration New Zealand Operational Manual · RV2.5(a)(ii)"
+      },
+      "sourceURL": "https://opmanual.immigration.govt.nz/content/en/30505.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-660",
+      "countryCode": "NZ",
+      "journeyTemplateIDs": [
+        "nz-prv",
+        "nz-prv-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "投资和经营两种方式暂停时，在审的永居申请怎么办？",
+        "zh-Hant": "投資與經營事業兩種方式暫停時，審理中的永居申請如何處理？",
+        "en": "What happens to pending applications when the investment and business options are suspended?"
+      },
+      "summary": {
+        "zh-Hans": "手册规定，从 2027 年 5 月 30 日起暂停以投资或经营企业证明对新西兰的承诺。这条注释没说，在此之前递交、当天或之后才作决定的永久居民签证申请能否继续用这两种方式。",
+        "zh-Hant": "手冊規定，自 2027 年 5 月 30 日起暫停以投資或經營事業證明對紐西蘭的承諾。這則註記未說明，在此之前提出、當天或之後才作成決定的永久居民簽證申請，是否仍可採用這兩種方式。",
+        "en": "The manual suspends investment and running a business as ways to show commitment to New Zealand from 30 May 2027. The note does not say whether either option remains available for applications lodged earlier but decided on or after that day."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "新西兰移民局操作手册 · RV2.5 Note",
+        "zh-Hant": "紐西蘭移民局作業手冊 · RV2.5 Note",
+        "en": "Immigration New Zealand Operational Manual · RV2.5 Note"
+      },
+      "sourceURL": "https://opmanual.immigration.govt.nz/content/en/30505.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-661",
+      "countryCode": "NZ",
+      "journeyTemplateIDs": [
+        "nz-prv",
+        "nz-prv-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "投资或经营条件看哪张居民签证、哪个日期？",
+        "zh-Hant": "投資或經營事業的條件以哪張居民簽證、哪一天為準？",
+        "en": "Which resident visa and date count for the investment or business option?"
+      },
+      "summary": {
+        "zh-Hans": "手册这两项规定要求居民签证在 2026 年 11 月 30 日前获批。先后持有多张居民签证时看哪一张，批准与签发不同日时如何核对，条文没有说明。",
+        "zh-Hant": "手冊這兩項規定要求居民簽證在 2026 年 11 月 30 日前獲准。若先後持有多張居民簽證，或核准日與核發日不同，條文未說明應以哪一張簽證、哪一天為準。",
+        "en": "These two provisions refer to a resident visa approved before 30 November 2026. They do not address successive resident visas or how to apply the cut-off if approval and issue fall on different dates."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "新西兰移民局操作手册 · RV2.5.10(a)(ii), RV2.5.15(a)",
+        "zh-Hant": "紐西蘭移民局作業手冊 · RV2.5.10(a)(ii), RV2.5.15(a)",
+        "en": "Immigration New Zealand Operational Manual · RV2.5.10(a)(ii), RV2.5.15(a)"
+      },
+      "sourceURL": "https://opmanual.immigration.govt.nz/content/en/30505.html",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-224",
+      "countryCode": "NZ",
+      "journeyTemplateIDs": [
+        "nz-citizenship",
+        "nz-prv-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍考试何时开始，费用和考点如何安排？",
+        "zh-Hant": "入籍考試何時上路，費用與考場如何安排？",
+        "en": "When will the citizenship test start, what will it cost and where will it take place?"
+      },
+      "summary": {
+        "zh-Hans": "政府计划从 2027 年底起要求大多数入籍申请人参加现场考试。确切实施日期、考试费用和考点尚未确定。",
+        "zh-Hant": "政府規劃自 2027 年底起，要求多數入籍申請人到場應試。確切實施日期、考試費用與考場地點尚未確定。",
+        "en": "The government plans an in-person test for most applicants for citizenship by grant from late 2027. The exact start date, fee and test locations have yet to be decided."
+      },
+      "clarification": {
+        "zh-Hans": "细节将随筹备进展公布，备考资料会在考试成为必备条件前提供。",
+        "zh-Hant": "細節將隨籌備進度公布，備考資料會在考試成為必要條件前提供。",
+        "en": "Details will follow as preparations progress. Study materials will be available before the test becomes a requirement."
+      },
+      "sourceTitle": {
+        "zh-Hans": "新西兰政府入籍考试说明",
+        "zh-Hant": "紐西蘭政府入籍考試說明",
+        "en": "New Zealand Government guidance on the citizenship test"
+      },
+      "sourceURL": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/citizenship-test/",
+      "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-470",
+      "countryCode": "NZ",
+      "journeyTemplateIDs": [
+        "nz-citizenship",
+        "nz-prv-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "澳大利亚永久居民离境后，入籍所需的居留权怎样认定？",
+        "zh-Hant": "澳洲永久居民離境後，入籍所需的居留權如何認定？",
+        "en": "How is the right to stay assessed after an Australian permanent resident leaves?"
+      },
+      "summary": {
+        "zh-Hans": "入籍指南把获发新西兰居民签证的澳大利亚永久居民列为有权无限期居留的人。若人在境外，入境时取得的签证已随离境失效，指南没说是否仍符合这项要求。",
+        "zh-Hant": "入籍指南將獲發紐西蘭居民簽證的澳洲永久居民列為有權無限期居留者。若人在境外，入境時取得的簽證已因離境而失效，指南未說明是否仍符合這項要求。",
+        "en": "The guide lists Australian permanent residents issued a New Zealand resident visa as entitled to stay indefinitely. It does not address applicants who are overseas and whose visa issued on arrival expired when they left."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "新西兰内政部入籍指南（2026 年 10 月） · p. 8, 1(a)",
+        "zh-Hant": "紐西蘭內政部入籍指南（2026 年 10 月） · p. 8, 1(a)",
+        "en": "DIA Citizenship Guidance, October 2026 · p. 8, 1(a)"
+      },
+      "sourceURL": "https://www.dia.govt.nz/diawebsite.nsf/Files/Citizenship-2026/$file/Citizenship-Guidance-Document-October-2026.pdf",
+      "checkedOn": "2026-12-13"
+    }
+  ]
+}
