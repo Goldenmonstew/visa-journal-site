@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-21",
   "resources": [
     {
       "id": "samaritans",
@@ -11,7 +11,7 @@
         "en": "Samaritans"
       },
       "sourceURL": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "116 123",
       "languages": {
         "zh-Hans": "英语。威尔士语专线 0808 164 0123，每天 19:00–23:00（英国时间）",
@@ -39,18 +39,17 @@
         "en": "Mind Support Line"
       },
       "sourceURL": "https://www.mind.org.uk/information-support/helplines/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0300 102 1234",
-      "supportsChinese": true,
       "languages": {
-        "zh-Hans": "英语。可要求 Language Line 普通话或粤语电话口译，视口译员当时是否有空而定。",
-        "zh-Hant": "英語。可透過 Language Line 申請國語或廣東話電話口譯，視當時是否有口譯員而定。",
-        "en": "English. Mandarin and Cantonese telephone interpreting through Language Line, subject to availability."
+        "zh-Hans": "英语。可在通话时要求 Language Line 口译，支持 170 多种语言，官网未单独列出中文。",
+        "zh-Hant": "英語。可在通話時要求 Language Line 口譯，支援 170 多種語言，官網未單獨列出中文。",
+        "en": "English. Ask for a Language Line interpreter when you call. It covers over 170 languages, but the site does not name Chinese."
       },
       "hours": {
-        "zh-Hans": "周一至周五 09:00–18:00（英国时间，公共假日除外）",
-        "zh-Hant": "週一至週五 09:00–18:00（英國時間，國定假日除外）",
-        "en": "Mon–Fri, 9 am to 6 pm UK time, excluding bank holidays."
+        "zh-Hans": "周一至周五 09:00–18:00（英国时间，公共假日除外）。2026 年 12 月 24 日 15:00 结束。",
+        "zh-Hant": "週一至週五 09:00–18:00（英國時間，國定假日除外）。2026 年 12 月 24 日 15:00 結束。",
+        "en": "Mon–Fri, 9 am to 6 pm UK time, excluding bank holidays. Closes at 3 pm on 24 Dec 2026."
       },
       "details": {
         "zh-Hans": "面向英格兰和威尔士，提供情绪支持，不提供危机干预服务。",
@@ -68,7 +67,7 @@
         "en": "NHS 111 mental health option"
       },
       "sourceURL": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "111",
       "languages": {
         "zh-Hans": "英语，可在通话时要求口译",
@@ -96,7 +95,7 @@
         "en": "GOV.UK Visas and immigration"
       },
       "sourceURL": "https://www.gov.uk/browse/visas-immigration",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "ciac-immigration",
@@ -108,7 +107,7 @@
         "en": "Chinese Information and Advice Centre (London) immigration sessions"
       },
       "sourceURL": "https://ciac.co.uk/our-services/immigration-support/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0300 201 1868",
       "supportsChinese": true,
       "languages": {
@@ -117,9 +116,9 @@
         "en": "Mandarin and Cantonese interpreting at the monthly in-person sessions."
       },
       "hours": {
-        "zh-Hans": "中心周一至周五 10:00–18:00 开放（伦敦时间，公共假日除外）。咨询会需另行预约。",
-        "zh-Hant": "中心開放時間為週一至週五 10:00–18:00（倫敦時間，國定假日除外）。諮詢會需另行預約。",
-        "en": "Centre hours are Mon–Fri, 10 am to 6 pm London time, except bank holidays. Sessions are by appointment."
+        "zh-Hans": "中心周一至周五 10:00–18:00 开放（伦敦时间，公共假日除外），2026 年 12 月 21 日至 2027 年 1 月 3 日休息。咨询会需另行预约。",
+        "zh-Hant": "中心開放時間為週一至週五 10:00–18:00（倫敦時間，國定假日除外），2026 年 12 月 21 日至 2027 年 1 月 3 日休息。諮詢會需另行預約。",
+        "en": "Centre hours are Mon–Fri, 10 am to 6 pm London time, except bank holidays. Closed 21 Dec 2026 to 3 Jan 2027. Sessions are by appointment."
       }
     },
     {
@@ -132,7 +131,7 @@
         "en": "GOV.UK Find a registered immigration adviser"
       },
       "sourceURL": "https://www.gov.uk/find-an-immigration-adviser/search-for-an-adviser",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "govuk-scams",
@@ -144,7 +143,7 @@
         "en": "UK Visas and Immigration scam guidance"
       },
       "sourceURL": "https://www.gov.uk/government/publications/frauds-tricks-and-scams/fraud-tricks-and-scams",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "us-988",
@@ -156,13 +155,13 @@
         "en": "988 Suicide & Crisis Lifeline"
       },
       "sourceURL": "https://988lifeline.org/interpretation-services/chinese-simplified/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "988",
       "supportsChinese": true,
       "languages": {
-        "zh-Hans": "英语、西班牙语。仅电话提供口译，可说出所需语言，如普通话（Mandarin）或粤语（Cantonese）",
-        "zh-Hant": "英語、西班牙語。僅電話提供口譯，可說出需要的語言，例如國語（Mandarin）或廣東話（Cantonese）",
-        "en": "English and Spanish. For interpreting, say the language you need, such as Mandarin or Cantonese. Interpreting is by phone only."
+        "zh-Hans": "英语、西班牙语。仅电话提供口译，可说出所需语言的名称，如中文（Chinese）或粤语（Cantonese）",
+        "zh-Hant": "英語、西班牙語。僅電話提供口譯，可說出所需語言的名稱，例如中文（Chinese）或廣東話（Cantonese）",
+        "en": "English and Spanish. For interpreting, say the name of the language you need, such as Chinese or Cantonese. Interpreting is by phone only."
       },
       "hours": {
         "zh-Hans": "每天 24 小时",
@@ -185,7 +184,7 @@
         "en": "NAMI HelpLine"
       },
       "sourceURL": "https://www.nami.org/nami-helpline/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1-800-950-6264",
       "languages": {
         "zh-Hans": "英语和西班牙语（西班牙语按 2）",
@@ -213,7 +212,7 @@
         "en": "U.S. Department of State employment-based immigrant visas"
       },
       "sourceURL": "https://travel.state.gov/content/travel/en/us-visas/immigrate/employment-based-immigrant-visas.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "uscis-green-card",
@@ -225,7 +224,7 @@
         "en": "USCIS: Green Card"
       },
       "sourceURL": "https://www.uscis.gov/green-card",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "ftc-scams",
@@ -237,7 +236,7 @@
         "en": "U.S. FTC guide to immigration scams and legal help"
       },
       "sourceURL": "https://consumer.ftc.gov/articles/how-avoid-immigration-scams-and-get-real-help",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "uscis-scams",
@@ -249,7 +248,7 @@
         "en": "USCIS: Avoid Scams"
       },
       "sourceURL": "https://www.uscis.gov/avoid-scams",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "eoir-pro-bono",
@@ -261,7 +260,7 @@
         "en": "EOIR List of Pro Bono Legal Service Providers"
       },
       "sourceURL": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "eoir-accredited-roster",
@@ -273,7 +272,7 @@
         "en": "EOIR Recognition & Accreditation rosters"
       },
       "sourceURL": "https://www.justice.gov/eoir/recognition-accreditation-roster-reports",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "名单列出获认可的机构及认证代表，可按州和城市查询。",
         "zh-Hant": "名冊列出獲認可的機構和認證代表，可按州及城市查詢。",
@@ -290,11 +289,11 @@
         "en": "9-8-8: Suicide Crisis Helpline"
       },
       "sourceURL": "https://988.ca/get-help/what-to-expect",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "988",
       "languages": {
-        "zh-Hans": "英语和法语。其他语言可在接通时询问电话口译，视口译员是否有空而定",
-        "zh-Hant": "英語和法語。其他語言可在接通時詢問電話口譯，視當時是否有口譯員而定",
+        "zh-Hans": "英语和法语。其他语言可能有电话口译，请在接通时向接线员提出",
+        "zh-Hant": "英語和法語。其他語言可能有電話口譯，請在接通時向接線員提出",
         "en": "English and French. Telephone interpreting in other languages may be available on request."
       },
       "hours": {
@@ -318,7 +317,7 @@
         "en": "211 Canada community services referrals"
       },
       "sourceURL": "https://211.ca/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "211",
       "languages": {
         "zh-Hans": "加拿大大部分地区提供 150 多种语言",
@@ -346,7 +345,7 @@
         "en": "Québec Info-Social 811"
       },
       "sourceURL": "https://www.quebec.ca/en/health/finding-a-resource/info-social-811",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "811",
       "languages": {
         "zh-Hans": "法语和英语",
@@ -359,9 +358,9 @@
         "en": "24 hours a day, 365 days a year."
       },
       "details": {
-        "zh-Hans": "供身在魁北克的当地居民使用，须用座机或魁北克号码的手机拨打。服务不覆盖詹姆斯湾克里族地区和努纳维克。",
-        "zh-Hant": "限人在魁北克的當地居民使用，須以市話或魁北克門號的手機撥打。服務範圍不含詹姆斯灣克里族地區與努納維克。",
-        "en": "For Québec residents calling from within Québec using a landline or a cell phone with a Québec number. Excludes the Cree Territory of James Bay and Nunavik."
+        "zh-Hans": "拨通 811 后选 2。供身在魁北克的当地居民使用，须用座机或魁北克号码的手机拨打。服务不覆盖詹姆斯湾克里族地区和努纳维克。",
+        "zh-Hant": "撥通 811 後選 2。限人在魁北克的當地居民使用，須以市話或魁北克門號的手機撥打。服務範圍不含詹姆斯灣克里族地區與努納維克。",
+        "en": "Call 811 and choose option 2. For Québec residents calling from within Québec using a landline or a cell phone with a Québec number. Excludes the Cree Territory of James Bay and Nunavik."
       }
     },
     {
@@ -374,7 +373,7 @@
         "en": "Kids Help Phone counselling"
       },
       "sourceURL": "https://kidshelpphone.ca/call/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1-800-668-6868",
       "supportsChinese": true,
       "languages": {
@@ -403,7 +402,7 @@
         "en": "S.U.C.C.E.S.S. Help Lines (Mandarin and Cantonese)"
       },
       "sourceURL": "https://successbc.ca/counselling-crisis-support/services/help-lines/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1-888-721-0596",
       "supportsChinese": true,
       "languages": {
@@ -432,7 +431,7 @@
         "en": "IRCC Immigration and citizenship"
       },
       "sourceURL": "https://www.canada.ca/en/services/immigration-citizenship.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "ircc-representative",
@@ -444,7 +443,7 @@
         "en": "IRCC authorized representatives and fraud guidance"
       },
       "sourceURL": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "cicc-register",
@@ -456,7 +455,7 @@
         "en": "CICC: Find an Immigration Consultant (public register)"
       },
       "sourceURL": "https://college-ic.ca/protecting-the-public/find-an-immigration-consultant",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "公开登记表的“Entitled to Practise”一栏显示执业资格状态。",
         "zh-Hant": "公開名冊中的「Entitled to Practise」欄位顯示執業資格狀態。",
@@ -473,7 +472,7 @@
         "en": "Lifeline Crisis Support"
       },
       "sourceURL": "https://www.lifeline.org.au/get-help/national-services/lifeline-crisis-support",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "13 11 14",
       "supportsChinese": true,
       "languages": {
@@ -502,7 +501,7 @@
         "en": "Beyond Blue counselling"
       },
       "sourceURL": "https://www.beyondblue.org.au/get-support/talk-to-a-counsellor",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1300 22 4636",
       "supportsChinese": true,
       "languages": {
@@ -531,7 +530,7 @@
         "en": "TIS National phone interpreting"
       },
       "sourceURL": "https://www.tisnational.gov.au/Non-English-speakers/Interpreting-services",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "131 450",
       "supportsChinese": true,
       "languages": {
@@ -560,7 +559,7 @@
         "en": "Australian Home Affairs visa finder"
       },
       "sourceURL": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "home-affairs-scams",
@@ -572,7 +571,7 @@
         "en": "Australian Home Affairs visa scam guidance"
       },
       "sourceURL": "https://immi.homeaffairs.gov.au/support-subsite/Pages/Scams/What-you-need-to-know.aspx",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "home-affairs-agent",
@@ -584,7 +583,7 @@
         "en": "Australian Home Affairs guide to registered migration agents"
       },
       "sourceURL": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "omara-register",
@@ -596,7 +595,7 @@
         "en": "OMARA register of migration agents"
       },
       "sourceURL": "https://portal.mara.gov.au/search-the-register-of-migration-agents/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "可按姓名、注册号（MARN）或公司名查询。",
         "zh-Hant": "可依姓名、註冊編號（MARN）或公司名稱查詢。",
@@ -613,7 +612,7 @@
         "en": "TELL Lifeline"
       },
       "sourceURL": "https://telljp.com/tell-hours/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0800-300-8355",
       "languages": {
         "zh-Hans": "英语",
@@ -641,7 +640,7 @@
         "en": "Yorisoi Hotline foreign-language support"
       },
       "sourceURL": "https://www.since2011.net/yorisoi/n2/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0120-279-338",
       "supportsChinese": true,
       "languages": {
@@ -670,7 +669,7 @@
         "en": "Japan Immigration Services Agency permanent residence applications"
       },
       "sourceURL": "https://www.moj.go.jp/isa/applications/procedures/16-4.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "isa-scams",
@@ -682,7 +681,7 @@
         "en": "Japan Immigration Services Agency warnings about impersonation calls and emails"
       },
       "sourceURL": "https://www.moj.go.jp/isa/publications/others/nyuukokukanri01_00142.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "nichibenren-lawyer-search",
@@ -694,7 +693,7 @@
         "en": "Japan Federation of Bar Associations lawyer search"
       },
       "sourceURL": "https://member.nichibenren.or.jp/general_search",
-      "checkedOn": "2026-12-09",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "可查询目前在日本律师联合会登记的所有律师。页面为日语。",
         "zh-Hant": "可查詢目前在日本律師聯合會登記的所有律師。頁面為日語。",
@@ -711,13 +710,13 @@
         "en": "Japan Legal Support Center (Houterasu) Multilingual Information Service"
       },
       "sourceURL": "https://www.houterasu.or.jp/site/foreign-nationals/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0570-078377",
       "supportsChinese": true,
       "languages": {
-        "zh-Hans": "中文、英语、韩语、越南语等 10 种语言及简明日语",
-        "zh-Hant": "中文、英語、韓語、越南語等 10 種語言及簡明日語",
-        "en": "Chinese, English, Korean, Vietnamese and other languages, plus Easy Japanese."
+        "zh-Hans": "中文等 10 种语言，由口译员以三方通话协助，另有简明日语",
+        "zh-Hant": "中文等 10 種語言，由口譯員以三方通話協助，另有簡明日語",
+        "en": "Chinese and 9 other languages through an interpreter in a three-way call, plus Easy Japanese."
       },
       "hours": {
         "zh-Hans": "周一至周五 09:00–17:00（日本时间，节假日和年末年初休息）",
@@ -740,7 +739,7 @@
         "en": "TelefonSeelsorge"
       },
       "sourceURL": "https://www.telefonseelsorge.de/telefon/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0800 111 0 111",
       "languages": {
         "zh-Hans": "仅德语",
@@ -768,7 +767,7 @@
         "en": "BAMF: Settling in Germany"
       },
       "sourceURL": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/Niederlassen/niederlassen-node.html",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "bamf-working-living-hotline",
@@ -780,7 +779,7 @@
         "en": "Hotline Working and Living in Germany"
       },
       "sourceURL": "https://www.bamf.de/EN/Service/ServiceCenter/ThemenHotlines/ArbeitenUndLeben/arbeitenundleben-node.html",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "+49 30 1815-1111",
       "languages": {
         "zh-Hans": "德语和英语",
@@ -788,9 +787,9 @@
         "en": "German and English."
       },
       "hours": {
-        "zh-Hans": "周一至周四 09:00–16:00，周五 09:00–12:00（中欧时间 CET）",
-        "zh-Hant": "週一至週四 09:00–16:00，週五 09:00–12:00（中歐時間 CET）",
-        "en": "Mon–Thu 09:00–16:00 and Fri 09:00–12:00 CET."
+        "zh-Hans": "周一至周四 09:00–16:00，周五 09:00–12:00（中欧时间 CET）。2026 年 12 月 24、25、31 日休息。",
+        "zh-Hant": "週一至週四 09:00–16:00，週五 09:00–12:00（中歐時間 CET）。2026 年 12 月 24、25、31 日休息。",
+        "en": "Mon–Thu 09:00–16:00 and Fri 09:00–12:00 CET. Closed 24, 25 and 31 Dec 2026."
       },
       "details": {
         "zh-Hans": "由德国联邦移民与难民局和联邦劳动局共同运营，德国境内座机按普通通话收费。",
@@ -808,7 +807,7 @@
         "en": "EJF migration and refugee counselling in Berlin"
       },
       "sourceURL": "https://www.ejf.de/hilfe-und-arbeitsfelder/hilfe-in-besonderen-lebenssituationen/migration-und-integration-1/migrationsrechts-und-fluechtlingsberatung",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "supportsChinese": true,
       "languages": {
         "zh-Hans": "中文、德语和英语",
@@ -821,9 +820,9 @@
         "en": "Appointments arranged in advance by phone or email."
       },
       "details": {
-        "zh-Hans": "面向柏林的移民和难民，提供免费、保密的居留和国籍咨询。",
-        "zh-Hant": "為柏林的移民及難民提供免費且保密的居留與國籍諮詢。",
-        "en": "Free, confidential information on residence and citizenship for migrants and refugees in Berlin."
+        "zh-Hans": "面向柏林的移民和难民，就居留和国籍问题提供免费、保密的个案法律咨询。",
+        "zh-Hant": "為柏林的移民及難民，就居留及國籍問題提供免費且保密的個案法律諮詢。",
+        "en": "Free, confidential legal advice on individual residence and citizenship cases, for migrants and refugees in Berlin."
       }
     },
     {
@@ -836,7 +835,7 @@
         "en": "Official Nationwide Register of Lawyers (BRAK)"
       },
       "sourceURL": "https://www.brak.de/service/bundesweites-amtliches-anwaltsverzeichnis/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "可查询在德国执业的所有律师是否登记在册。",
         "zh-Hant": "可查詢在德國執業的所有律師是否登記在冊。",
@@ -853,7 +852,7 @@
         "en": "deutschland.de guide to visa fraud"
       },
       "sourceURL": "https://www.deutschland.de/en/topic/politics/visa-for-germany",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "tautoko-nz",
@@ -865,7 +864,7 @@
         "en": "TAUTOKO Suicide Crisis Helpline"
       },
       "sourceURL": "https://www.lifeline.org.nz/services/suicide-crisis-helpline",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0508 828 865",
       "languages": {
         "zh-Hans": "官网未列明电话服务语言",
@@ -893,7 +892,7 @@
         "en": "1737 Need to talk?"
       },
       "sourceURL": "https://www.1737.org.nz/how-1737-works",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1737",
       "languages": {
         "zh-Hans": "官网未列明电话服务语言",
@@ -921,7 +920,7 @@
         "en": "Lifeline Aotearoa helpline"
       },
       "sourceURL": "https://www.lifeline.org.nz/services/lifeline-helpline",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0800 543 354",
       "languages": {
         "zh-Hans": "官网未列明电话服务语言",
@@ -949,7 +948,7 @@
         "en": "Asian Family Services Asian Helpline"
       },
       "sourceURL": "https://www.asianfamilyservices.nz/services",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "0800 862 342",
       "supportsChinese": true,
       "languages": {
@@ -978,7 +977,7 @@
         "en": "Immigration New Zealand"
       },
       "sourceURL": "https://www.immigration.govt.nz/",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "inz-scams",
@@ -990,7 +989,7 @@
         "en": "Immigration New Zealand: protecting yourself from scams"
       },
       "sourceURL": "https://www.immigration.govt.nz/work/protecting-yourself-from-immigration-scams/",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "iaa-register",
@@ -1002,7 +1001,7 @@
         "en": "Immigration Advisers Authority licensed adviser register"
       },
       "sourceURL": "https://www.iaa.govt.nz/for-migrants/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "details": {
         "zh-Hans": "可查询某人是否持有有效执照，也可投诉持牌或无牌的移民顾问。",
         "zh-Hant": "可查詢某人是否持有有效執照，也可投訴持牌或無牌的移民顧問。",
@@ -1019,7 +1018,7 @@
         "en": "Pieta Crisis Helpline"
       },
       "sourceURL": "https://www.pieta.ie/faq/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "1800 247 247",
       "languages": {
         "zh-Hans": "官网未列明电话服务语言",
@@ -1047,7 +1046,7 @@
         "en": "Samaritans Ireland"
       },
       "sourceURL": "https://www.samaritans.org/ireland/samaritans-ireland/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "116 123",
       "languages": {
         "zh-Hans": "官网未列明电话服务语言",
@@ -1060,9 +1059,9 @@
         "en": "24 hours a day, every day of the year."
       },
       "details": {
-        "zh-Hans": "在爱尔兰拨打免费。",
-        "zh-Hant": "在愛爾蘭撥打免費。",
-        "en": "Free to call in Ireland."
+        "zh-Hans": "在爱尔兰拨打免费。隐藏号码的来电无法接通，拨打前请先设为显示本机号码，志愿者看不到你的号码。",
+        "zh-Hant": "在愛爾蘭撥打免費。隱藏號碼的來電無法接通，撥打前請先設為顯示本機號碼，志工看不到你的號碼。",
+        "en": "Free to call in Ireland. Calls from withheld numbers are not connected, so make your number visible first. Volunteers cannot see it."
       }
     },
     {
@@ -1075,7 +1074,7 @@
         "en": "Irish Immigration Service (Immigration Service Delivery)"
       },
       "sourceURL": "https://www.irishimmigration.ie/",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     },
     {
       "id": "crosscare-migrant-project",
@@ -1087,7 +1086,7 @@
         "en": "Crosscare Migrant Project"
       },
       "sourceURL": "https://crosscare.ie/services/migrants-refugees-emigrants/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "phone": "01 873 2844",
       "supportsChinese": true,
       "languages": {
@@ -1096,9 +1095,9 @@
         "en": "Chinese-language service available. Mandarin or Cantonese not specified."
       },
       "hours": {
-        "zh-Hans": "办公室周一至周五 09:00–13:00、14:00–17:00 开放（爱尔兰时间），会谈需预约。",
-        "zh-Hant": "辦公時間為週一至週五 09:00–13:00、14:00–17:00（愛爾蘭時間），會談須預約。",
-        "en": "Office hours are Mon–Fri, 9 am to 1 pm and 2 pm to 5 pm Irish time. Meetings by appointment."
+        "zh-Hans": "办公室周一至周五 09:00–13:00、14:00–17:00 开放（爱尔兰时间），会谈需预约。2026 年 12 月 23 日起休息，至 2027 年 1 月 4 日（周一）。",
+        "zh-Hant": "辦公時間為週一至週五 09:00–13:00、14:00–17:00（愛爾蘭時間），會談須預約。2026 年 12 月 23 日起休息，至 2027 年 1 月 4 日（週一）。",
+        "en": "Office hours are Mon–Fri, 9 am to 1 pm and 2 pm to 5 pm Irish time. Closed from 23 Dec 2026 until Monday 4 Jan 2027. Meetings by appointment."
       },
       "details": {
         "zh-Hans": "面向在爱尔兰的非欧盟移民或有非欧盟家庭成员的移民，提供居留、家庭签证和入籍信息。",
@@ -1116,7 +1115,7 @@
         "en": "Law Society of Ireland Find a Solicitor"
       },
       "sourceURL": "https://www.lawsociety.ie/find-a-solicitor",
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-21"
     }
   ]
 }
