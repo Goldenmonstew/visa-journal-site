@@ -30,6 +30,62 @@
       "checkedOn": "2026-12-21"
     },
     {
+      "id": "au-points-test-2027",
+      "countryCode": "AU",
+      "publishedOn": "2026-12-15",
+      "effectiveOn": "2027-07-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "189 / 190 / 491：2027-07-01 起改用新打分表",
+        "zh-Hant": "189 / 190 / 491：2027-07-01 起改用新評分表",
+        "en": "189 / 190 / 491: new points test from 2027-07-01"
+      },
+      "summary": {
+        "zh-Hans": "2027-07-01 起递交的 189（打分类）、190 和 491 签证申请，一律按新打分表计分。2027-04-02 起可以在 SkillSelect 按新表递交或更新意向书（EOI），还在等邀请的人应当更新。已按现行打分表获邀的人，须在获邀后 60 天内、且最迟 2027-06-30 递交，才按现行打分表计分。",
+        "zh-Hant": "2027-07-01 起遞交的 189（評分類）、190 和 491 簽證申請，一律按新評分表計分。2027-04-02 起可以在 SkillSelect 按新表遞交或更新意向書（EOI），仍在等候邀請的人應當更新。已依現行評分表獲邀的人，須在獲邀後 60 天內、且最遲於 2027-06-30 遞交，才按現行評分表計分。",
+        "en": "Applications for subclass 189 (Points-tested stream), 190 and 491 visas lodged from 2027-07-01 will be scored under a new points test. From 2027-04-02 you can submit or update an expression of interest (EOI) in SkillSelect for the new test, and people still waiting for an invitation should update theirs. Anyone invited under the current test must lodge within 60 days of the invitation, and by 2027-06-30, to be scored under it."
+      },
+      "journeyTemplateIDs": [
+        "au-189-190"
+      ],
+      "sources": [
+        {
+          "id": "SRC-819",
+          "title": "New skilled visa points test: What you need to know",
+          "url": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "au-skills-assessment-by-invitation",
+      "countryCode": "AU",
+      "publishedOn": "2026-12-15",
+      "effectiveOn": "2026-12-16",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "189 / 190：职业评估须在获邀当天或之前取得",
+        "zh-Hant": "189 / 190：職業評估須在獲邀當天或之前取得",
+        "en": "189 / 190: skills assessment needed by the day you are invited"
+      },
+      "summary": {
+        "zh-Hans": "2026-12-16 及以后递交的 189（打分类）、190 和 491 签证申请，职业评估须在官方发出邀请当天结束前已经取得，获邀后才取得的不算。此前递交的申请不适用这条规定。",
+        "zh-Hant": "2026-12-16 及之後遞交的 189（評分類）、190 和 491 簽證申請，職業評估須在官方發出邀請當天結束前已經取得，獲邀後才取得的不算。此前遞交的申請不適用這條規定。",
+        "en": "For subclass 189 (Points-tested stream), 190 and 491 applications made on or after 2026-12-16, the skills assessment must have been obtained by the end of the day the invitation was issued. One obtained after the invitation does not count. This does not apply to applications made earlier."
+      },
+      "journeyTemplateIDs": [
+        "au-189-190"
+      ],
+      "sources": [
+        {
+          "id": "SRC-680",
+          "title": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "url": "https://www.legislation.gov.au/F2026L01742/asmade/2026-12-15/text/original/epub/OEBPS/document_1/document_1.html"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    },
+    {
       "id": "gb-hc-791",
       "countryCode": "GB",
       "publishedOn": "2026-12-10",
