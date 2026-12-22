@@ -1,6 +1,34 @@
 {
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-22",
   "updates": [
+    {
+      "id": "us-advance-parole-departure",
+      "countryCode": "US",
+      "publishedOn": "2026-12-18",
+      "effectiveOn": "2026-08-14",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "回美证出境新规，影响曾非法居留超过 180 天的人",
+        "zh-Hant": "回美證出境新規定，影響曾非法居留超過 180 天的人",
+        "en": "Advance parole travel: new rule for people with over 180 days of unlawful presence"
+      },
+      "summary": {
+        "zh-Hans": "2026-08-14 起，持回美证（advance parole）出境也算离境。离境前在美国同一次停留期间累计非法居留（unlawful presence）超过 180 天的人，之后 3 年内（累计满 1 年的为 10 年内）申请入境或绿卡，会被认定为不可入境，一般须申请豁免；凭回美证获准返回，不等于已获豁免。一直保持合法身份或授权停留的人不受影响，I-485 获受理后的等待时间也不算非法居留。8 月 14 日以前的出境不适用新规定。",
+        "zh-Hant": "2026-08-14 起，持回美證（advance parole）出境也算離境。離境前在美國同一次停留期間累計非法居留（unlawful presence）超過 180 天的人，之後 3 年內（累計滿 1 年者為 10 年內）申請入境或綠卡，會被認定為不可入境，一般須申請豁免；憑回美證獲准返回，不等於已獲豁免。一直保有合法身分或授權停留的人不受影響，I-485 獲受理後的等待時間也不算非法居留。8 月 14 日以前的出境不適用新規定。",
+        "en": "From 2026-08-14, leaving the US on advance parole counts as a departure. People who had more than 180 days of unlawful presence during a single stay before leaving are inadmissible if they seek admission or a green card within 3 years (10 years if it was a year or more), and would generally need a waiver. Being let back in on advance parole does not waive this. People who have kept lawful status or an authorized stay are not affected, and time spent waiting after USCIS accepts Form I-485 is not unlawful presence. The new rule does not cover departures before that date."
+      },
+      "journeyTemplateIDs": [
+        "us-employment"
+      ],
+      "sources": [
+        {
+          "id": "SRC-311",
+          "title": "USCIS Policy Manual, Volume 8, Part O, Chapter 5 (Policy Alert PA-2026-21)",
+          "url": "https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
     {
       "id": "gb-hc-791",
       "countryCode": "GB",
