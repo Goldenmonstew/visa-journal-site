@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-22",
   "details": [
     {
       "id": "PD-652",
@@ -1052,14 +1052,14 @@
         "ie-citizenship"
       ],
       "title": {
-        "zh-Hans": "入籍草案何时生效，已递交的申请怎么办？",
-        "zh-Hant": "入籍草案何時生效，已提出的申請如何處理？",
-        "en": "When would the citizenship proposals take effect?"
+        "zh-Hans": "入籍法案何时生效，已递交的申请怎么办？",
+        "zh-Hant": "入籍法案何時生效，已提出的申請如何處理？",
+        "en": "When would the citizenship bill take effect?"
       },
       "summary": {
-        "zh-Hans": "草案拟由部长分批指定生效日。关于哪些居留期不计入，草案另有过渡说明，但没有交代一般入籍的新年限如何适用于在审申请。",
-        "zh-Hant": "草案擬由部長分批指定生效日。哪些居留期間不予採計另有過渡說明，但一般入籍的新年限如何適用於審理中的申請，草案未交代。",
-        "en": "The draft lets the minister set separate start dates. It addresses transition for excluded residence periods but does not explain how the new residence lengths would apply to pending applications."
+        "zh-Hans": "按目前的文本，居住年限等改动在法案颁布时生效，语言、公民知识和足够资源等条件由部长另定日期。部长在议会表示，已递交的申请按现行规则审理，但法案没有写明。",
+        "zh-Hant": "依目前的文本，居住年限等改動於法案頒布時生效，語言、公民知識及足夠資源等條件由部長另訂日期。部長在議會表示，已提出的申請依現行規定審理，但法案未寫明。",
+        "en": "As drafted, the residence changes would apply on enactment, while the Minister sets separate dates for the language, civic knowledge and resources conditions. The Minister told the Dáil that applications already made stay under the current rules, but the bill does not say so."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1067,41 +1067,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 2, 5, 9",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 2, 5, 9",
-        "en": "2026 citizenship bill, General Scheme · Heads 2, 5, 9"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Sections 4, 5, 11(3)",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Sections 4, 5, 11(3)",
+        "en": "Citizenship Bill (No. 122 of 2026) · Sections 4, 5, 11(3)"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
-    },
-    {
-      "id": "PD-491",
-      "countryCode": "IE",
-      "journeyTemplateIDs": [
-        "ie-citizenship"
-      ],
-      "title": {
-        "zh-Hans": "草案要求连续居住两年，期间能离境多久？",
-        "zh-Hant": "草案要求連續居住兩年，期間可離境多久？",
-        "en": "What absences would be allowed over the proposed two years?"
-      },
-      "summary": {
-        "zh-Hans": "草案拟把一般入籍申请前的连续居住期延长到两年。文件没有列出这两年内可以离境的天数。",
-        "zh-Hant": "草案擬將一般入籍申請前的連續居住期間延長為兩年。文件未列出這兩年間可離境的天數。",
-        "en": "The proposal extends continuous residence immediately before a general naturalisation application to two years. It gives no absence allowance for those two years."
-      },
-      "clarification": {
-        "zh-Hans": "原文未提及",
-        "zh-Hant": "原文未提及",
-        "en": "Not stated in the source."
-      },
-      "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
-        "en": "2026 citizenship bill, General Scheme · Head 5"
-      },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-492",
@@ -1110,14 +1081,14 @@
         "ie-citizenship"
       ],
       "title": {
-        "zh-Hans": "草案中的累计六年如何折算为天数？",
-        "zh-Hant": "草案中的累計六年如何換算為天數？",
-        "en": "How many days would make up the proposed six years?"
+        "zh-Hans": "法案中的累计六年如何折算为天数？",
+        "zh-Hant": "法案中的累計六年如何換算為天數？",
+        "en": "How many days would make up the six years in the bill?"
       },
       "summary": {
-        "zh-Hans": "草案拟要求在最后两年之前的十年内累计居住六年。条文按年写，没有给出换算天数或处理闰日的方法。",
-        "zh-Hant": "草案擬要求在最後兩年之前的十年內累計居住六年。條文以年為單位，未說明如何換算天數及處理閏日。",
-        "en": "The draft proposes six years of residence in the ten years preceding the final two. It does not convert those years to days or specify how to handle leap days."
+        "zh-Hans": "法案拟要求在最后两年之前的十年内累计居住六年。条文按年写，没有给出换算天数或处理闰日的方法。",
+        "zh-Hant": "法案擬要求在最後兩年之前的十年內累計居住六年。條文以年為單位，未說明如何換算天數及處理閏日。",
+        "en": "The bill would require six years of residence in the ten years before the final two. It does not convert those years to days or say how to treat leap days."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1125,12 +1096,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
-        "en": "2026 citizenship bill, General Scheme · Head 5"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Section 4",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Section 4",
+        "en": "Citizenship Bill (No. 122 of 2026) · Section 4"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-493",
@@ -1139,14 +1110,14 @@
         "ie-citizenship"
       ],
       "title": {
-        "zh-Hans": "草案的经济自足要求包括哪些收入和补助？",
-        "zh-Hant": "草案的經濟自足條件如何認定收入與補助？",
-        "en": "What income and benefits would the draft cover?"
+        "zh-Hans": "法案所说的“足够资源”怎么认定？",
+        "zh-Hant": "法案所稱的「足夠資源」如何認定？",
+        "en": "What would count as sufficient resources?"
       },
       "summary": {
-        "zh-Hans": "一般入籍草案提出经济自足要求，最低收入金额和涉及的社会福利、住房支持清单留给部长另行规定。",
-        "zh-Hant": "一般入籍草案提出經濟自足要求，最低收入金額及涉及的社會福利、住宅補助清單，留待部長另訂。",
-        "en": "The draft proposes a self-sufficiency test for general naturalisation. It leaves the minimum income and lists of welfare payments and housing supports to ministerial regulations."
+        "zh-Hans": "法案要求一般入籍申请人有足够资源，不成为国家社会救助的不合理负担。部长可以参考收入，以及现在或近两年是否领取指定的社会福利或住房支持。具体金额和清单留待另行规定。",
+        "zh-Hant": "法案要求一般入籍申請人具備足夠資源，不致成為國家社會救助的不合理負擔。部長可參考收入，以及目前或近兩年是否領取指定的社會福利或住宅補助。具體金額與清單留待另訂。",
+        "en": "The bill would require ordinary applicants to have sufficient resources, so as not to be an unreasonable burden on social assistance. The Minister may look at income and at prescribed welfare payments or housing supports received now or in the past two years. The amounts and lists are left to regulations."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1154,12 +1125,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 5, 7",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 5, 7",
-        "en": "2026 citizenship bill, General Scheme · Heads 5, 7"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Section 4",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Section 4",
+        "en": "Citizenship Bill (No. 122 of 2026) · Section 4"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-494",
@@ -1168,14 +1139,14 @@
         "ie-citizenship"
       ],
       "title": {
-        "zh-Hans": "草案中的语言和公民知识要求怎么核验？",
-        "zh-Hant": "草案中的語言能力與公民知識如何查驗？",
-        "en": "How would language and civics knowledge be assessed?"
+        "zh-Hans": "法案中的语言和公民知识要求怎么核验？",
+        "zh-Hant": "法案中的語言能力與公民知識如何查驗？",
+        "en": "How would language and civic knowledge be assessed?"
       },
       "summary": {
-        "zh-Hans": "入籍草案提出语言和公民知识要求。具体标准、核验方式和可豁免的情形，都留待另行规定。",
-        "zh-Hant": "入籍草案提出語言能力與公民知識的要求。具體標準、查驗方式及可豁免的情形，均留待另訂。",
-        "en": "The citizenship draft introduces language and civics requirements. It leaves the standards, assessment methods and grounds for exemptions to later regulations."
+        "zh-Hans": "法案要求英语或爱尔兰语达到足够水平，并了解国家制度和公民的权利义务。具体标准、证明方式和豁免情形都留待另行规定。",
+        "zh-Hant": "法案要求具備足夠的英語或愛爾蘭語能力，並瞭解國家制度及公民的權利義務。具體標準、證明方式及豁免情形，均留待另訂。",
+        "en": "The bill would require adequate English or Irish and knowledge of the State and of citizens’ rights and duties. Standards, forms of proof and exemptions are left to regulations."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1183,12 +1154,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Heads 5, 8",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Heads 5, 8",
-        "en": "2026 citizenship bill, General Scheme · Heads 5, 8"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Sections 4–7",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Sections 4–7",
+        "en": "Citizenship Bill (No. 122 of 2026) · Sections 4–7"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-495",
@@ -1197,14 +1168,14 @@
         "ie-citizenship"
       ],
       "title": {
-        "zh-Hans": "草案列出的违法行为以定罪为准吗？",
-        "zh-Hant": "草案列出的犯罪行為須經定罪才算嗎？",
-        "en": "Would the offences in the draft require a conviction?"
+        "zh-Hans": "怎样才算“令人满意的移民记录”？",
+        "zh-Hant": "怎樣才算「令人滿意的移民紀錄」？",
+        "en": "What would count as a satisfactory immigration history?"
       },
       "summary": {
-        "zh-Hans": "草案涉及申请前后发生的特定移民违法行为。文件未说明是否必须已有定罪，也未说明如何处理生效前的行为。",
-        "zh-Hant": "草案涵蓋申請前後的特定移民犯罪行為。文件未說明是否須經定罪，也未說明如何處理生效前的行為。",
-        "en": "The draft addresses listed immigration offences before or after an application. It does not say whether a conviction is required or how conduct before commencement would be treated."
+        "zh-Hans": "法案把“令人满意的移民记录”列为入籍条件，但没有写明怎样才算，也没有说明过去的违规如何影响。政府在议会表示会按个案判断。",
+        "zh-Hant": "法案將「令人滿意的移民紀錄」列為入籍條件，但未說明認定標準，也未說明過往違規有何影響。政府在議會表示將依個案判斷。",
+        "en": "The bill makes a “satisfactory immigration history” a condition for naturalisation but does not define it or say how past breaches would count. The Government told the Dáil that it would be judged case by case."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1212,12 +1183,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 5",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 5",
-        "en": "2026 citizenship bill, General Scheme · Head 5"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Sections 4, 5",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Sections 4, 5",
+        "en": "Citizenship Bill (No. 122 of 2026) · Sections 4, 5"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-496",
@@ -1231,9 +1202,9 @@
         "en": "Which other temporary permissions might be excluded?"
       },
       "summary": {
-        "zh-Hans": "草案列出几类拟不计入的居留期间，还允许部长另行指定其他临时或短期许可。这份补充清单没有列在草案里。",
-        "zh-Hant": "草案列出數類擬不予採計的居留期間，並授權部長另行指定其他臨時或有期限的許可。草案未列出這份補充清單。",
-        "en": "The draft lists periods it would exclude and lets the minister specify other temporary or time-limited permissions. It does not supply that additional list."
+        "zh-Hans": "法案列出几类拟不计入的居留期间，还允许部长另行指定其他临时或短期许可。这份补充清单没有列在法案里。",
+        "zh-Hant": "法案列出數類擬不予採計的居留期間，並授權部長另行指定其他臨時或有期限的許可。法案未列出這份補充清單。",
+        "en": "The bill lists periods it would exclude and lets the Minister prescribe other temporary or time-limited permissions. It does not give that additional list."
       },
       "clarification": {
         "zh-Hans": "原文未提及",
@@ -1241,12 +1212,12 @@
         "en": "Not stated in the source."
       },
       "sourceTitle": {
-        "zh-Hans": "2026 年国籍与公民法修订草案 · Head 9",
-        "zh-Hant": "2026 年國籍與公民法修正草案 · Head 9",
-        "en": "2026 citizenship bill, General Scheme · Head 9"
+        "zh-Hans": "2026 年第 122 号入籍法案 · Section 9",
+        "zh-Hant": "2026 年第 122 號入籍法案 · Section 9",
+        "en": "Citizenship Bill (No. 122 of 2026) · Section 9"
       },
-      "sourceURL": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf",
-      "checkedOn": "2026-12-13"
+      "sourceURL": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf",
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "PD-364",

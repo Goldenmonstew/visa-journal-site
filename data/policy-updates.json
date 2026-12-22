@@ -86,6 +86,34 @@
       "checkedOn": "2026-12-22"
     },
     {
+      "id": "ie-citizenship-bill-2026",
+      "countryCode": "IE",
+      "publishedOn": "2026-12-14",
+      "effectiveOn": null,
+      "status": "announced",
+      "title": {
+        "zh-Hans": "入籍法案提交议会：一般入籍的居住年限拟由 5 年加到 8 年",
+        "zh-Hant": "入籍法案提交議會：一般入籍的居住年限擬由 5 年增至 8 年",
+        "en": "Citizenship bill before parliament: residence for naturalisation would rise from 5 to 8 years"
+      },
+      "summary": {
+        "zh-Hans": "这份法案还不是法律。2026-12-16 众议院二读通过，之后还要经过委员会审议、参议院和总统签署，内容可能修改。按目前的文本，一般入籍须在递交前连续居住 2 年，并在此前 10 年内累计居住 6 年；爱尔兰公民的配偶，婚姻和居住年限都由 3 年加到 5 年。这些年限从法案颁布时生效。语言、公民知识、足够资源等条件由部长另定生效日。部长在议会表示，已递交的申请按现行规则审理，但法案里没有写这一条。",
+        "zh-Hant": "這份法案尚未成為法律。2026-12-16 眾議院二讀通過，之後還須經委員會審議、參議院及總統簽署，內容可能修改。依目前的文本，一般入籍須在遞交前連續居住 2 年，並在此前 10 年內累計居住 6 年；愛爾蘭公民的配偶，婚姻和居住年限都由 3 年增至 5 年。這些年限自法案頒布時生效。語言、公民知識、足夠資源等條件由部長另訂生效日。部長在議會表示，已遞交的申請依現行規則審理，但法案未寫明這一點。",
+        "en": "This bill is not law yet. It passed Second Stage in the Dáil on 2026-12-16. Committee Stage, the Seanad and the President’s signature are still to come, and the text may change. As it stands, ordinary naturalisation would need 2 years of continuous residence immediately before applying, plus 6 years in total during the 10 years before that. For spouses of Irish citizens, both the marriage and the residence periods would rise from 3 to 5 years. These changes would apply once the bill is enacted. The Minister would set separate start dates for the language, civic knowledge and sufficient resources conditions. The Minister told the Dáil that applications already made will be decided under the current rules, but the bill does not say so."
+      },
+      "journeyTemplateIDs": [
+        "ie-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-826",
+          "title": "Irish Nationality and Citizenship (Amendment) Bill 2026 (No. 122 of 2026)",
+          "url": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    },
+    {
       "id": "gb-hc-791",
       "countryCode": "GB",
       "publishedOn": "2026-12-10",
@@ -145,6 +173,34 @@
         }
       ],
       "checkedOn": "2026-11-29"
+    },
+    {
+      "id": "nz-green-list-2027",
+      "countryCode": "NZ",
+      "publishedOn": "2026-11-23",
+      "effectiveOn": "2027-03-08",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "绿名单（Green List）2027-03-08 换新：18 个职业移出，特殊教育教师移到 Tier 1",
+        "zh-Hant": "綠名單（Green List） 2027-03-08 更新：18 項職業移出，特殊教育教師移至 Tier 1",
+        "en": "Green List changes on 2027-03-08: 18 roles removed, special education teachers move to Tier 1"
+      },
+      "summary": {
+        "zh-Hans": "2027-03-08 起递交的申请按新名单核对。移出的多为技工类职业，如汽车维修、焊接、钳工和吊车操作。4 个特殊教育教师职业由 Tier 2 移到 Tier 1，可以直接申请居民签证。职业移出 Tier 2 前已开始累计、之后一直做这个职业并继续符合原名单要求的，移出后的工作仍可计入所需的 24 个月。",
+        "zh-Hant": "2027-03-08 起遞交的申請依新名單核對。移出的多為技工類職業，例如汽車維修、焊接、鉗工和吊車操作。4 項特殊教育教師職業由 Tier 2 移至 Tier 1，可直接申請居民簽證。職業移出 Tier 2 前已開始累計、之後持續從事該職業並繼續符合原名單要求的，移出後的工作仍可計入所需的 24 個月。",
+        "en": "Applications made from 2027-03-08 are checked against the new list. Most of the roles removed are trades, such as vehicle repair, welding, fitting and crane operation. Four special education teaching roles move from Tier 2 to Tier 1, so those teachers can apply for residence straight away. If you started counting work in a Tier 2 role before it was removed, stay in that role and keep meeting the requirements the list had for it, work after the removal still counts towards the 24 months."
+      },
+      "journeyTemplateIDs": [
+        "nz-skilled"
+      ],
+      "sources": [
+        {
+          "id": "SRC-821",
+          "title": "Immigration New Zealand — Amendment Circular No. 2026-38",
+          "url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-38.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "ca-express-entry-categories-2026-11",
@@ -489,14 +545,14 @@
       "effectiveOn": null,
       "status": "announced",
       "title": {
-        "zh-Hans": "入籍修法草案（General Scheme）公布",
-        "zh-Hant": "入籍修法草案（General Scheme）公布",
-        "en": "Draft citizenship bill (General Scheme) published"
+        "zh-Hans": "入籍修法大纲（General Scheme）公布",
+        "zh-Hant": "入籍修法大綱（General Scheme）公布",
+        "en": "Outline of the citizenship reform (General Scheme) published"
       },
       "summary": {
-        "zh-Hans": "草案拟延长一般入籍所需的居住年限，新增语言能力、公民知识和经济自足要求。草案尚未生效，生效日未定。",
-        "zh-Hant": "草案擬延長一般入籍所需的居住年限，並增設語言能力、公民知識及經濟自足方面的要求。草案尚未生效，生效日期未定。",
-        "en": "The proposal would extend the residence period for ordinary naturalisation and add language, civics and financial self-sufficiency requirements. It is not in force and has no set start date."
+        "zh-Hans": "大纲拟延长一般入籍所需的居住年限，新增语言能力、公民知识和经济自足要求。大纲已改写成法案，以 2026-12-14 提交议会的法案为准。",
+        "zh-Hant": "大綱擬延長一般入籍所需的居住年限，新增語言能力、公民知識和經濟自足要求。大綱已改寫為法案，以 2026-12-14 提交議會的法案為準。",
+        "en": "The outline proposed longer residence for ordinary naturalisation and new language, civic knowledge and self-sufficiency conditions. It has since become a bill. Go by the text introduced on 2026-12-14."
       },
       "journeyTemplateIDs": [
         "ie-citizenship"
@@ -508,7 +564,7 @@
           "url": "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf"
         }
       ],
-      "checkedOn": "2026-12-13"
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "jp-pr-fees",
