@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-25",
   "updates": [
     {
       "id": "us-advance-parole-departure",
@@ -28,6 +28,35 @@
         }
       ],
       "checkedOn": "2026-12-21"
+    },
+    {
+      "id": "us-n400-edition-2027",
+      "countryCode": "US",
+      "publishedOn": "2026-12-17",
+      "effectiveOn": "2027-01-19",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "2027-01-19 起，N-400 只收新版",
+        "zh-Hant": "2027-01-19 起，N-400 只收新版",
+        "en": "N-400: only the 01/30/26 edition accepted from 2027-01-19"
+      },
+      "summary": {
+        "zh-Hans": "递交 N-400 入籍申请的人，2027-01-19 起只能用 01/30/26 版表格，此前也可以用 01/20/25 版。纸质申请看邮戳日期，网上递交看提交日期。版次日期印在表格每页底部，填表前请核对。纸质申请要保证各页版次相同。",
+        "zh-Hant": "遞交 N-400 入籍申請的人，自 2027-01-19 起只能使用 01/30/26 版表格，此前也可使用 01/20/25 版。紙本申請以郵戳日期為準，線上遞交以提交日期為準。版次日期印在表格每一頁的頁尾，填表前請先核對。紙本申請須確保各頁版次相同。",
+        "en": "From 2027-01-19, USCIS will accept only the 01/30/26 edition of Form N-400. Before that date you can also use the 01/20/25 edition. For paper applications the postmark date decides which applies, and for online filing the submission date does. The edition date is printed at the bottom of each page, so check it before you file, and make sure every page of a paper application has the same edition."
+      },
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "sources": [
+        {
+          "id": "SRC-082",
+          "title": "USCIS: Form N-400, Application for Naturalization",
+          "url": "https://www.uscis.gov/n-400"
+        }
+      ],
+      "checkedOn": "2026-12-24"
     },
     {
       "id": "au-points-test-2027",
@@ -324,7 +353,7 @@
           "url": "https://hansard.parliament.uk/Commons/2026-11-03/debates/31AB917B-C6F4-41D2-B256-BAB5D978DA92/BudgetResolutions"
         }
       ],
-      "checkedOn": "2026-11-19"
+      "checkedOn": "2026-12-22"
     },
     {
       "id": "gb-hpi-expansion",
@@ -830,6 +859,35 @@
       "checkedOn": "2026-12-01"
     },
     {
+      "id": "us-selective-service-automatic",
+      "countryCode": "US",
+      "publishedOn": "2025-12-18",
+      "effectiveOn": "2026-12-18",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "2026-12-18 起，美国兵役登记改为自动登记",
+        "zh-Hant": "2026-12-18 起，美國兵役登記改為自動登記",
+        "en": "Selective Service registration becomes automatic from 2026-12-18"
+      },
+      "summary": {
+        "zh-Hans": "美国的兵役登记（Selective Service）从 2026-12-18 起改为自动：年满 18 岁、未满 26 岁的男性公民和在美居住的男性，由主管机构自动登记，原来要本人登记。持有效非移民身份的人不在内。申请入籍时会核对兵役登记。以前应登记而没登记的，USCIS 政策手册目前仍看申请人的年龄，以及是不是明知须登记而故意不登记，还没有说明自动登记对此有什么影响。",
+        "zh-Hant": "美國的兵役登記（Selective Service）自 2026-12-18 起改為自動：年滿 18 歲、未滿 26 歲的男性公民及在美國居住的男性，由主管機構自動登記，原本須本人登記。持有效非移民身分者不在此列。申請入籍時會核對兵役登記。先前應登記而未登記的，USCIS 政策手冊目前仍看申請人的年齡，以及是否明知須登記卻故意不登記，尚未說明自動登記對此有何影響。",
+        "en": "From 2026-12-18, the Selective Service System registers men automatically: male citizens and men living in the US who are 18 or older and under 26. Before, they had to register themselves. People with valid nonimmigrant status are not included. Registration is checked when you apply for naturalization. For men who should have registered earlier but did not, the USCIS Policy Manual still looks at the applicant’s age and whether the failure was knowing and willful. It does not yet say how automatic registration affects this."
+      },
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "sources": [
+        {
+          "id": "SRC-295",
+          "title": "50 U.S.C. § 3802 and notes: Automatic Registration (Pub. L. 119-60, § 535)",
+          "url": "https://uscode.house.gov/us/usc/t50/s3802/"
+        }
+      ],
+      "checkedOn": "2026-12-25"
+    },
+    {
       "id": "gb-cp-1448",
       "countryCode": "GB",
       "publishedOn": "2025-11-20",
@@ -884,6 +942,35 @@
         }
       ],
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "us-civics-test-2025",
+      "countryCode": "US",
+      "publishedOn": "2025-09-18",
+      "effectiveOn": "2025-10-20",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "2025-10-20 起递交的 N-400 考新版公民考试",
+        "zh-Hant": "2025-10-20 起遞交的 N-400 考新版公民考試",
+        "en": "Civics test: 2025 version for N-400 filed from 2025-10-20"
+      },
+      "summary": {
+        "zh-Hans": "2025-10-20 及以后递交 N-400 的人，考 2025 版公民考试：题库 128 题，口试问 20 题，答对 12 题通过。此前递交的仍考 2008 版：100 题里问 10 题，答对 6 题。备考的题库要按递交 N-400 的日期来选，英语考试没有变。没通过的部分可以再考一次。",
+        "zh-Hant": "2025-10-20 及之後遞交 N-400 的人，考 2025 版公民考試：題庫 128 題，口試問 20 題，答對 12 題通過。此前遞交的仍考 2008 版：100 題中問 10 題，答對 6 題。備考的題庫要依遞交 N-400 的日期選擇，英語考試沒有變。沒通過的部分可以再考一次。",
+        "en": "If you file Form N-400 on or after 2025-10-20, you take the 2025 civics test: the question bank has 128 questions, the officer asks 20, and you pass by answering 12 correctly. If you filed earlier, you still take the 2008 version, in which the officer asks 10 of 100 questions and you need 6 correct. Study the question bank that matches your filing date. The English test has not changed, and a part you do not pass can be retaken once."
+      },
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "sources": [
+        {
+          "id": "SRC-292",
+          "title": "USCIS Policy Manual, Volume 12, Part E, Chapter 2 (Policy Alert PA-2025-24)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+        }
+      ],
+      "checkedOn": "2026-12-24"
     },
     {
       "id": "ie-registration-fee",

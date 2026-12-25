@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-25",
   "details": [
     {
       "id": "PD-652",
@@ -1687,6 +1687,126 @@
       },
       "sourceURL": "https://www.dia.govt.nz/diawebsite.nsf/Files/Citizenship-2026/$file/Citizenship-Guidance-Document-October-2026.pdf",
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-093",
+      "countryCode": "US",
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "title": {
+        "zh-Hans": "离境“超过 6 个月”，按天算还是按月算？",
+        "zh-Hant": "離境「超過 6 個月」，按天算還是按月算？",
+        "en": "Is “more than 6 months” abroad counted in days or in months?"
+      },
+      "summary": {
+        "zh-Hans": "政策手册正文把“超过 6 个月”写成 180 天，举例和汇总表却按日历月计算。两种算法得出的日期会差几天，手册没有说明以哪一种为准。",
+        "zh-Hant": "政策手冊正文把「超過 6 個月」寫成 180 天，舉例與彙總表卻依日曆月計算。兩種算法得出的日期會差幾天，手冊未說明以哪一種為準。",
+        "en": "The text of the USCIS Policy Manual gives “more than 6 months” as 180 days, while its examples and summary table count calendar months. The two methods give dates a few days apart, and the manual does not say which one to use."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "USCIS 政策手册第 12 卷：连续居住 · Part D, Ch. 3(C)",
+        "zh-Hant": "USCIS 政策手冊第 12 卷：連續居住 · Part D, Ch. 3(C)",
+        "en": "USCIS Policy Manual, Volume 12: Continuous Residence · Part D, Ch. 3(C)"
+      },
+      "sourceURL": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "PD-096",
+      "countryCode": "US",
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "title": {
+        "zh-Hans": "提早递交 N-400 的，在州里住满 3 个月以哪天为准？",
+        "zh-Hant": "提早遞交 N-400 的，在州內住滿 3 個月以哪天為準？",
+        "en": "When Form N-400 is filed early, by which day must the 3 months in your state be complete?"
+      },
+      "summary": {
+        "zh-Hans": "提早递交的，法规和 USCIS 政策手册按面谈前的 3 个月计算。01/30/26 版 N-400 的填表说明却要求，除连续居住年限外的各项条件在递交时就要满足，否则会退件或拒绝，没有提到这个例外。最近搬到另一个州的人，递交前请留意。",
+        "zh-Hant": "提早遞交的，法規與 USCIS 政策手冊以面談前的 3 個月計算。01/30/26 版 N-400 的填表說明卻要求，除連續居住年限外的各項條件在遞交時就要符合，否則會退件或拒絕，並未提到這項例外。最近搬到另一州的人，遞交前請留意。",
+        "en": "For early filing, the regulations and the USCIS Policy Manual count the 3 months before the interview. The instructions for the 01/30/26 edition of Form N-400 say that every requirement other than the period of continuous residence must be met when you file, or the application will be rejected or denied, and they do not mention this exception. Take note before you file if you have recently moved to another state."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "USCIS 政策手册第 12 卷：居住地与提早递交 · Part D, Ch. 6(D)",
+        "zh-Hant": "USCIS 政策手冊第 12 卷：居住地與提早遞交 · Part D, Ch. 6(D)",
+        "en": "USCIS Policy Manual, Volume 12: Place of Residence and Early Filing · Part D, Ch. 6(D)"
+      },
+      "sourceURL": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-6",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "PD-663",
+      "countryCode": "US",
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "title": {
+        "zh-Hans": "兵役登记改为自动后，以前没登记会怎样影响入籍？",
+        "zh-Hant": "兵役登記改為自動後，先前沒登記會如何影響入籍？",
+        "en": "Now that registration is automatic, how does an earlier failure to register affect naturalization?"
+      },
+      "summary": {
+        "zh-Hans": "2026-12-18 起，年满 18 岁、未满 26 岁的男性公民和在美居住的男性改由主管机构自动登记。当天还没满 26 岁、此前应登记而没登记的人，记录会不会自动补上，入籍时又怎么看待此前没登记，官方还没有公布。USCIS 政策手册仍是改制前的写法：看申请人的年龄，以及是不是明知须登记而故意不登记。",
+        "zh-Hant": "2026-12-18 起，年滿 18 歲、未滿 26 歲的男性公民及在美國居住的男性，改由主管機構自動登記。當天尚未滿 26 歲、先前應登記而未登記的人，紀錄是否會自動補上，入籍時又如何看待先前未登記，官方尚未公布。USCIS 政策手冊仍是改制前的寫法：看申請人的年齡，以及是否明知須登記卻故意不登記。",
+        "en": "From 2026-12-18, the Selective Service System automatically registers male citizens and men living in the US who are 18 or older and under 26. Officials have not said whether the record is filled in for men who were still under 26 that day and should already have registered, or how their earlier failure to register will be treated in naturalization. The USCIS Policy Manual keeps its earlier wording, which looks at the applicant’s age and whether the failure was knowing and willful."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "USCIS 政策手册第 12 卷：宪法依附 · D.7(B)",
+        "zh-Hant": "USCIS 政策手冊第 12 卷：憲法依附 · D.7(B)",
+        "en": "USCIS Policy Manual, Volume 12: Attachment to the Constitution · D.7(B)"
+      },
+      "sourceURL": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-7",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "PD-262",
+      "countryCode": "US",
+      "journeyTemplateIDs": [
+        "us-naturalization",
+        "us-naturalization-spouse"
+      ],
+      "title": {
+        "zh-Hans": "入籍审查会怎样看待领取福利和扶养家人？",
+        "zh-Hant": "入籍審查會如何看待領取福利與扶養家人？",
+        "en": "How will public benefits and support for dependents be weighed for naturalization?"
+      },
+      "summary": {
+        "zh-Hans": "USCIS 2026-11-04 的备忘录说，会修改 N-400，询问领取公共福利和扶养家人的情况，但没有写时间，也没有说明工作多少小时、收入多少才算达到要求。2026-12-17 公布的新版 N-400，公告没有说明是不是这次修改。",
+        "zh-Hant": "USCIS 2026-11-04 的備忘錄指出，將修改 N-400，詢問領取公共福利與扶養家人的情形，但未載明時間，也沒有說明工作多少小時、收入多少才算符合要求。2026-12-17 公布的新版 N-400，公告並未說明是否就是這次修改。",
+        "en": "A USCIS memorandum of 2026-11-04 says Form N-400 will be revised to ask about receipt of public benefits and support for dependents. It gives no timing, and does not say how many hours of work or how much income would be enough. USCIS published a new edition of the N-400 on 2026-12-17, and its announcement does not say whether this is that revision."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "USCIS 良好品格与公共福利备忘录（PM-602-0201） · p. 7",
+        "zh-Hant": "USCIS 良好品格與公共福利備忘錄（PM-602-0201） · p. 7",
+        "en": "USCIS good moral character and public benefits memorandum (PM-602-0201) · p. 7"
+      },
+      "sourceURL": "https://www.uscis.gov/sites/default/files/document/policy-alerts/PM-602-201-GMCPublicBenefits-20261104.pdf",
+      "checkedOn": "2026-12-24"
     }
   ]
 }

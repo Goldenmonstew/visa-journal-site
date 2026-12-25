@@ -162,7 +162,7 @@
     {
       "month": "2027-01",
       "sourceURL": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
-      "fetchedOn": "2026-12-24",
+      "fetchedOn": "2026-12-25",
       "finalActionDates": {
         "eb1": {
           "all": "C",
@@ -308,6 +308,10 @@
         }
       },
       "religiousWorkersNote": null,
+      "religiousWorkersExtension": {
+        "extendedThroughDay": "2027-03-19",
+        "excerpt": "H.R. 1520, signed on December 12, 2026, extends the Employment Fourth Preference Certain Religious Workers (SR) category through March 19, 2027."
+      },
       "uscis": {
         "employmentChart": "datesForFiling",
         "sourceURL": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-132"
