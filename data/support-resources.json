@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-26",
   "resources": [
     {
       "id": "samaritans",
@@ -1116,6 +1116,175 @@
       },
       "sourceURL": "https://www.lawsociety.ie/find-a-solicitor",
       "checkedOn": "2026-12-21"
+    },
+    {
+      "id": "sns24-suicide-prevention",
+      "countryCode": "PT",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "葡萄牙全国预防自杀热线 1411",
+        "zh-Hant": "葡萄牙全國自殺防治專線 1411",
+        "en": "National Suicide Prevention Line 1411"
+      },
+      "sourceURL": "https://www.sns24.gov.pt/pt/servico/linha-nacional-de-prevencao-do-suicidio",
+      "checkedOn": "2026-12-26",
+      "phone": "1411",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "全年 24 小时",
+        "zh-Hant": "全年 24 小時",
+        "en": "24 hours a day, every day of the year."
+      },
+      "details": {
+        "zh-Hans": "免费、保密，由心理师和精神科护理人员接听。",
+        "zh-Hant": "免費、保密，由心理師和精神科護理人員接聽。",
+        "en": "Free and confidential. Calls are answered by psychologists and mental health nurses."
+      }
+    },
+    {
+      "id": "sns24-psychological-support",
+      "countryCode": "PT",
+      "kind": "mental-health",
+      "name": {
+        "zh-Hans": "SNS 24 心理咨询",
+        "zh-Hant": "SNS 24 心理諮詢",
+        "en": "SNS 24 psychological support"
+      },
+      "sourceURL": "https://www.sns24.gov.pt/pt/servico/aconselhamento-psicologico-no-sns-24/",
+      "checkedOn": "2026-12-26",
+      "phone": "808 24 24 24",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "每天 24 小时",
+        "zh-Hant": "每天 24 小時",
+        "en": "24 hours a day, every day."
+      },
+      "details": {
+        "zh-Hans": "接通后按 4。由临床心理师接听，焦虑、压力大时都可以打。",
+        "zh-Hant": "接通後按 4。由臨床心理師接聽，焦慮、壓力大時都可以撥打。",
+        "en": "Press 4 when connected. Calls are answered by clinical psychologists, including about anxiety and stress."
+      }
+    },
+    {
+      "id": "aima-contact-centre",
+      "countryCode": "PT",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "葡萄牙移民局（AIMA）咨询电话",
+        "zh-Hant": "葡萄牙移民局（AIMA）諮詢電話",
+        "en": "AIMA contact centre"
+      },
+      "sourceURL": "https://aima.gov.pt/pt/contactos",
+      "checkedOn": "2026-12-26",
+      "phone": "+351 217 115 000",
+      "languages": {
+        "zh-Hans": "可用免费的电话翻译，有 69 种语言，政府服务网站（gov.pt）没有列出名单",
+        "zh-Hant": "可使用免費的電話翻譯，有 69 種語言，政府服務網站（gov.pt）未列出名單",
+        "en": "Free telephone interpreting in 69 languages, according to gov.pt, which does not list them."
+      },
+      "hours": {
+        "zh-Hans": "周一至周五 08:00–20:00（葡萄牙时间）",
+        "zh-Hant": "週一至週五 08:00–20:00（葡萄牙時間）",
+        "en": "Mon–Fri, 8 am to 8 pm Portugal time."
+      },
+      "details": {
+        "zh-Hans": "葡萄牙移民局的统一咨询电话，按普通通话收费。",
+        "zh-Hant": "葡萄牙移民局的統一諮詢電話，依一般通話費率計費。",
+        "en": "The immigration agency’s contact line. Calls are charged at your usual rate."
+      }
+    },
+    {
+      "id": "aima-faq-chinese",
+      "countryCode": "PT",
+      "kind": "immigration",
+      "name": {
+        "zh-Hans": "AIMA 中文常见问题",
+        "zh-Hant": "AIMA 中文常見問題",
+        "en": "AIMA FAQs in Chinese"
+      },
+      "sourceURL": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/assuntos-gerais",
+      "checkedOn": "2026-12-26",
+      "supportsChinese": true,
+      "languages": {
+        "zh-Hans": "有中文版 PDF",
+        "zh-Hant": "有中文版 PDF",
+        "en": "Chinese version available as a PDF."
+      },
+      "details": {
+        "zh-Hans": "中文译本是 2025 年的，部分内容已经变了，例如居留年限证明现在只能网上申请。办理前以葡语页面为准。",
+        "zh-Hant": "中文譯本是 2025 年的，部分內容已經變動，例如居留年限證明現在只能在線上申請。辦理前以葡語頁面為準。",
+        "en": "The Chinese translation dates from 2025 and is partly out of date. For example, residence-time certificates can now only be requested online. Check the Portuguese page before you apply."
+      }
+    },
+    {
+      "id": "apav-victim-support",
+      "countryCode": "PT",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "APAV 受害者支持热线",
+        "zh-Hant": "APAV 被害人支援專線",
+        "en": "APAV Victim Support Line"
+      },
+      "sourceURL": "https://contactos.apav.pt/en/",
+      "checkedOn": "2026-12-26",
+      "phone": "116 006",
+      "languages": {
+        "zh-Hans": "官网未列明电话服务语言",
+        "zh-Hant": "官網未列出電話服務語言",
+        "en": "The provider does not list languages for calls."
+      },
+      "hours": {
+        "zh-Hans": "工作日 08:00–23:00（葡萄牙时间）",
+        "zh-Hant": "工作日 08:00–23:00（葡萄牙時間）",
+        "en": "Working days, 8 am to 11 pm Portugal time."
+      },
+      "details": {
+        "zh-Hans": "免费、保密，面向遭遇诈骗、暴力等犯罪的人和家属。",
+        "zh-Hant": "免費、保密，服務對象為遭遇詐騙、暴力等犯罪的人及家屬。",
+        "en": "Free and confidential, for victims of crimes such as fraud or violence, and their families."
+      }
+    },
+    {
+      "id": "aima-fake-website",
+      "countryCode": "PT",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "AIMA 假网站提醒",
+        "zh-Hant": "AIMA 假網站提醒",
+        "en": "AIMA warning about a fake website"
+      },
+      "sourceURL": "https://aima.gov.pt/pt/noticias/alerta-site-nao-oficial",
+      "checkedOn": "2026-12-26",
+      "details": {
+        "zh-Hans": "AIMA 提醒只用官方网站，不在非官方网站填写个人或银行资料，也不付款。",
+        "zh-Hant": "AIMA 提醒只使用官方網站，不在非官方網站填寫個人或銀行資料，也不付款。",
+        "en": "AIMA advises using only its official website, and not entering personal or bank details or paying on unofficial sites."
+      }
+    },
+    {
+      "id": "ordem-advogados-search",
+      "countryCode": "PT",
+      "kind": "fraud",
+      "name": {
+        "zh-Hans": "葡萄牙律师公会律师查询",
+        "zh-Hant": "葡萄牙律師公會律師查詢",
+        "en": "Portuguese Bar Association lawyer search"
+      },
+      "sourceURL": "https://portal.oa.pt/advogados/pesquisa-de-advogados/",
+      "checkedOn": "2026-12-26",
+      "details": {
+        "zh-Hans": "可以查询某人是否是登记在册的律师。页面为葡萄牙语。",
+        "zh-Hant": "可查詢某人是否為登記在冊的律師。頁面為葡萄牙語。",
+        "en": "Check whether someone is a registered lawyer. The page is in Portuguese."
+      }
     }
   ]
 }

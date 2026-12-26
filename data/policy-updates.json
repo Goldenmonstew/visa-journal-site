@@ -1,6 +1,94 @@
 {
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "updates": [
+    {
+      "id": "pt-residence-certificate-online",
+      "countryCode": "PT",
+      "publishedOn": "2026-12-22",
+      "effectiveOn": "2026-12-22",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "居留年限证明只能在网上申请",
+        "zh-Hant": "居留年限證明只能在線上申請",
+        "en": "Residence-time certificates can only be requested online"
+      },
+      "summary": {
+        "zh-Hans": "居留年限证明（certidão de contagem do tempo de residência）现在只能在葡萄牙移民局（AIMA）的网上平台申请，办事处不再受理。可以为本人或未成年子女申请，缴费后在平台下载 PDF。平台只能在葡萄牙境内打开。此前已经递交的申请，按原来的方式处理。",
+        "zh-Hant": "居留年限證明（certidão de contagem do tempo de residência）現在只能在葡萄牙移民局（AIMA）的線上平台申請，辦事處不再受理。可以為本人或未成年子女申請，繳費後在平台下載 PDF。平台只能在葡萄牙境內開啟。此前已遞交的申請，依原有方式處理。",
+        "en": "You can now request the certificate of legal residence time (certidão de contagem do tempo de residência) only on the online platform of the immigration agency (AIMA). Its offices no longer take these requests. You can apply for yourself or your minor children, pay, and download the certificate as a PDF. The platform opens only from within Portugal. Requests made earlier are handled as before."
+      },
+      "journeyTemplateIDs": [
+        "pt-permanent",
+        "pt-golden-visa",
+        "pt-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-858",
+          "title": "AIMA: novo serviço exclusivamente online para pedidos de certidão de contagem do tempo de residência",
+          "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia"
+        }
+      ],
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pt-cards-valid-while-renewing",
+      "countryCode": "PT",
+      "publishedOn": "2026-12-18",
+      "effectiveOn": "2026-12-18",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "居留卡到期后 6 个月内或续期办理期间，在葡萄牙境内继续有效",
+        "zh-Hant": "居留卡到期後 6 個月內或續期辦理期間，在葡萄牙境內持續有效",
+        "en": "Residence cards stay valid in Portugal for 6 months after expiry or while a renewal is pending"
+      },
+      "summary": {
+        "zh-Hans": "葡萄牙移民局（AIMA）2026-12-18 说明，居留卡到期后 6 个月内，或续期还在办理期间，在葡萄牙境内继续有效。出国旅行仍须出示实体居留卡和其他所需证件。这段时间是否计入永久居留或入籍的年限，AIMA 没有说明。",
+        "zh-Hant": "葡萄牙移民局（AIMA）2026-12-18 說明，居留卡到期後 6 個月內，或續期仍在辦理期間，在葡萄牙境內持續有效。出國旅行仍須出示實體居留卡和其他所需證件。這段期間是否計入永久居留或入籍的年限，AIMA 並未說明。",
+        "en": "On 2026-12-18 the immigration agency (AIMA) said that residence cards stay valid within Portugal for 6 months after they expire, or while the renewal is being processed. To travel abroad you still need the physical card and any other required documents. AIMA did not say whether this time counts towards permanent residence or citizenship."
+      },
+      "journeyTemplateIDs": [
+        "pt-permanent",
+        "pt-golden-visa",
+        "pt-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-845",
+          "title": "AIMA: AIMA reforça transformação digital com novos serviços para cidadãos estrangeiros",
+          "url": "https://aima.gov.pt/pt/noticias/aima-reforca-transformacao-digital-com-novos-servicos-para-cidadaos-estrangeiros"
+        }
+      ],
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pt-nationality-regulation-2027",
+      "countryCode": "PT",
+      "publishedOn": "2026-12-18",
+      "effectiveOn": "2027-01-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "2027-01-01 起，入籍申请适用修订后的国籍条例",
+        "zh-Hant": "2027-01-01 起，入籍申請適用修訂後的國籍條例",
+        "en": "Amended nationality regulation applies from 2027-01-01"
+      },
+      "summary": {
+        "zh-Hans": "入籍申请须附葡萄牙移民局（AIMA）出具的合法居住年限证明，登记处能以电子方式直接取得的除外。文化和公民知识须通过考试，考试细则尚未公布；只因细则未公布而无法核实的申请不会被直接驳回，会保持待审。声明须签署并当面朗读。生计看递交前 12 个月有证明的收入，临时救助金不计入。旧国籍法下仍在审理的申请，沿用旧条例。",
+        "zh-Hant": "入籍申請須附葡萄牙移民局（AIMA）核發的合法居住年限證明，登記處能以電子方式直接取得者除外。文化與公民知識須通過考試，考試細則尚未公布；僅因細則未公布而無法查核的申請不會被直接駁回，會維持待審。聲明須簽署並當面朗讀。生計看遞交前 12 個月有證明的收入，臨時救助金不計入。舊國籍法下仍在審理的申請，沿用舊條例。",
+        "en": "Citizenship applications must include a certificate of legal residence time from the immigration agency (AIMA), unless the registry can obtain it electronically. Culture and civics are tested, but the test rules have not been published. Applications that cannot be checked only because those rules are missing are not rejected outright and stay pending. The declaration must be signed and read aloud in person. Means of support are judged on documented income in the 12 months before you apply, not counting temporary welfare payments. Applications pending under the earlier law keep the earlier regulation."
+      },
+      "journeyTemplateIDs": [
+        "pt-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-820",
+          "title": "Decreto-Lei n.º 234/2026 (Regulamento da Nacionalidade Portuguesa)",
+          "url": "https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-26"
+    },
     {
       "id": "us-advance-parole-departure",
       "countryCode": "US",
@@ -734,6 +822,39 @@
       "checkedOn": "2026-12-13"
     },
     {
+      "id": "pt-nationality-law-2026",
+      "countryCode": "PT",
+      "publishedOn": "2026-05-18",
+      "effectiveOn": "2026-05-19",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "新国籍法施行：多数外国人入籍须合法居住满 10 年",
+        "zh-Hant": "新國籍法施行：多數外國人入籍須合法居住滿 10 年",
+        "en": "New nationality law: most foreign nationals need 10 years of legal residence"
+      },
+      "summary": {
+        "zh-Hans": "2026-05-19 起，葡语国家和欧盟国家的国民须合法居住满 7 年，其他国家的国民须满 10 年，才能申请入籍；此前都是 5 年。年限不再从递交居留申请那天算起。申请人还须具备文化和公民知识，郑重声明认同民主法治原则，并能维持生计。施行前已递交、仍在审理的申请，适用旧法。",
+        "zh-Hant": "自 2026-05-19 起，葡語國家和歐盟國家的國民須合法居住滿 7 年，其他國家的國民須滿 10 年，才能申請入籍；此前均為 5 年。年限不再自遞交居留申請之日起算。申請人還須具備文化與公民知識，鄭重聲明認同民主法治原則，並能維持生計。施行前已遞交、仍在審理的申請，適用舊法。",
+        "en": "From 2026-05-19, nationals of Portuguese-speaking and EU countries need 7 years of legal residence to apply for citizenship, and nationals of other countries need 10. Before, everyone needed 5. The years no longer count from the date you applied for residence. You also need knowledge of culture and civics, a solemn declaration of support for the democratic rule of law, and means of support. Applications filed before that date and still pending follow the earlier law."
+      },
+      "journeyTemplateIDs": [
+        "pt-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-120",
+          "title": "Lei Orgânica n.º 1/2026 (Lei da Nacionalidade)",
+          "url": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf"
+        },
+        {
+          "id": "SRC-859",
+          "title": "gov.pt: Pedir a nacionalidade portuguesa",
+          "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa"
+        }
+      ],
+      "checkedOn": "2026-12-26"
+    },
+    {
       "id": "ca-federal-fees-2026",
       "countryCode": "CA",
       "publishedOn": "2026-04-30",
@@ -942,6 +1063,34 @@
         }
       ],
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "pt-family-renewal-conditions",
+      "countryCode": "PT",
+      "publishedOn": "2025-10-22",
+      "effectiveOn": "2025-10-23",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "家庭团聚居留续期增加住房、收入和融入条件",
+        "zh-Hant": "家庭團聚居留續期增加住房、收入和融入條件",
+        "en": "Family reunification renewals now need housing, income and integration conditions"
+      },
+      "summary": {
+        "zh-Hans": "2025-10-23 起开始办理的家庭团聚居留续期，须证明住房符合同地区一般家庭的标准、收入足够且不依靠社会救助，并完成葡语和宪法价值课程等融入措施。未能满足不是本人原因的，可以例外。",
+        "zh-Hant": "自 2025-10-23 起開始辦理的家庭團聚居留續期，須證明住房符合同地區一般家庭的標準、收入足夠且不依賴社會救助，並完成葡語和憲法價值課程等融入措施。未能符合並非本人原因者，可以例外。",
+        "en": "For family reunification renewals started from 2025-10-23, you must show housing that is normal for a similar family in the area, enough income without welfare support, and integration measures such as courses in Portuguese and constitutional values. There is an exception where the reason for not meeting them is outside your control."
+      },
+      "journeyTemplateIDs": [
+        "pt-permanent"
+      ],
+      "sources": [
+        {
+          "id": "SRC-123",
+          "title": "Lei n.º 61/2025",
+          "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-26"
     },
     {
       "id": "us-civics-test-2025",

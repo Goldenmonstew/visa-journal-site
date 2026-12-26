@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "details": [
     {
       "id": "PD-652",
@@ -1807,6 +1807,153 @@
       },
       "sourceURL": "https://www.uscis.gov/sites/default/files/document/policy-alerts/PM-602-201-GMCPublicBenefits-20261104.pdf",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "PD-140",
+      "countryCode": "PT",
+      "journeyTemplateIDs": [
+        "pt-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍年限从哪一天起算？",
+        "zh-Hant": "入籍年限自哪一天起算？",
+        "en": "When does the residence period for citizenship start?"
+      },
+      "summary": {
+        "zh-Hans": "新国籍法只计算合法居住的时间，没有写明从居留许可的批准日、制卡日还是卡上的起始日算起，也没有写居留签证期间是否计入。2027-01-01 起施行的国籍条例同样没有写明，只要求移民局（AIMA）出具年限证明。",
+        "zh-Hant": "新國籍法只計算合法居住的時間，未載明自居留許可的核准日、製卡日或卡上的起始日起算，也未載明居留簽證期間是否計入。2027-01-01 起施行的國籍條例同樣未載明，只要求移民局（AIMA）核發年限證明。",
+        "en": "The new nationality law counts only legal residence. It does not say whether that starts when the permit is approved, when the card is made or on the start date printed on the card, or whether time on a residence visa counts. The nationality regulation in force from 2027-01-01 does not say either; it only requires a certificate of residence time from the immigration agency (AIMA)."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "国籍法修订（LO 1/2026） · art. 15",
+        "zh-Hant": "國籍法修正（LO 1/2026） · art. 15",
+        "en": "Nationality law amendment (LO 1/2026) · art. 15"
+      },
+      "sourceURL": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "PD-144",
+      "countryCode": "PT",
+      "journeyTemplateIDs": [
+        "pt-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "离境会不会影响入籍年限？",
+        "zh-Hant": "離境會不會影響入籍年限？",
+        "en": "Does time abroad affect the residence period for citizenship?"
+      },
+      "summary": {
+        "zh-Hans": "国籍法没有规定离境天数的上限，也没有说明离境的日子是否扣除。应用里的日期按持有居留许可的时间推算，实际以登记机关的认定为准。",
+        "zh-Hant": "國籍法沒有規定離境天數的上限，也沒有說明離境的日子是否扣除。應用程式中的日期依持有居留許可的時間推算，實際以登記機關的認定為準。",
+        "en": "The nationality law sets no limit on days abroad and does not say whether they are deducted. Dates in this app are based on how long you have held residence permits, and the registry decides what counts."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "国籍法修订（LO 1/2026） · arts. 6, 15",
+        "zh-Hant": "國籍法修正（LO 1/2026） · arts. 6, 15",
+        "en": "Nationality law amendment (LO 1/2026) · arts. 6, 15"
+      },
+      "sourceURL": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "PD-145",
+      "countryCode": "PT",
+      "journeyTemplateIDs": [
+        "pt-permanent",
+        "pt-golden-visa",
+        "pt-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "居留卡到期后、新卡发下来之前的时间，算不算居住年限？",
+        "zh-Hant": "居留卡到期後、新卡核發前的時間，算不算居住年限？",
+        "en": "Does the time between an expired card and the new one count as residence?"
+      },
+      "summary": {
+        "zh-Hans": "移民局（AIMA）说明，居留卡到期后 6 个月内或续期办理期间，在葡萄牙境内继续有效，但没有说明这段时间是否计入永久居留、欧盟长期居留或入籍的年限。居留年限证明会写明 AIMA 计入的时间。",
+        "zh-Hant": "移民局（AIMA）說明，居留卡到期後 6 個月內或續期辦理期間，在葡萄牙境內持續有效，但未說明這段期間是否計入永久居留、歐盟長期居留或入籍的年限。居留年限證明會載明 AIMA 計入的時間。",
+        "en": "The immigration agency (AIMA) says that a residence card stays valid in Portugal for 6 months after it expires, or while its renewal is being processed. It does not say whether that time counts towards permanent residence, EU long-term residence or citizenship. A residence-time certificate shows what AIMA counts."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "葡萄牙移民局（AIMA）2026-12-18 公告",
+        "zh-Hant": "葡萄牙移民局（AIMA）2026-12-18 公告",
+        "en": "AIMA notice of 2026-12-18"
+      },
+      "sourceURL": "https://aima.gov.pt/pt/noticias/aima-reforca-transformacao-digital-com-novos-servicos-para-cidadaos-estrangeiros",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "PD-146",
+      "countryCode": "PT",
+      "journeyTemplateIDs": [
+        "pt-golden-visa"
+      ],
+      "title": {
+        "zh-Hans": "黄金签证适不适用临时居留的离境上限？",
+        "zh-Hant": "黃金簽證適不適用臨時居留的離境上限？",
+        "en": "Do the absence limits for temporary residence apply to the golden visa?"
+      },
+      "summary": {
+        "zh-Hans": "外国人法规定，持临时居留许可的人没有正当理由、连续离境满 6 个月或累计满 8 个月的，许可可以被注销，但另有特别规定的除外。黄金签证另有最低停留天数，法律没有写明它是否还受这个上限约束。",
+        "zh-Hant": "外國人法規定，持臨時居留許可者無正當理由，連續離境滿 6 個月或累計滿 8 個月的，許可可以被註銷，但另有特別規定者除外。黃金簽證另有最低停留天數，法律未載明是否仍受這項上限約束。",
+        "en": "Under the foreigners law, a temporary residence permit can be cancelled after 6 months in a row, or 8 months in total, outside Portugal without good reason, unless special rules apply. The golden visa has its own minimum stays, and the law does not say whether these limits also apply to it."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "外国人法（Lei 23/2007） · art. 85",
+        "zh-Hant": "外國人法（Lei 23/2007） · art. 85",
+        "en": "Foreigners law (Lei 23/2007) · art. 85"
+      },
+      "sourceURL": "https://files.diariodarepublica.pt/1s/2022/08/16400/0000200137.pdf",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "PD-380",
+      "countryCode": "PT",
+      "journeyTemplateIDs": [
+        "pt-citizenship"
+      ],
+      "title": {
+        "zh-Hans": "入籍的葡语、文化和公民知识考试，细则何时公布？",
+        "zh-Hant": "入籍的葡語、文化和公民知識考試，細則何時公布？",
+        "en": "When will the rules for the language, culture and civics tests be published?"
+      },
+      "summary": {
+        "zh-Hans": "国籍条例规定，由部令确定考试的内容、评分和费用，部令尚未公布，也没有写公布时间。条例写明，只因配套规定未公布而无法核实的申请不会被直接驳回，会保持待审。",
+        "zh-Hant": "國籍條例規定，由部令訂定考試的內容、評分和費用，部令尚未公布，也未載明公布時間。條例載明，僅因配套規定未公布而無法查核的申請不會被直接駁回，會維持待審。",
+        "en": "The nationality regulation leaves the content, marking and fees of the tests to ministerial orders, which have not been published, and gives no date for them. It says that applications that cannot be checked only because such rules are missing are not rejected outright and stay pending."
+      },
+      "clarification": {
+        "zh-Hans": "原文未提及",
+        "zh-Hant": "原文未提及",
+        "en": "Not stated in the source."
+      },
+      "sourceTitle": {
+        "zh-Hans": "国籍条例修订（DL 234/2026） · arts. 25, 25-A",
+        "zh-Hant": "國籍條例修正（DL 234/2026） · arts. 25, 25-A",
+        "en": "Nationality regulation amendment (DL 234/2026) · arts. 25, 25-A"
+      },
+      "sourceURL": "https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf",
+      "checkedOn": "2026-12-26"
     }
   ]
 }
