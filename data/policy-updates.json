@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "updates": [
     {
       "id": "pt-residence-certificate-online",
@@ -30,6 +30,44 @@
         }
       ],
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "de-blue-card-pay-2027",
+      "countryCode": "DE",
+      "publishedOn": "2026-12-18",
+      "effectiveOn": "2027-01-01",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "2027 年欧盟蓝卡工资门槛上调到 53,100 欧元",
+        "zh-Hant": "2027 年歐盟藍卡薪資門檻調高至 53,100 歐元",
+        "en": "EU Blue Card salary threshold rises to €53,100 for 2027"
+      },
+      "summary": {
+        "zh-Hans": "2027-01-01 起，欧盟蓝卡年薪门槛由 50,700 欧元升到 53,100 欧元；紧缺职业、申请前 3 年内毕业的人和部分 IT 专业人员，由 45,934.20 欧元升到 48,108.60 欧元。蓝卡转定居，要求整段时间的工资都达到当时的门槛。只因门槛上调而暂时不够、后来涨薪又达到的，不影响；但获批时工资必须达到当时的门槛。数额按法定比例算出，以联邦内政部的年度公告为准。",
+        "zh-Hant": "自 2027-01-01 起，歐盟藍卡年薪門檻由 50,700 歐元調高至 53,100 歐元；短缺職業、申請前 3 年內畢業者和部分 IT 專業人員，由 45,934.20 歐元調高至 48,108.60 歐元。藍卡轉定居，須整段期間的薪資都達到當時的門檻。僅因門檻調高而一度不足、後來加薪又達到者，不受影響；但獲准時薪資須達到當時的門檻。數額依法定比例算出，以聯邦內政部的年度公告為準。",
+        "en": "From 2027-01-01, the EU Blue Card salary threshold rises from €50,700 to €53,100 a year. For shortage occupations, people who graduated within 3 years before applying, and some IT specialists, it rises from €45,934.20 to €48,108.60. To settle on a Blue Card, pay has to meet the threshold in force throughout the qualifying period. Falling short only because the threshold went up, and catching up after a pay rise, does no harm, but pay has to meet the current threshold when settlement is granted. These figures follow the shares set by law. The Interior Ministry’s yearly notice takes precedence."
+      },
+      "journeyTemplateIDs": [
+        "de-settlement"
+      ],
+      "sources": [
+        {
+          "id": "SRC-425",
+          "title": "Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387)",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile"
+        },
+        {
+          "id": "DE-AUFENTHG-18G",
+          "title": "Aufenthaltsgesetz § 18g: Blaue Karte EU",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
+        },
+        {
+          "id": "SRC-107",
+          "title": "BMI: Anwendungshinweise zum Fachkräfteeinwanderungsgesetz (Nr. 18c.2.1.2)",
+          "url": "https://www.bmi.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/themen/migration/anwendungshinweise-fachkraefteeinwanderungsgesetz.pdf?__blob=publicationFile&v=5"
+        }
+      ],
+      "checkedOn": "2026-12-27"
     },
     {
       "id": "pt-cards-valid-while-renewing",
@@ -290,6 +328,35 @@
         }
       ],
       "checkedOn": "2026-11-29"
+    },
+    {
+      "id": "nz-prv-commitment-2027",
+      "countryCode": "NZ",
+      "publishedOn": "2026-11-27",
+      "effectiveOn": "2027-05-30",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "2027-05-30 起，申请永居不能再用投资或经营企业证明承诺",
+        "zh-Hant": "2027-05-30 起，申請永居不能再以投資或經營事業證明承諾",
+        "en": "From 2027-05-30, investment or a business no longer shows commitment for permanent residence"
+      },
+      "summary": {
+        "zh-Hans": "申请永久居民签证（PRV）须证明对新西兰的承诺，目前有五种方式。2027-05-30 起暂停其中两种：投资满 100 万纽币，和在新西兰经营企业。住满天数、税务居民、在新西兰安家这三种不变。暂停前要用这两种方式的，居民签证须在 2026-11-30 前获批。2026-11-30 前已经这样投资或经营的人，2027-05-30 起符合条件的可以申请 24 个月旅行条件；签证已失效的，可以再次申请居民签证。通过 Active Investor Plus 等投资类别取得居民签证的人，申请永居另有规定。",
+        "zh-Hant": "申請永久居民簽證（PRV）須證明對紐西蘭的承諾，目前有五種方式。自 2027-05-30 起暫停其中兩種：投資滿 100 萬紐幣，以及在紐西蘭經營事業。住滿天數、稅務居民、在紐西蘭安家這三種不變。暫停前要採用這兩種方式者，居民簽證須在 2026-11-30 前獲准。2026-11-30 前已這樣投資或經營的人，自 2027-05-30 起符合條件者可以申請 24 個月旅行條件；簽證已失效者，可以再次申請居民簽證。透過 Active Investor Plus 等投資類別取得居民簽證的人，申請永居另有規定。",
+        "en": "To get a permanent resident visa, you show a commitment to New Zealand in one of five ways. From 2027-05-30 two of them are suspended: investing NZ$1 million or more, and running a business in New Zealand. Time spent in the country, tax residence and having a base there stay the same. Until then, those two ways are open only to people whose resident visa was approved before 2026-11-30. People who already had such an investment or business before that date can, if they qualify, apply from 2027-05-30 for 24 months of travel conditions, or for a further resident visa if theirs has expired. People who got residence through Active Investor Plus or similar investor categories follow separate rules for permanent residence."
+      },
+      "journeyTemplateIDs": [
+        "nz-prv",
+        "nz-prv-citizenship"
+      ],
+      "sources": [
+        {
+          "id": "SRC-822",
+          "title": "Immigration New Zealand — Amendment Circular No. 2026-41",
+          "url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-41.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-27"
     },
     {
       "id": "nz-green-list-2027",
@@ -980,6 +1047,39 @@
       "checkedOn": "2026-12-01"
     },
     {
+      "id": "us-entry-suspension-39-countries",
+      "countryCode": "US",
+      "publishedOn": "2025-12-19",
+      "effectiveOn": "2026-01-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "39 国国民以移民身份入境美国仍然暂停",
+        "zh-Hant": "39 國國民以移民身分入境美國仍暫停",
+        "en": "Entry to the US as an immigrant is still suspended for nationals of 39 countries"
+      },
+      "summary": {
+        "zh-Hans": "第 10998 号总统公告 2026-01-01 生效，暂停 39 个国家的国民，以及持巴勒斯坦权力机构签发或背书的旅行证件的人，以移民身份入境。在境外领馆办职业移民签证的也包括在内：可以递交申请、参加已安排的面谈，但可能拿不到签证。名单里有缅甸、老挝、尼日利亚、委内瑞拉、安提瓜和巴布达、多米尼克等，不含中国大陆、香港、澳门和台湾。绿卡持有人、公告生效时人在美国或已有有效签证的人，以及持名单外国家护照入境的双重国籍者，不受影响。公告没有提到在美国境内调整身份（I-485）。",
+        "zh-Hant": "第 10998 號總統公告自 2026-01-01 生效，暫停 39 個國家的國民，以及持巴勒斯坦權力機構簽發或背書之旅行證件的人，以移民身分入境。在境外領事館辦理職業移民簽證者也包括在內：可以遞交申請、參加已排定的面談，但可能拿不到簽證。名單中有緬甸、寮國、奈及利亞、委內瑞拉、安地卡及巴布達、多米尼克等，不含中國大陸、香港、澳門和台灣。綠卡持有人、公告生效時人在美國或已有有效簽證的人，以及持名單外國家護照入境的雙重國籍者，不受影響。公告未提及在美國境內調整身分（I-485）。",
+        "en": "Proclamation 10998 took effect on 2026-01-01. It suspends entry as an immigrant for nationals of 39 countries and for people using travel documents issued or endorsed by the Palestinian Authority. This covers employment-based immigrant visas processed abroad: people can still apply and attend scheduled interviews, but may not be issued a visa. The list includes Burma, Laos, Nigeria, Venezuela, Antigua and Barbuda, and Dominica. Mainland China, Hong Kong, Macau and Taiwan are not on it. Green card holders, people who were in the US or held a valid visa when it took effect, and dual nationals traveling on a passport from a country not listed are not affected. The proclamation does not mention adjustment of status inside the US (Form I-485)."
+      },
+      "journeyTemplateIDs": [
+        "us-employment"
+      ],
+      "sources": [
+        {
+          "id": "SRC-280",
+          "title": "Proclamation 10998 (90 FR 59717)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/pdf/2025-23570.pdf"
+        },
+        {
+          "id": "US-EMBASSY-UK",
+          "title": "U.S. Embassy and Consulates in the United Kingdom: Visas",
+          "url": "https://uk.usembassy.gov/visas/"
+        }
+      ],
+      "checkedOn": "2026-12-27"
+    },
+    {
       "id": "us-selective-service-automatic",
       "countryCode": "US",
       "publishedOn": "2025-12-18",
@@ -1154,6 +1254,40 @@
         }
       ],
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "jp-status-documents-2027",
+      "countryCode": "JP",
+      "publishedOn": "2025-09-08",
+      "effectiveOn": "2027-03-19",
+      "status": "announced",
+      "title": {
+        "zh-Hans": "2027-03-19 起，更新和变更在留资格要交的材料增加",
+        "zh-Hant": "2027-03-19 起，更新和變更在留資格須交的文件增加",
+        "en": "More documents for renewing or changing status in Japan from 2027-03-19"
+      },
+      "summary": {
+        "zh-Hans": "入管法施行规则修改后，2027-03-19 起申请更新或变更在留资格，多数资格都要交年收入、纳税和社会保险（年金、医保）的证明，入管认为可以省略的除外。工作类资格更新时原来就要交收入和纳税证明，新增的主要是社会保险。日本人或永住者的配偶，双方都要交；家族滞在，本人和扶养人都要交。申请永住本来就要交这几类证明，这次写进了规则。条文没有写此前已递交、还在审的申请要不要补交。",
+        "zh-Hant": "入管法施行規則修改後，自 2027-03-19 起申請更新或變更在留資格，多數資格都須提交年收入、納稅和社會保險（年金、醫療保險）的證明，入管認為可以省略者除外。工作類資格更新時原本就須提交收入和納稅證明，新增的主要是社會保險。日本人或永住者的配偶，雙方都須提交；家族滯在，本人與扶養人都須提交。申請永住原本就須提交這幾類證明，這次寫進規則。條文未寫明此前已遞交、仍在審理的申請是否須補交。",
+        "en": "From 2027-03-19, an amended immigration regulation asks for proof of annual income, tax and social insurance (pension and health) in most applications to renew or change a status of residence, unless the immigration office waives them. Renewals of work statuses already needed proof of income and tax, so the main addition there is social insurance. For spouses of Japanese nationals or permanent residents, both partners submit documents. For dependants, so does the person supporting them. Applicants for permanent residence already submit all of these, and the change writes this into the regulation. It does not say whether applications filed earlier and still pending need them."
+      },
+      "journeyTemplateIDs": [
+        "jp-pr",
+        "jp-naturalisation"
+      ],
+      "sources": [
+        {
+          "id": "SRC-849",
+          "title": "出入国管理及び難民認定法施行規則（令和9年3月19日施行）",
+          "url": "https://laws.e-gov.go.jp/law/356M50000010054/20270319_507M60000010043"
+        },
+        {
+          "id": "SRC-450",
+          "title": "出入国在留管理庁「永住許可申請３」",
+          "url": "https://www.moj.go.jp/isa/applications/procedures/zairyu_eijyu03.html"
+        }
+      ],
+      "checkedOn": "2026-12-27"
     },
     {
       "id": "au-english-tests-2025",
