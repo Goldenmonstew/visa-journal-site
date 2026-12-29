@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-29",
   "updates": [
     {
       "id": "pt-residence-certificate-online",
@@ -154,6 +154,49 @@
         }
       ],
       "checkedOn": "2026-12-21"
+    },
+    {
+      "id": "gb-bno-b2-2028",
+      "countryCode": "GB",
+      "publishedOn": "2026-12-17",
+      "effectiveOn": null,
+      "status": "announced",
+      "title": {
+        "zh-Hans": "BN(O) 定居的英语要求，预计 2028 年 3 月起升到 B2",
+        "zh-Hant": "BN(O) 定居的英語要求，預計 2028 年 3 月起提高到 B2",
+        "en": "English for BN(O) settlement expected to rise to B2 from March 2028"
+      },
+      "summary": {
+        "zh-Hans": "内政部 2026-12-17 书面答复议员：预计 2027 年 3 月修改移民规则，把 BN(O) 签证申请定居的英语要求由 B1 提高到 B2，提前 12 个月通知，2028 年 3 月生效。生效后递交的申请都适用，包括现在已经持签证的人。现有的豁免预计保留，例如申请时未满 18 岁或已满 65 岁，或因身体、精神方面的障碍达不到要求。在那之前递交的，仍按 B1。其他多条路线 2027-03-26 起就要 B2，包括长期居留（Long Residence），BN(O) 不在其中。BN(O) 升到 B2 的计划还没有写入移民规则，日期可能改变。",
+        "zh-Hant": "內政部 2026-12-17 書面答覆議員：預計 2027 年 3 月修改移民規則，把 BN(O) 簽證申請定居的英語要求由 B1 提高到 B2，提前 12 個月通知，2028 年 3 月生效。生效後遞交的申請都適用，包括現時已持簽證的人。現有的豁免預計保留，例如申請時未滿 18 歲或已滿 65 歲，或因身體、精神方面的障礙達不到要求。在那之前遞交的，仍按 B1。其他多條途徑自 2027-03-26 起就要 B2，包括長期居留（Long Residence），BN(O) 不在其中。BN(O) 提高到 B2 的計劃尚未寫入移民規則，日期可能改變。",
+        "en": "In a written answer on 2026-12-17, the Home Office said it expects to change the Immigration Rules in March 2027 and raise the English requirement for settlement on a BN(O) visa from B1 to B2. After 12 months’ notice, this would take effect in March 2028. It would apply to every application made from then on, including by people who already hold the visa. Current exemptions are expected to stay, for example for people under 18 or aged 65 or over when they apply, or whose physical or mental disability prevents them from meeting the requirement. Until then, B1 still applies. Several other routes, including Long Residence, need B2 from 2027-03-26, but BN(O) is not one of them. The increase for BN(O) is not in the Immigration Rules yet, and the date may change."
+      },
+      "journeyTemplateIDs": [
+        "uk-bno"
+      ],
+      "sources": [
+        {
+          "id": "SRC-862",
+          "title": "Written question 52172: B2 English for BN(O) settlement",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52172"
+        },
+        {
+          "id": "UIN-50352",
+          "title": "Written question 50352: who stays exempt from the B2 requirement",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50352"
+        },
+        {
+          "id": "SRC-014",
+          "title": "Immigration Rules: Appendix English Language",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+        },
+        {
+          "id": "SRC-007",
+          "title": "Statement of Changes in Immigration Rules (HC 1691)",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1619-5-march-2026"
+        }
+      ],
+      "checkedOn": "2026-12-29"
     },
     {
       "id": "us-n400-edition-2027",
@@ -537,6 +580,54 @@
       "checkedOn": "2026-11-19"
     },
     {
+      "id": "gb-bno-outside-earned-settlement",
+      "countryCode": "GB",
+      "publishedOn": "2026-11-02",
+      "effectiveOn": null,
+      "status": "announced",
+      "title": {
+        "zh-Hans": "定居改革后，BN(O) 仍是 5 年，也不看收入",
+        "zh-Hant": "定居改革後，BN(O) 仍是 5 年，也不看收入",
+        "en": "BN(O) stays at 5 years, with no income test, under the settlement reforms"
+      },
+      "summary": {
+        "zh-Hans": "政府 2026-11-02 公布的定居改革（Earned Settlement）不包括 BN(O) 签证：成年申请人仍是在英国连续住满 5 年，最早可在满 5 年前 28 天递交，没有收入或经济贡献的要求。新的犯罪记录要求以后会适用：犯案时已满 18 岁、在英国被定罪的，定居申请会被拒，法院判的罚款、社区令、定罪后免予处罚（discharge）都算，有条件警诫（conditional caution）也算。单纯警诫（simple caution）不算，只收到定额罚款通知书本身也不会导致拒绝。海外定罪仍按现行规定审查。从哪天起适用，政府还没有公布。",
+        "zh-Hant": "政府 2026-11-02 公布的定居改革（Earned Settlement）不包括 BN(O) 簽證：成年申請人仍是在英國連續住滿 5 年，最早可在滿 5 年前 28 天遞交，沒有收入或經濟貢獻的要求。新的犯罪紀錄要求日後會適用：犯案時已滿 18 歲、在英國被定罪者，定居申請會被拒，法院判處的罰款、社區令、定罪後免予處罰（discharge）都算，有條件警誡（conditional caution）也算。單純警誡（simple caution）不算，只收到定額罰款通知書本身也不會導致拒絕。海外定罪仍依現行規定審查。自哪天起適用，政府尚未公布。",
+        "en": "The settlement reforms published on 2026-11-02 (Earned Settlement) do not cover BN(O) visas. Adults still need 5 years of continuous residence in the UK and can apply up to 28 days before completing it, with no income or economic contribution test. New criminal record requirements will apply later: a UK conviction for an offence committed at 18 or over will lead to refusal. This includes court-imposed fines, community orders and discharges. Conditional cautions also count. Simple cautions do not, and a fixed penalty notice alone will not lead to refusal. Overseas convictions stay under the current rules. The government has not said when this starts."
+      },
+      "journeyTemplateIDs": [
+        "uk-bno"
+      ],
+      "sources": [
+        {
+          "id": "SRC-864",
+          "title": "Written question 41729: criminal records and BN(O) settlement",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41729"
+        },
+        {
+          "id": "SRC-863",
+          "title": "Written question 45761: BN(O) visas and Earned Settlement",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45761"
+        },
+        {
+          "id": "SRC-001",
+          "title": "A Fairer Pathway to Settlement: Government Response to the Consultation (CP 1707)",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf"
+        },
+        {
+          "id": "UIN-HL5893",
+          "title": "Written question HL5893: fixed penalty notices and settlement",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/hl5893"
+        },
+        {
+          "id": "GOVUK-BNO-SETTLE",
+          "title": "GOV.UK: Settle in the UK on a BN(O) visa",
+          "url": "https://www.gov.uk/british-national-overseas-bno-visa/settle-in-the-uk"
+        }
+      ],
+      "checkedOn": "2026-12-29"
+    },
+    {
       "id": "gb-cp-1707",
       "countryCode": "GB",
       "publishedOn": "2026-11-02",
@@ -808,6 +899,39 @@
       "checkedOn": "2026-12-13"
     },
     {
+      "id": "us-iv-interview-residence",
+      "countryCode": "US",
+      "publishedOn": "2026-07-15",
+      "effectiveOn": "2025-11-01",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "职业移民签证面谈按居住地指定领馆，也可以申请在国籍国面谈",
+        "zh-Hant": "職業移民簽證面談按居住地指定領事館，也可以申請在國籍國面談",
+        "en": "Employment-based immigrant visa interviews are held at the post for where you live, or in your country of nationality on request"
+      },
+      "summary": {
+        "zh-Hans": "在境外办移民签证，要到居住地指定的领馆面谈，也可以申请改在国籍国。2025-11-01 起，国家签证中心（NVC）按这个办法安排。居住国没有美国常规签证服务的，到国务院指定的领馆办理；国籍国仍有这项服务的，也可以申请去那里。想去其他地方，NVC 可能要你补交材料，证明住在当地或符合例外，例外只限人道、紧急医疗或外交政策原因。已经约好的面谈一般不变；NVC 排定以后想换领馆的，用 Public Inquiry Form 联系 NVC，不要直接找领事处。职业移民还要按《签证公告》表 A 有名额，才能安排面谈。各领馆正在安排哪个月材料齐全的案件，可以查国务院每月更新的 IV Scheduling Status Tool，但它显示的月份不保证约得到。",
+        "zh-Hant": "在境外辦理移民簽證，要到居住地指定的領事館面談，也可以申請改在國籍國。自 2025-11-01 起，國家簽證中心（NVC）依此安排。居住國沒有美國一般簽證服務者，到國務院指定的領事館辦理；國籍國仍提供這項服務者，也可以申請在當地辦理。想到其他地方，NVC 可能要求補交資料，證明住在當地或符合例外，例外僅限人道、緊急醫療或外交政策原因。已排定的面談一般不變；NVC 排定後想更換領事館者，請用 Public Inquiry Form 聯絡 NVC，不要直接找領事組。職業移民還要按《簽證公告》表 A 有名額，才能安排面談。各領事館正在安排哪個月文件齊備的案件，可以查國務院每月更新的 IV Scheduling Status Tool，但它顯示的月份不保證約得到。",
+        "en": "People applying for an immigrant visa abroad interview at the post designated for the place where they live, or in their country of nationality if they ask. The National Visa Center (NVC) has scheduled interviews this way since 2025-11-01. If the US has no routine visa services in your country of residence, apply at the post the State Department designates, or ask for your country of nationality if services continue there. For any other post, NVC may ask for proof that you live there or that an exception applies. Exceptions are limited to humanitarian, medical emergency or foreign policy reasons. Interviews already scheduled generally stay as they are. To change posts after NVC schedules yours, use its Public Inquiry Form, not the consular section. Employment-based cases can be scheduled only when a visa is available under the Visa Bulletin’s Final Action Dates. The State Department’s monthly IV Scheduling Status Tool shows which month’s complete cases each post is scheduling, but the month shown does not guarantee an appointment."
+      },
+      "journeyTemplateIDs": [
+        "us-employment"
+      ],
+      "sources": [
+        {
+          "id": "SRC-866",
+          "title": "Adjudicating Immigrant Visa Applicants in Their Country of Residence",
+          "url": "https://travel.state.gov/en/newsroom/visas/2026/adjudicating-immigrant-visa--iv--applicants-in-their-country-of-.html"
+        },
+        {
+          "id": "SRC-867",
+          "title": "IV Scheduling Status Tool",
+          "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/iv-wait-times.html"
+        }
+      ],
+      "checkedOn": "2026-12-27"
+    },
+    {
       "id": "au-fees-2026-07",
       "countryCode": "AU",
       "publishedOn": "2026-07-01",
@@ -1007,6 +1131,44 @@
         }
       ],
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "gb-bno-adult-children-2026",
+      "countryCode": "GB",
+      "publishedOn": "2026-03-05",
+      "effectiveOn": "2026-04-08",
+      "status": "in-force",
+      "title": {
+        "zh-Hans": "1979-07-01 及以后出生的成年子女，也能自己申请 BN(O) 签证",
+        "zh-Hant": "1979-07-01 及以後出生的成年子女，也能自行申請 BN(O) 簽證",
+        "en": "Adult children born on or after 1979-07-01 can apply for their own BN(O) visa"
+      },
+      "summary": {
+        "zh-Hans": "2026-04-08 起，BN(O) 身份持有人的成年子女，在 1979-07-01 或以后出生的，可以自己申请 BN(O) 签证，不用和父母一起；以前要 1997-07-01 或以后出生才行。其他条件照旧，例如在英国境外申请的要通常居住在香港，在境内申请的要通常居住在英国、海峡群岛、马恩岛或香港。符合条件的伴侣和未满 18 岁的子女可以作为家属申请。",
+        "zh-Hant": "自 2026-04-08 起，BN(O) 身分持有人的成年子女，在 1979-07-01 或以後出生者，可以自行申請 BN(O) 簽證，不必與父母一同申請；以往要 1997-07-01 或以後出生才可以。其他條件照舊，例如在英國境外申請者須通常居於香港，在境內申請者須通常居於英國、海峽群島、曼島或香港。符合條件的伴侶和未滿 18 歲的子女可以作為家屬申請。",
+        "en": "From 2026-04-08, adult children of BN(O) status holders can apply for a BN(O) visa separately from their parents if they were born on or after 1979-07-01. Before, they had to be born on or after 1997-07-01. The other conditions still apply. For example, people applying from abroad must be ordinarily resident in Hong Kong, and people applying from inside the UK must be ordinarily resident in the UK, the Channel Islands, the Isle of Man or Hong Kong. Eligible partners and children under 18 can apply as dependants."
+      },
+      "journeyTemplateIDs": [
+        "uk-bno"
+      ],
+      "sources": [
+        {
+          "id": "SRC-007",
+          "title": "Statement of Changes in Immigration Rules (HC 1691)",
+          "url": "https://assets.publishing.service.gov.uk/media/69a9a1f58fd807b03bbe92e5/E03553349_-_HC_1691_-_Immigration_Rules_Changes__Web_Accessible_.pdf"
+        },
+        {
+          "id": "SRC-020",
+          "title": "Immigration Rules: Appendix Hong Kong British National (Overseas)",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-hong-kong-british-national-overseas"
+        },
+        {
+          "id": "GOVUK-BNO",
+          "title": "GOV.UK: British National (Overseas) visa",
+          "url": "https://www.gov.uk/british-national-overseas-bno-visa"
+        }
+      ],
+      "checkedOn": "2026-12-29"
     },
     {
       "id": "gb-hc-1691",

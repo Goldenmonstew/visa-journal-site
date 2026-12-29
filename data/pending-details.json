@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-29",
   "details": [
     {
       "id": "PD-652",
@@ -498,7 +498,8 @@
       "id": "PD-020",
       "countryCode": "GB",
       "journeyTemplateIDs": [
-        "uk-skilled-worker"
+        "uk-skilled-worker",
+        "uk-bno"
       ],
       "title": {
         "zh-Hans": "英国生活考试会怎样改版？",
@@ -522,6 +523,64 @@
       },
       "sourceURL": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
       "checkedOn": "2026-12-13"
+    },
+    {
+      "id": "PD-728",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-bno"
+      ],
+      "title": {
+        "zh-Hans": "BN(O) 定居的英语要求具体哪天起升到 B2？",
+        "zh-Hant": "BN(O) 定居的英語要求具體哪天起提高到 B2？",
+        "en": "When exactly will B2 English apply to BN(O) settlement?"
+      },
+      "summary": {
+        "zh-Hans": "内政部预计 2027 年 3 月修改规则、2028 年 3 月生效。具体从哪天起、要考哪几项、完整的证明要求，都还没有公布。",
+        "zh-Hant": "內政部預計 2027 年 3 月修改規則、2028 年 3 月生效。確切從哪天起、要考哪幾項、完整的證明要求，都尚未公布。",
+        "en": "The Home Office expects to change the rules in March 2027 and apply them from March 2028. The exact start date, the skills to be tested and the full evidence requirements have not been published."
+      },
+      "clarification": {
+        "zh-Hans": "官方说会适时公布，没有给出日期。",
+        "zh-Hant": "官方表示會適時公布，沒有給出日期。",
+        "en": "The government says details will follow in due course, with no date given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "内政部书面答复 52172",
+        "zh-Hant": "內政部書面答覆 52172",
+        "en": "Home Office written answer 52172"
+      },
+      "sourceURL": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52172",
+      "checkedOn": "2026-12-29"
+    },
+    {
+      "id": "PD-729",
+      "countryCode": "GB",
+      "journeyTemplateIDs": [
+        "uk-bno"
+      ],
+      "title": {
+        "zh-Hans": "新的犯罪记录要求从哪天起适用于 BN(O) 定居？",
+        "zh-Hant": "新的犯罪紀錄要求自哪天起適用於 BN(O) 定居？",
+        "en": "When will the new criminal record requirements apply to BN(O) settlement?"
+      },
+      "summary": {
+        "zh-Hans": "内政部说这项要求以后会适用于 BN(O) 签证申请定居的人，没有说从哪天起，也没有说递交在前、决定在后的申请按哪套规则。",
+        "zh-Hant": "內政部表示這項要求日後會適用於以 BN(O) 簽證申請定居的人，沒有說明自哪天起，也沒有說明遞交在前、決定在後的申請依哪套規則。",
+        "en": "The Home Office says they will apply to people settling on a BN(O) visa in future. It has not said from which date, or which rules cover applications made before that date but decided after it."
+      },
+      "clarification": {
+        "zh-Hans": "官方没有给出时间。",
+        "zh-Hant": "官方沒有給出時間。",
+        "en": "No date is given."
+      },
+      "sourceTitle": {
+        "zh-Hans": "内政部书面答复 41729",
+        "zh-Hant": "內政部書面答覆 41729",
+        "en": "Home Office written answer 41729"
+      },
+      "sourceURL": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41729",
+      "checkedOn": "2026-12-29"
     },
     {
       "id": "PD-037",
